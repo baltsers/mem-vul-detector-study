@@ -1,0 +1,28 @@
+==37006== Memcheck, a memory error detector
+==37006== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==37006== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==37006== Command: ./02_wo_Defects 18011
+==37006== 
+==37006== 
+==37006== HEAP SUMMARY:
+==37006==     in use at exit: 31 bytes in 2 blocks
+==37006==   total heap usage: 3 allocs, 1 frees, 1,055 bytes allocated
+==37006== 
+==37006== 17 bytes in 1 blocks are definitely lost in loss record 2 of 2
+==37006==    at 0x4C2FB0F: malloc (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==37006==    by 0x116C50: func_pointer_011_func_001 (func_pointer.c:408)
+==37006==    by 0x116D04: func_pointer_011 (func_pointer.c:441)
+==37006==    by 0x1171B7: func_pointer_main (func_pointer.c:695)
+==37006==    by 0x10994E: main (main.c:131)
+==37006== 
+==37006== LEAK SUMMARY:
+==37006==    definitely lost: 17 bytes in 1 blocks
+==37006==    indirectly lost: 0 bytes in 0 blocks
+==37006==      possibly lost: 0 bytes in 0 blocks
+==37006==    still reachable: 14 bytes in 1 blocks
+==37006==         suppressed: 0 bytes in 0 blocks
+==37006== Reachable blocks (those to which a pointer was found) are not shown.
+==37006== To see them, rerun with: --leak-check=full --show-leak-kinds=all
+==37006== 
+==37006== For counts of detected and suppressed errors, rerun with: -v
+==37006== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)

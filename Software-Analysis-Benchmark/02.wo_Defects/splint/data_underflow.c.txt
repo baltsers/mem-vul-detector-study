@@ -1,0 +1,69 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+data_underflow.c: (in function data_underflow_002)
+data_underflow.c:32:9: Assignment of unsigned int to int: sink = ret
+  To ignore signs in type comparisons use +ignoresigns
+data_underflow.c: (in function data_underflow_007)
+data_underflow.c:96:9: Assignment of float to int: sink = ret
+  To allow all numeric types to match, use +relaxtypes.
+data_underflow.c: (in function data_underflow_008)
+data_underflow.c:111:9: Assignment of double to int: sink = ret
+data_underflow.c: (in function data_underflow_009)
+data_underflow.c:120:13: Variable min initialized to type int, expects char:
+                            -126
+  To make char and int types equivalent, use +charint.
+data_underflow.c:122:8: Incompatible types for - (char, int): min - 2
+data_underflow.c:123:9: Assignment of char to int: sink = ret
+data_underflow.c:15:6: Function exported but not used outside data_underflow:
+                          data_underflow_001
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   data_underflow.c:21:1: Definition of data_underflow_001
+data_underflow.c:27:6: Function exported but not used outside data_underflow:
+                          data_underflow_002
+   data_underflow.c:33:1: Definition of data_underflow_002
+data_underflow.c:39:6: Function exported but not used outside data_underflow:
+                          data_underflow_003
+   data_underflow.c:47:1: Definition of data_underflow_003
+data_underflow.c:53:6: Function exported but not used outside data_underflow:
+                          data_underflow_004
+   data_underflow.c:59:1: Definition of data_underflow_004
+data_underflow.c:65:6: Function exported but not used outside data_underflow:
+                          data_underflow_005
+   data_underflow.c:71:1: Definition of data_underflow_005
+data_underflow.c:77:6: Function exported but not used outside data_underflow:
+                          data_underflow_006
+   data_underflow.c:82:1: Definition of data_underflow_006
+data_underflow.c:88:6: Function exported but not used outside data_underflow:
+                          data_underflow_007
+   data_underflow.c:97:1: Definition of data_underflow_007
+data_underflow.c:103:6: Function exported but not used outside data_underflow:
+                           data_underflow_008
+   data_underflow.c:112:1: Definition of data_underflow_008
+data_underflow.c:118:6: Function exported but not used outside data_underflow:
+                           data_underflow_009
+   data_underflow.c:124:1: Definition of data_underflow_009
+data_underflow.c:130:5: Function exported but not used outside data_underflow:
+                           data_underflow_010_func_001
+   data_underflow.c:133:1: Definition of data_underflow_010_func_001
+data_underflow.c:135:6: Function exported but not used outside data_underflow:
+                           data_underflow_010
+   data_underflow.c:141:1: Definition of data_underflow_010
+data_underflow.c:147:6: Function exported but not used outside data_underflow:
+                           data_underflow_011_func_001
+   data_underflow.c:153:1: Definition of data_underflow_011_func_001
+data_underflow.c:155:6: Function exported but not used outside data_underflow:
+                           data_underflow_011
+   data_underflow.c:158:1: Definition of data_underflow_011
+data_underflow.c:164:6: Function exported but not used outside data_underflow:
+                           data_underflow_012
+   data_underflow.c:171:1: Definition of data_underflow_012
+

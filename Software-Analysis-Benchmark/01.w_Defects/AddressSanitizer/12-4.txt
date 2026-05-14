@@ -1,0 +1,12 @@
+
+=================================================================
+==13397==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 10 byte(s) in 1 object(s) allocated from:
+    #0 0x4c6703 in malloc /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:146:3
+    #1 0x527f51 in double_free_004 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/double_free.c:74:21
+    #2 0x52861b in double_free_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/double_free.c:250:6
+    #3 0x4f8260 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:92:3
+    #4 0x7f8957b77b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+
+SUMMARY: AddressSanitizer: 10 byte(s) leaked in 1 allocation(s).

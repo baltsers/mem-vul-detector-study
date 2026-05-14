@@ -1,0 +1,61 @@
+=================================================================
+==13241==ERROR: AddressSanitizer: heap-use-after-free on address 0x60b0000000f0 at pc 0x000000440fbe bp 0x7fffad5a1ef0 sp 0x7fffad5a1668
+READ of size 2 at 0x60b0000000f0 thread T0
+    #0 0x440fbd in printf_common(void*, char const*, __va_list_tag*) /tmp/final/llvm.src/projects/compiler-rt/lib/asan/../sanitizer_common/sanitizer_common_interceptors_format.inc:548:9
+    #1 0x442d8e in __interceptor_vprintf /tmp/final/llvm.src/projects/compiler-rt/lib/asan/../sanitizer_common/sanitizer_common_interceptors.inc:1612:1
+    #2 0x442d8e in __interceptor_printf /tmp/final/llvm.src/projects/compiler-rt/lib/asan/../sanitizer_common/sanitizer_common_interceptors.inc:1670
+    #3 0x54e0fd in invalid_memory_access_004 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:133:9
+    #4 0x55165b in invalid_memory_access_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:680:3
+    #5 0x4f8c42 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:164:3
+    #6 0x7f11c1527b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #7 0x41ad39 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ad39)
+
+0x60b0000000f0 is located 0 bytes inside of 100-byte region [0x60b0000000f0,0x60b000000154)
+freed by thread T0 here:
+    #0 0x4c6382 in __interceptor_free /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:124:3
+    #1 0x54e0d5 in invalid_memory_access_004 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:128:13
+    #2 0x55165b in invalid_memory_access_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:680:3
+    #3 0x4f8c42 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:164:3
+    #4 0x7f11c1527b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+
+previously allocated by thread T0 here:
+    #0 0x4c6703 in malloc /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:146:3
+    #1 0x54e057 in invalid_memory_access_004 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:123:23
+    #2 0x55165b in invalid_memory_access_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:680:3
+    #3 0x4f8c42 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:164:3
+    #4 0x7f11c1527b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+
+SUMMARY: AddressSanitizer: heap-use-after-free /tmp/final/llvm.src/projects/compiler-rt/lib/asan/../sanitizer_common/sanitizer_common_interceptors_format.inc:548:9 in printf_common(void*, char const*, __va_list_tag*)
+Shadow bytes around the buggy address:
+  0x0c167fff7fc0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0c167fff7fd0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0c167fff7fe0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0c167fff7ff0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0c167fff8000: fa fa fa fa fa fa fa fa fd fd fd fd fd fd fd fd
+=>0x0c167fff8010: fd fd fd fd fd fa fa fa fa fa fa fa fa fa[fd]fd
+  0x0c167fff8020: fd fd fd fd fd fd fd fd fd fd fd fa fa fa fa fa
+  0x0c167fff8030: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x0c167fff8040: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x0c167fff8050: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x0c167fff8060: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+  Shadow gap:              cc
+==13241==ABORTING

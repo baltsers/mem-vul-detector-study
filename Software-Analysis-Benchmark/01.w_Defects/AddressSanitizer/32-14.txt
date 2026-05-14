@@ -1,0 +1,13 @@
+AddressSanitizer:DEADLYSIGNAL
+=================================================================
+==64385==ERROR: AddressSanitizer: SEGV on unknown address 0x10009d1c8fc3 (pc 0x000000510ab0 bp 0x7fff3abb6980 sp 0x7fff3abb6860 T0)
+==64385==The signal is caused by a READ memory access.
+    #0 0x510aaf in overrun_st_014 /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/overrun_st.c:183:13
+    #1 0x5182bd in overrun_st_main /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/overrun_st.c:852:3
+    #2 0x4f931a in main /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/main.c:212:3
+    #3 0x7f35ef685b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #4 0x41ad39 in _start (/home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ad39)
+
+AddressSanitizer can not provide additional info.
+SUMMARY: AddressSanitizer: SEGV /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/overrun_st.c:183:13 in overrun_st_014
+==64385==ABORTING

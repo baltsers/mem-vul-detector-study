@@ -1,0 +1,45 @@
+~~Dr.M~~ Dr. Memory version 2.1.0
+~~Dr.M~~ 
+~~Dr.M~~ Error #1: UNADDRESSABLE ACCESS of freed memory: reading 8 byte(s)
+~~Dr.M~~ # 0 invalid_memory_access_016_func_003               [invalid_memory_access.c:568]
+~~Dr.M~~ # 1 invalid_memory_access_016                        [invalid_memory_access.c:590]
+~~Dr.M~~ # 2 invalid_memory_access_main                       [invalid_memory_access.c:742]
+~~Dr.M~~ # 3 main                                             [main.c:164]
+~~Dr.M~~ Note: refers to memory that was freed here:
+~~Dr.M~~ Note: # 0 replace_free                             [/drmemory_package/common/alloc_replace.c:2707]
+~~Dr.M~~ Note: # 1 invalid_memory_access_016                [invalid_memory_access.c:586]
+~~Dr.M~~ Note: # 2 invalid_memory_access_main               [invalid_memory_access.c:742]
+~~Dr.M~~ Note: # 3 main                                     [main.c:164]
+~~Dr.M~~ 
+~~Dr.M~~ Error #2: UNADDRESSABLE ACCESS of freed memory: reading 1 byte(s)
+~~Dr.M~~ # 0 replace_strcpy                                   [/drmemory_package/drmemory/replace.c:596]
+~~Dr.M~~ # 1 invalid_memory_access_016_func_003               [invalid_memory_access.c:568]
+~~Dr.M~~ # 2 invalid_memory_access_016                        [invalid_memory_access.c:590]
+~~Dr.M~~ # 3 invalid_memory_access_main                       [invalid_memory_access.c:742]
+~~Dr.M~~ # 4 main                                             [main.c:164]
+~~Dr.M~~ Note: refers to memory that was freed here:
+~~Dr.M~~ Note: # 0 replace_free                             [/drmemory_package/common/alloc_replace.c:2707]
+~~Dr.M~~ Note: # 1 invalid_memory_access_016                [invalid_memory_access.c:584]
+~~Dr.M~~ Note: # 2 invalid_memory_access_main               [invalid_memory_access.c:742]
+~~Dr.M~~ Note: # 3 main                                     [main.c:164]
+~~Dr.M~~ 
+~~Dr.M~~ Error #3: UNADDRESSABLE ACCESS of freed memory: reading 1 byte(s)
+~~Dr.M~~ # 0 replace_strcpy                                   [/drmemory_package/drmemory/replace.c:597]
+~~Dr.M~~ # 1 invalid_memory_access_016_func_003               [invalid_memory_access.c:568]
+~~Dr.M~~ # 2 invalid_memory_access_016                        [invalid_memory_access.c:590]
+~~Dr.M~~ # 3 invalid_memory_access_main                       [invalid_memory_access.c:742]
+~~Dr.M~~ # 4 main                                             [main.c:164]
+~~Dr.M~~ Note: refers to memory that was freed here:
+~~Dr.M~~ Note: # 0 replace_free                             [/drmemory_package/common/alloc_replace.c:2707]
+~~Dr.M~~ Note: # 1 invalid_memory_access_016                [invalid_memory_access.c:584]
+~~Dr.M~~ Note: # 2 invalid_memory_access_main               [invalid_memory_access.c:742]
+~~Dr.M~~ Note: # 3 main                                     [main.c:164]
+~~Dr.M~~ 
+~~Dr.M~~ ERRORS FOUND:
+~~Dr.M~~       3 unique,    18 total unaddressable access(es)
+~~Dr.M~~       0 unique,     0 total uninitialized access(es)
+~~Dr.M~~       0 unique,     0 total invalid heap argument(s)
+~~Dr.M~~       0 unique,     0 total warning(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of leak(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of possible leak(s)
+~~Dr.M~~ Details: /home/ynong/Download/DrMemory-Linux-2.1.0-1/drmemory/logs/DrMemory-01_w_Defects.1064.000/results.txt

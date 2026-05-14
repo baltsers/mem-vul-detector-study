@@ -1,0 +1,14 @@
+==41431== Memcheck, a memory error detector
+==41431== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==41431== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==41431== Command: ./02_wo_Defects 27043
+==41431== 
+==41431== 
+==41431== HEAP SUMMARY:
+==41431==     in use at exit: 0 bytes in 0 blocks
+==41431==   total heap usage: 1 allocs, 1 frees, 1,024 bytes allocated
+==41431== 
+==41431== All heap blocks were freed -- no leaks are possible
+==41431== 
+==41431== For counts of detected and suppressed errors, rerun with: -v
+==41431== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

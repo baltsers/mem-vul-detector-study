@@ -1,0 +1,47 @@
+==41590== Memcheck, a memory error detector
+==41590== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==41590== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==41590== Command: ./01_w_Defects 45003
+==41590== 
+==41590== Invalid read of size 1
+==41590==    at 0x4C370A9: __strcpy_chk (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==41590==    by 0x1181DE: strcpy (string_fortified.h:90)
+==41590==    by 0x1181DE: uninit_memory_access_003 (uninit_memory_access.c:53)
+==41590==    by 0x118946: uninit_memory_access_main (uninit_memory_access.c:473)
+==41590==    by 0x109B34: main (main.c:290)
+==41590==  Address 0x0 is not stack'd, malloc'd or (recently) free'd
+==41590== 
+==41590== 
+==41590== Process terminating with default action of signal 11 (SIGSEGV)
+==41590==  Access not within mapped region at address 0x0
+==41590==    at 0x4C370A9: __strcpy_chk (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==41590==    by 0x1181DE: strcpy (string_fortified.h:90)
+==41590==    by 0x1181DE: uninit_memory_access_003 (uninit_memory_access.c:53)
+==41590==    by 0x118946: uninit_memory_access_main (uninit_memory_access.c:473)
+==41590==    by 0x109B34: main (main.c:290)
+==41590==  If you believe this happened as a result of a stack
+==41590==  overflow in your program's main thread (unlikely but
+==41590==  possible), you can try to increase the size of the
+==41590==  main thread stack using the --main-stacksize= flag.
+==41590==  The main thread stack size used in this run was 8388608.
+==41590== 
+==41590== HEAP SUMMARY:
+==41590==     in use at exit: 25 bytes in 1 blocks
+==41590==   total heap usage: 2 allocs, 1 frees, 1,049 bytes allocated
+==41590== 
+==41590== 25 bytes in 1 blocks are definitely lost in loss record 1 of 1
+==41590==    at 0x4C31B25: calloc (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==41590==    by 0x1181C4: uninit_memory_access_003 (uninit_memory_access.c:49)
+==41590==    by 0x118946: uninit_memory_access_main (uninit_memory_access.c:473)
+==41590==    by 0x109B34: main (main.c:290)
+==41590== 
+==41590== LEAK SUMMARY:
+==41590==    definitely lost: 25 bytes in 1 blocks
+==41590==    indirectly lost: 0 bytes in 0 blocks
+==41590==      possibly lost: 0 bytes in 0 blocks
+==41590==    still reachable: 0 bytes in 0 blocks
+==41590==         suppressed: 0 bytes in 0 blocks
+==41590== 
+==41590== For counts of detected and suppressed errors, rerun with: -v
+==41590== ERROR SUMMARY: 2 errors from 2 contexts (suppressed: 0 from 0)
+Segmentation fault (core dumped)

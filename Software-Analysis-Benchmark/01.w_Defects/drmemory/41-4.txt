@@ -1,0 +1,16 @@
+~~Dr.M~~ Dr. Memory version 2.1.0
+~~81539~~ 
+~~81539~~ Error #1: WARNING: writing to readonly memory 0x000000000041b88b-0x000000000041b88f
+~~81539~~ # 0 st_cross_thread_access_004_tsk_002               [st_cross_thread_access.c:335]
+~~81539~~ # 1 libpthread.so.0!start_thread   
+~~81539~~ # 2 libc.so.6!__GI___clone                           [../sysdeps/unix/sysv/linux/x86_64/clone.S:95]
+~~81539~~ 
+~~81539~~ ERRORS FOUND:
+~~81539~~       0 unique,     0 total unaddressable access(es)
+~~81539~~       0 unique,     0 total uninitialized access(es)
+~~81539~~       0 unique,     0 total invalid heap argument(s)
+~~81539~~       1 unique,     1 total warning(s)
+~~81539~~       0 unique,     0 total,      0 byte(s) of leak(s)
+~~81539~~       0 unique,     0 total,      0 byte(s) of possible leak(s)
+~~81539~~ Details: /home/ynong/Download/DrMemory-Linux-2.1.0-1/drmemory/logs/DrMemory-01_w_Defects.81532.000/results.txt
+Segmentation fault (core dumped)

@@ -1,0 +1,14 @@
+==51677== Memcheck, a memory error detector
+==51677== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==51677== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==51677== Command: ./02_wo_Defects 48048
+==51677== 
+==51677== 
+==51677== HEAP SUMMARY:
+==51677==     in use at exit: 0 bytes in 0 blocks
+==51677==   total heap usage: 1 allocs, 1 frees, 1,024 bytes allocated
+==51677== 
+==51677== All heap blocks were freed -- no leaks are possible
+==51677== 
+==51677== For counts of detected and suppressed errors, rerun with: -v
+==51677== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

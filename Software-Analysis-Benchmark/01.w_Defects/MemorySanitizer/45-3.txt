@@ -1,0 +1,15 @@
+MemorySanitizer:DEADLYSIGNAL
+==45516==ERROR: MemorySanitizer: SEGV on unknown address 0x000000000019 (pc 0x7f9d7ce9b646 bp 0x7ffdd42db7c0 sp 0x7ffdd42daf68 T45516)
+==45516==The signal is caused by a READ memory access.
+==45516==Hint: address points to the zero page.
+    #0 0x7f9d7ce9b645  (/lib/x86_64-linux-gnu/libc.so.6+0xb1645)
+    #1 0x421aa6 in __interceptor_strcpy /tmp/final/llvm.src/projects/compiler-rt/lib/msan/msan_interceptors.cc:289:14
+    #2 0x4c5621 in uninit_memory_access_003 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/uninit_memory_access.c:53:3
+    #3 0x4c5621 in uninit_memory_access_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/uninit_memory_access.c:473
+    #4 0x4957bf in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:290:3
+    #5 0x7f9d7ce0bb96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #6 0x41b549 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41b549)
+
+MemorySanitizer can not provide additional info.
+SUMMARY: MemorySanitizer: SEGV (/lib/x86_64-linux-gnu/libc.so.6+0xb1645) 
+==45516==ABORTING

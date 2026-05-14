@@ -1,0 +1,49 @@
+=================================================================
+==71403==ERROR: AddressSanitizer: global-buffer-overflow on address 0x00000055c46e at pc 0x0000004c5b42 bp 0x7ffff6e38150 sp 0x7ffff6e37900
+WRITE of size 52 at 0x00000055c46e thread T0
+    #0 0x4c5b41 in __asan_memset /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_interceptors_memintrinsics.cc:27:3
+    #1 0x53c01d in wrong_arguments_func_pointer_012_func_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/wrong_arguments_func_pointer.c:323:5
+    #2 0x53c01d in wrong_arguments_func_pointer_012 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/wrong_arguments_func_pointer.c:353
+    #3 0x53c01d in wrong_arguments_func_pointer_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/wrong_arguments_func_pointer.c:666
+    #4 0x4f76f8 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:320:3
+    #5 0x7fbc95accb96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #6 0x41ac89 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ac89)
+
+0x00000055c46e is located 50 bytes to the left of global variable '<string literal>' defined in 'wrong_arguments_func_pointer.c:376:14' (0x55c4a0) of size 17
+  '<string literal>' is ascii string 'This is a string'
+0x00000055c46e is located 0 bytes to the right of global variable '<string literal>' defined in 'wrong_arguments_func_pointer.c:294:10' (0x55c460) of size 14
+  '<string literal>' is ascii string 'STRING BUFFER'
+SUMMARY: AddressSanitizer: global-buffer-overflow /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_interceptors_memintrinsics.cc:27:3 in __asan_memset
+Shadow bytes around the buggy address:
+  0x0000800a3830: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0000800a3840: 00 00 00 00 00 00 00 00 00 00 00 00 05 f9 f9 f9
+  0x0000800a3850: f9 f9 f9 f9 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0000800a3860: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0000800a3870: 00 00 00 00 00 00 04 f9 f9 f9 f9 f9 00 02 f9 f9
+=>0x0000800a3880: f9 f9 f9 f9 07 f9 f9 f9 f9 f9 f9 f9 00[06]f9 f9
+  0x0000800a3890: f9 f9 f9 f9 00 00 01 f9 f9 f9 f9 f9 00 00 00 00
+  0x0000800a38a0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0000800a38b0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0000800a38c0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0000800a38d0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+  Shadow gap:              cc
+==71403==ABORTING

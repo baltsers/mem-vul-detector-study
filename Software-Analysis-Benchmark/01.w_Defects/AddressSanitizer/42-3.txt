@@ -1,0 +1,11 @@
+AddressSanitizer:DEADLYSIGNAL
+=================================================================
+==12954==ERROR: AddressSanitizer: stack-overflow on address 0x7ffd5abee798 (pc 0x0000005338d5 bp 0x7ffd5ad6f910 sp 0x7ffd5abee7a0 T0)
+    #0 0x5338d4 in st_overflow_003 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_overflow.c:83
+    #1 0x5355de in st_overflow_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_overflow.c:260:3
+    #2 0x4f9ba8 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:272:3
+    #3 0x7f2df0635b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #4 0x41ad39 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ad39)
+
+SUMMARY: AddressSanitizer: stack-overflow /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_overflow.c:83 in st_overflow_003
+==12954==ABORTING

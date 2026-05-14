@@ -1,0 +1,46 @@
+==37518== Memcheck, a memory error detector
+==37518== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==37518== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==37518== Command: ./01_w_Defects 28003
+==37518== 
+==37518== Warning: set address range perms: large range [0x59e43040, 0xc04a9694) (undefined)
+==37518== Warning: set address range perms: large range [0xc04aa040, 0x126b10694) (undefined)
+==37518== Warning: set address range perms: large range [0x126b11040, 0x18d177694) (undefined)
+==37518== Warning: set address range perms: large range [0x18d178040, 0x1f37de694) (undefined)
+==37518== Warning: set address range perms: large range [0x1f37df040, 0x259e45694) (undefined)
+==37518== Warning: set address range perms: large range [0x259e46040, 0x2c04ac694) (undefined)
+==37518== Warning: set address range perms: large range [0x2c04ad040, 0x326b13694) (undefined)
+==37518== Warning: set address range perms: large range [0x326b14040, 0x38d17a694) (undefined)
+==37518== Warning: set address range perms: large range [0x38d17b040, 0x3f37e1694) (undefined)
+==37518== Warning: set address range perms: large range [0x3f37e2040, 0x459e48694) (undefined)
+==37518== Warning: set address range perms: large range [0x59e43028, 0xc04a96ac) (noaccess)
+==37518== Warning: set address range perms: large range [0xc04aa028, 0x126b106ac) (noaccess)
+==37518== Warning: set address range perms: large range [0x126b11028, 0x18d1776ac) (noaccess)
+==37518== Warning: set address range perms: large range [0x18d178028, 0x1f37de6ac) (noaccess)
+==37518== Warning: set address range perms: large range [0x1f37df028, 0x259e456ac) (noaccess)
+==37518== 
+==37518== HEAP SUMMARY:
+==37518==     in use at exit: 8,589,934,500 bytes in 5 blocks
+==37518==   total heap usage: 12 allocs, 7 frees, 17,179,870,104 bytes allocated
+==37518== 
+==37518== 3,435,973,800 bytes in 2 blocks are possibly lost in loss record 1 of 2
+==37518==    at 0x4C2FB0F: malloc (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==37518==    by 0x10AEFD: memory_allocation_failure_003 (memory_allocation_failure.c:75)
+==37518==    by 0x10BB1E: memory_allocation_failure_main (memory_allocation_failure.c:738)
+==37518==    by 0x109C00: main (main.c:188)
+==37518== 
+==37518== 5,153,960,700 bytes in 3 blocks are definitely lost in loss record 2 of 2
+==37518==    at 0x4C2FB0F: malloc (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==37518==    by 0x10AEFD: memory_allocation_failure_003 (memory_allocation_failure.c:75)
+==37518==    by 0x10BB1E: memory_allocation_failure_main (memory_allocation_failure.c:738)
+==37518==    by 0x109C00: main (main.c:188)
+==37518== 
+==37518== LEAK SUMMARY:
+==37518==    definitely lost: 5,153,960,700 bytes in 3 blocks
+==37518==    indirectly lost: 0 bytes in 0 blocks
+==37518==      possibly lost: 3,435,973,800 bytes in 2 blocks
+==37518==    still reachable: 0 bytes in 0 blocks
+==37518==         suppressed: 0 bytes in 0 blocks
+==37518== 
+==37518== For counts of detected and suppressed errors, rerun with: -v
+==37518== ERROR SUMMARY: 2 errors from 2 contexts (suppressed: 0 from 0)

@@ -1,0 +1,122 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+race_condition.c: (in function race_condition_001_1)
+race_condition.c:25:9: Null storage returned as non-null: NULL
+  Function returns a possibly null pointer, but is not declared using
+  /*@null@*/ annotation of result.  If function may return NULL, add /*@null@*/
+  annotation to the return value declaration. (Use -nullret to inhibit warning)
+race_condition.c: (in function race_condition_001_2)
+race_condition.c:31:9: Null storage returned as non-null: NULL
+race_condition.c: (in function race_condition_001)
+race_condition.c:37:17: Passed storage &pthread1 not completely defined:
+                           pthread_create (&pthread1, ...)
+  Storage derivable from a parameter, return value or global is not defined.
+  Use /*@out@*/ to denote passed or returned storage which need not be defined.
+  (Use -compdef to inhibit warning)
+race_condition.c:37:27: Null storage passed as non-null param:
+                           pthread_create (..., NULL, ...)
+  A possibly null pointer is passed as a parameter corresponding to a formal
+  parameter with no /*@null@*/ annotation.  If NULL may be used for this
+  parameter, add a /*@null@*/ annotation to the function parameter declaration.
+  (Use -nullpass to inhibit warning)
+race_condition.c:37:53: Null storage passed as non-null param:
+                           pthread_create (..., NULL)
+race_condition.c:37:2: Return value (type int) ignored: pthread_create(&...
+  Result returned by function call is not used. If this is intended, can cast
+  result to (void) to eliminate message. (Use -retvalint to inhibit warning)
+race_condition.c:38:17: Passed storage &pthread2 not completely defined:
+                           pthread_create (&pthread2, ...)
+race_condition.c:38:27: Null storage passed as non-null param:
+                           pthread_create (..., NULL, ...)
+race_condition.c:38:53: Null storage passed as non-null param:
+                           pthread_create (..., NULL)
+race_condition.c:38:2: Return value (type int) ignored: pthread_create(&...
+race_condition.c:39:17: Passed storage &pthread3 not completely defined:
+                           pthread_create (&pthread3, ...)
+race_condition.c:39:27: Null storage passed as non-null param:
+                           pthread_create (..., NULL, ...)
+race_condition.c:39:53: Null storage passed as non-null param:
+                           pthread_create (..., NULL)
+race_condition.c:39:2: Return value (type int) ignored: pthread_create(&...
+race_condition.c:40:17: Passed storage &pthread4 not completely defined:
+                           pthread_create (&pthread4, ...)
+race_condition.c:40:27: Null storage passed as non-null param:
+                           pthread_create (..., NULL, ...)
+race_condition.c:40:53: Null storage passed as non-null param:
+                           pthread_create (..., NULL)
+race_condition.c:40:2: Return value (type int) ignored: pthread_create(&...
+race_condition.c: (in function race_condition_002_1)
+race_condition.c:54:8: Test expression for while not boolean, type int: 1
+  Test expression type is not boolean or int. (Use -predboolint to inhibit
+  warning)
+race_condition.c:66:9: Null storage returned as non-null: NULL
+race_condition.c: (in function race_condition_002)
+race_condition.c:71:8: Test expression for while not boolean, type int: 1
+race_condition.c:74:18: Passed storage &pthread1 not completely defined:
+                           pthread_create (&pthread1, ...)
+race_condition.c:74:28: Null storage passed as non-null param:
+                           pthread_create (..., NULL, ...)
+race_condition.c:74:54: Null storage passed as non-null param:
+                           pthread_create (..., NULL)
+race_condition.c:74:3: Return value (type int) ignored: pthread_create(&...
+race_condition.c:75:32: Passed storage &pthread2 not completely defined:
+                           pthread_create (&pthread2, ...)
+race_condition.c:75:42: Null storage passed as non-null param:
+                           pthread_create (..., NULL, ...)
+race_condition.c:75:68: Null storage passed as non-null param:
+                           pthread_create (..., NULL)
+race_condition.c:75:17: Return value (type int) ignored: pthread_create(&...
+race_condition.c: (in function race_condition_003_1)
+race_condition.c:91:13: Possibly null storage ptr passed as non-null param:
+                           memcpy (ptr, ...)
+   race_condition.c:90:12: Storage ptr may become null
+race_condition.c:95:9: Null storage returned as non-null: NULL
+race_condition.c: (in function race_condition_003)
+race_condition.c:101:8: Test expression for while not boolean, type int: 1
+race_condition.c:104:18: Passed storage &pthread1 not completely defined:
+                            pthread_create (&pthread1, ...)
+race_condition.c:104:28: Null storage passed as non-null param:
+                            pthread_create (..., NULL, ...)
+race_condition.c:104:54: Null storage passed as non-null param:
+                            pthread_create (..., NULL)
+race_condition.c:104:3: Return value (type int) ignored: pthread_create(&...
+race_condition.c:105:18: Passed storage &pthread2 not completely defined:
+                            pthread_create (&pthread2, ...)
+race_condition.c:105:28: Null storage passed as non-null param:
+                            pthread_create (..., NULL, ...)
+race_condition.c:105:54: Null storage passed as non-null param:
+                            pthread_create (..., NULL)
+race_condition.c:105:3: Return value (type int) ignored: pthread_create(&...
+race_condition.c:106:28: Null storage passed as non-null param:
+                            pthread_create (..., NULL, ...)
+race_condition.c:106:54: Null storage passed as non-null param:
+                            pthread_create (..., NULL)
+race_condition.c:106:3: Return value (type int) ignored: pthread_create(&...
+race_condition.c:103:31: Variable pthread3 declared but not used
+  A variable is declared but never used. Use /*@unused@*/ in front of
+  declaration to suppress message. (Use -varuse to inhibit warning)
+race_condition.c: (in function race_condition_004)
+race_condition.c:127:17: Passed storage &pth[] not completely defined (pth[] is
+                            undefined): pthread_create (&pth[i], ...)
+race_condition.c:127:25: Null storage passed as non-null param:
+                            pthread_create (..., NULL, ...)
+race_condition.c:127:39: Null storage passed as non-null param:
+                            pthread_create (..., NULL)
+race_condition.c:127:2: Return value (type int) ignored: pthread_create(&...
+race_condition.c:130:22: Null storage passed as non-null param:
+                            pthread_join (..., NULL)
+race_condition.c:130:2: Return value (type int) ignored: pthread_join(pth...
+race_condition.c: (in function mythread)
+race_condition.c:141:8: Null storage returned as non-null: (NULL)
+race_condition.c:134:22: Parameter data not used
+  A function parameter is not used in the body of the function. If the argument
+  is needed for type compatibility or future plans, use /*@unused@*/ in the
+  argument declaration. (Use -paramuse to inhibit warning)

@@ -1,0 +1,14 @@
+==42038== Memcheck, a memory error detector
+==42038== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==42038== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==42038== Command: ./01_w_Defects 47003
+==42038== 
+==42038== 
+==42038== HEAP SUMMARY:
+==42038==     in use at exit: 0 bytes in 0 blocks
+==42038==   total heap usage: 1 allocs, 1 frees, 1,024 bytes allocated
+==42038== 
+==42038== All heap blocks were freed -- no leaks are possible
+==42038== 
+==42038== For counts of detected and suppressed errors, rerun with: -v
+==42038== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

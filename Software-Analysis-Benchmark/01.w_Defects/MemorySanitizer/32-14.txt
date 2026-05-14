@@ -1,0 +1,12 @@
+MemorySanitizer:DEADLYSIGNAL
+==18182==ERROR: MemorySanitizer: SEGV on unknown address 0x7fff82d9d2ac (pc 0x0000004d635f bp 0x7ffdd4acbd30 sp 0x7ffdd4acbca0 T18182)
+==18182==The signal is caused by a WRITE memory access.
+    #0 0x4d635e in overrun_st_014 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/overrun_st.c:183:13
+    #1 0x4de691 in overrun_st_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/overrun_st.c:852:3
+    #2 0x49a8d6 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:212:3
+    #3 0x7fe0c5fbbb96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #4 0x41b6a9 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41b6a9)
+
+MemorySanitizer can not provide additional info.
+SUMMARY: MemorySanitizer: SEGV /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/overrun_st.c:183:13 in overrun_st_014
+==18182==ABORTING

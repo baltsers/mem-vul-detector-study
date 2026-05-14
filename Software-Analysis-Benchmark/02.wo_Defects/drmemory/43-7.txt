@@ -1,0 +1,17 @@
+~~Dr.M~~ Dr. Memory version 2.1.0
+~~Dr.M~~ 
+~~Dr.M~~ Error #1: UNINITIALIZED READ: reading register al
+~~Dr.M~~ # 0 replace_strlen                         [/drmemory_package/drmemory/replace.c:412]
+~~Dr.M~~ # 1 st_underrun_007_func_001               [st_underrun.c:233]
+~~Dr.M~~ # 2 st_underrun_007                        [st_underrun.c:260]
+~~Dr.M~~ # 3 st_underrun_main                       [st_underrun.c:304]
+~~Dr.M~~ # 4 main                                   [main.c:281]
+~~Dr.M~~ 
+~~Dr.M~~ ERRORS FOUND:
+~~Dr.M~~       0 unique,     0 total unaddressable access(es)
+~~Dr.M~~       1 unique,     1 total uninitialized access(es)
+~~Dr.M~~       0 unique,     0 total invalid heap argument(s)
+~~Dr.M~~       0 unique,     0 total warning(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of leak(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of possible leak(s)
+~~Dr.M~~ Details: /home/ynong/Download/DrMemory-Linux-2.1.0-1/drmemory/logs/DrMemory-02_wo_Defects.3414.000/results.txt

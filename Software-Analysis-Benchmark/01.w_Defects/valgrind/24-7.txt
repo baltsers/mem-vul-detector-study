@@ -1,0 +1,47 @@
+==69126== Memcheck, a memory error detector
+==69126== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==69126== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==69126== Command: ./01_w_Defects 24007
+==69126== 
+==69126== Invalid read of size 8
+==69126==    at 0x417B3F: invalid_memory_access_007 (invalid_memory_access.c:210)
+==69126==    by 0x41866B: invalid_memory_access_main (invalid_memory_access.c:695)
+==69126==    by 0x401AAC: main (main.c:164)
+==69126==  Address 0x57ea490 is 16 bytes inside a block of size 40 free'd
+==69126==    at 0x4C30D3B: free (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==69126==    by 0x417B36: invalid_memory_access_007 (invalid_memory_access.c:209)
+==69126==    by 0x41866B: invalid_memory_access_main (invalid_memory_access.c:695)
+==69126==    by 0x401AAC: main (main.c:164)
+==69126==  Block was alloc'd at
+==69126==    at 0x4C2FB0F: malloc (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==69126==    by 0x417A7D: invalid_memory_access_007 (invalid_memory_access.c:197)
+==69126==    by 0x41866B: invalid_memory_access_main (invalid_memory_access.c:695)
+==69126==    by 0x401AAC: main (main.c:164)
+==69126== 
+==69126== Invalid write of size 4
+==69126==    at 0x417B42: invalid_memory_access_007 (invalid_memory_access.c:210)
+==69126==    by 0x41866B: invalid_memory_access_main (invalid_memory_access.c:695)
+==69126==    by 0x401AAC: main (main.c:164)
+==69126==  Address 0x0 is not stack'd, malloc'd or (recently) free'd
+==69126== 
+==69126== 
+==69126== Process terminating with default action of signal 11 (SIGSEGV)
+==69126==  Access not within mapped region at address 0x0
+==69126==    at 0x417B42: invalid_memory_access_007 (invalid_memory_access.c:210)
+==69126==    by 0x41866B: invalid_memory_access_main (invalid_memory_access.c:695)
+==69126==    by 0x401AAC: main (main.c:164)
+==69126==  If you believe this happened as a result of a stack
+==69126==  overflow in your program's main thread (unlikely but
+==69126==  possible), you can try to increase the size of the
+==69126==  main thread stack using the --main-stacksize= flag.
+==69126==  The main thread stack size used in this run was 8388608.
+==69126== 
+==69126== HEAP SUMMARY:
+==69126==     in use at exit: 0 bytes in 0 blocks
+==69126==   total heap usage: 7 allocs, 7 frees, 1,139 bytes allocated
+==69126== 
+==69126== All heap blocks were freed -- no leaks are possible
+==69126== 
+==69126== For counts of detected and suppressed errors, rerun with: -v
+==69126== ERROR SUMMARY: 2 errors from 2 contexts (suppressed: 0 from 0)
+Segmentation fault (core dumped)

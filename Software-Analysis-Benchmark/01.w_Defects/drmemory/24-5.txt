@@ -1,0 +1,31 @@
+~~Dr.M~~ Dr. Memory version 2.1.0
+~~Dr.M~~ 
+~~Dr.M~~ Error #1: UNINITIALIZED READ: reading register rax
+~~Dr.M~~ # 0 invalid_memory_access_005                [invalid_memory_access.c:147]
+~~Dr.M~~ # 1 invalid_memory_access_005                [invalid_memory_access.c:158]
+~~Dr.M~~ # 2 invalid_memory_access_005                [invalid_memory_access.c:158]
+~~Dr.M~~ # 3 invalid_memory_access_005                [invalid_memory_access.c:158]
+~~Dr.M~~ # 4 invalid_memory_access_005                [invalid_memory_access.c:158]
+~~Dr.M~~ # 5 invalid_memory_access_005                [invalid_memory_access.c:158]
+~~Dr.M~~ # 6 invalid_memory_access_main               [invalid_memory_access.c:685]
+~~Dr.M~~ # 7 main                                     [main.c:164]
+~~Dr.M~~ 
+~~Dr.M~~ Error #2: UNADDRESSABLE ACCESS: reading 4 byte(s)
+~~Dr.M~~ # 0 invalid_memory_access_005                [invalid_memory_access.c:147]
+~~Dr.M~~ # 1 invalid_memory_access_005                [invalid_memory_access.c:158]
+~~Dr.M~~ # 2 invalid_memory_access_005                [invalid_memory_access.c:158]
+~~Dr.M~~ # 3 invalid_memory_access_005                [invalid_memory_access.c:158]
+~~Dr.M~~ # 4 invalid_memory_access_005                [invalid_memory_access.c:158]
+~~Dr.M~~ # 5 invalid_memory_access_005                [invalid_memory_access.c:158]
+~~Dr.M~~ # 6 invalid_memory_access_main               [invalid_memory_access.c:685]
+~~Dr.M~~ # 7 main                                     [main.c:164]
+~~Dr.M~~ 
+~~Dr.M~~ ERRORS FOUND:
+~~Dr.M~~       1 unique,     1 total unaddressable access(es)
+~~Dr.M~~       1 unique,     1 total uninitialized access(es)
+~~Dr.M~~       0 unique,     0 total invalid heap argument(s)
+~~Dr.M~~       0 unique,     0 total warning(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of leak(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of possible leak(s)
+~~Dr.M~~ Details: /home/ynong/Download/DrMemory-Linux-2.1.0-1/drmemory/logs/DrMemory-01_w_Defects.1030.000/results.txt
+Segmentation fault (core dumped)

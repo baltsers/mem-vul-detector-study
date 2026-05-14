@@ -1,0 +1,55 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+redundant_cond.c:19:6: Function exported but not used outside redundant_cond:
+                          redundant_cond_001
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   redundant_cond.c:32:1: Definition of redundant_cond_001
+redundant_cond.c:38:6: Function exported but not used outside redundant_cond:
+                          redundant_cond_002
+   redundant_cond.c:51:1: Definition of redundant_cond_002
+redundant_cond.c:57:6: Function exported but not used outside redundant_cond:
+                          redundant_cond_003
+   redundant_cond.c:70:1: Definition of redundant_cond_003
+redundant_cond.c:76:6: Function exported but not used outside redundant_cond:
+                          redundant_cond_004
+   redundant_cond.c:89:1: Definition of redundant_cond_004
+redundant_cond.c:95:6: Function exported but not used outside redundant_cond:
+                          redundant_cond_005
+   redundant_cond.c:108:1: Definition of redundant_cond_005
+redundant_cond.c:114:6: Function exported but not used outside redundant_cond:
+                           redundant_cond_006
+   redundant_cond.c:128:1: Definition of redundant_cond_006
+redundant_cond.c:134:6: Function exported but not used outside redundant_cond:
+                           redundant_cond_007
+   redundant_cond.c:144:1: Definition of redundant_cond_007
+redundant_cond.c:150:6: Function exported but not used outside redundant_cond:
+                           redundant_cond_008
+   redundant_cond.c:162:1: Definition of redundant_cond_008
+redundant_cond.c:168:6: Function exported but not used outside redundant_cond:
+                           redundant_cond_009
+   redundant_cond.c:182:1: Definition of redundant_cond_009
+redundant_cond.c:188:6: Function exported but not used outside redundant_cond:
+                           redundant_cond_010
+   redundant_cond.c:202:1: Definition of redundant_cond_010
+redundant_cond.c:208:6: Function exported but not used outside redundant_cond:
+                           redundant_cond_011
+   redundant_cond.c:222:1: Definition of redundant_cond_011
+redundant_cond.c:228:6: Function exported but not used outside redundant_cond:
+                           redundant_cond_012
+   redundant_cond.c:242:1: Definition of redundant_cond_012
+redundant_cond.c:248:6: Function exported but not used outside redundant_cond:
+                           redundant_cond_013
+   redundant_cond.c:262:1: Definition of redundant_cond_013
+redundant_cond.c:268:6: Function exported but not used outside redundant_cond:
+                           redundant_cond_014
+   redundant_cond.c:283:1: Definition of redundant_cond_014
+

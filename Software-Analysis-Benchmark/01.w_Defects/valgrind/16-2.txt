@@ -1,0 +1,21 @@
+==70562== Memcheck, a memory error detector
+==70562== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==70562== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==70562== Command: ./01_w_Defects 16002
+==70562== 
+==70562== Invalid free() / delete / delete[] / realloc()
+==70562==    at 0x4C30D3B: free (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==70562==    by 0x4102B5: free_nondynamic_allocated_memory_002 (free_nondynamic_allocated_memory.c:36)
+==70562==    by 0x410714: free_nondynamic_allocated_memory_main (free_nondynamic_allocated_memory.c:286)
+==70562==    by 0x4019AD: main (main.c:116)
+==70562==  Address 0x41ba28 is in a r-x mapped file /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects segment
+==70562== 
+==70562== 
+==70562== HEAP SUMMARY:
+==70562==     in use at exit: 0 bytes in 0 blocks
+==70562==   total heap usage: 1 allocs, 2 frees, 1,024 bytes allocated
+==70562== 
+==70562== All heap blocks were freed -- no leaks are possible
+==70562== 
+==70562== For counts of detected and suppressed errors, rerun with: -v
+==70562== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)

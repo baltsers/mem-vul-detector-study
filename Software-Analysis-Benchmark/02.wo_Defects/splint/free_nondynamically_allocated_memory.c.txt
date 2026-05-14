@@ -1,0 +1,21 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+free_nondynamically_allocated_memory.c: (in function free_nondynamic_allocated_memory_001)
+free_nondynamically_allocated_memory.c:22:7:
+    Function call may modify observer ptr: ptr
+  Storage declared with observer is possibly modified. Observer storage may not
+  be modified. (Use -modobserver to inhibit warning)
+   free_nondynamically_allocated_memory.c:20:12: Storage ptr becomes observer
+free_nondynamically_allocated_memory.c:22:7:
+    Observer storage ptr passed as only param: free (ptr)
+  Observer storage is transferred to a non-observer reference. (Use
+  -observertrans to inhibit warning)
+   free_nondynamically_allocated_memory.c:20:12: Storage ptr becomes observer

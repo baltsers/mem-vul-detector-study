@@ -1,0 +1,306 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+free_nondynamic_allocated_memory.c: (in function free_nondynamic_allocated_memory_001)
+free_nondynamic_allocated_memory.c:21:5:
+    Test expression for if not boolean, type int: 1
+  Test expression type is not boolean or int. (Use -predboolint to inhibit
+  warning)
+free_nondynamic_allocated_memory.c:22:7: Function call may modify observer ptr:
+                                            ptr
+  Storage declared with observer is possibly modified. Observer storage may not
+  be modified. (Use -modobserver to inhibit warning)
+   free_nondynamic_allocated_memory.c:20:12: Storage ptr becomes observer
+free_nondynamic_allocated_memory.c:22:7:
+    Observer storage ptr passed as only param: free (ptr)
+  Observer storage is transferred to a non-observer reference. (Use
+  -observertrans to inhibit warning)
+   free_nondynamic_allocated_memory.c:20:12: Storage ptr becomes observer
+free_nondynamic_allocated_memory.c: (in function free_nondynamic_allocated_memory_002)
+free_nondynamic_allocated_memory.c:36:7: Function call may modify observer ptr:
+                                            ptr
+   free_nondynamic_allocated_memory.c:33:12: Storage ptr becomes observer
+free_nondynamic_allocated_memory.c:36:7:
+    Observer storage ptr passed as only param: free (ptr)
+   free_nondynamic_allocated_memory.c:33:12: Storage ptr becomes observer
+free_nondynamic_allocated_memory.c: (in function free_nondynamic_allocated_memory_003)
+free_nondynamic_allocated_memory.c:47:2:
+    Observer storage assigned to unqualified reference:
+    free_nondynamic_allocated_memory_003_gbl_ptr = "STRING"
+   free_nondynamic_allocated_memory.c:47:49: Storage becomes observer
+free_nondynamic_allocated_memory.c:48:7:
+    Function call may modify observer free_nondynamic_allocated_memory_003_gbl_p
+    tr: free_nondynamic_allocated_memory_003_gbl_ptr
+   free_nondynamic_allocated_memory.c:47:49:
+   Storage free_nondynamic_allocated_memory_003_gbl_ptr becomes observer
+free_nondynamic_allocated_memory.c:48:7:
+    Observer storage free_nondynamic_allocated_memory_003_gbl_ptr passed as
+    only param: free (free_nondynamic_allocated_memory_003_gbl_ptr)
+   free_nondynamic_allocated_memory.c:47:49:
+   Storage free_nondynamic_allocated_memory_003_gbl_ptr becomes observer
+free_nondynamic_allocated_memory.c:49:2:
+    Function returns with global free_nondynamic_allocated_memory_003_gbl_ptr
+    referencing released storage
+  A global variable does not satisfy its annotations when control is
+  transferred. (Use -globstate to inhibit warning)
+   free_nondynamic_allocated_memory.c:48:7:
+   Storage free_nondynamic_allocated_memory_003_gbl_ptr released
+free_nondynamic_allocated_memory.c: (in function free_nondynamic_allocated_memory_005)
+free_nondynamic_allocated_memory.c:74:20:
+    Storage buf1 reachable from initial value is fresh (should be unqualified)
+  Storage derivable from a parameter does not match the alias kind expected for
+  the formal parameter. (Use -compmempass to inhibit warning)
+   free_nondynamic_allocated_memory.c:72:43: Fresh storage buf1 created
+free_nondynamic_allocated_memory.c:74:27:
+    Storage buf2 reachable from initial value is fresh (should be unqualified)
+   free_nondynamic_allocated_memory.c:73:43: Fresh storage buf2 created
+free_nondynamic_allocated_memory.c:78:6: Assignment of double to char:
+                                            buf2[0] = 10.0
+  Types are incompatible. (Use -type to inhibit warning)
+free_nondynamic_allocated_memory.c:82:3: Assignment of double to char:
+                                            *((*pbuf[i]) + j) = 5.0
+free_nondynamic_allocated_memory.c: (in function free_nondynamic_allocated_memory_006)
+free_nondynamic_allocated_memory.c:97:8: Variable ptr1 declared but not used
+  A variable is declared but never used. Use /*@unused@*/ in front of
+  declaration to suppress message. (Use -varuse to inhibit warning)
+free_nondynamic_allocated_memory.c:98:7: Variable ptr2 declared but not used
+free_nondynamic_allocated_memory.c:99:9: Variable ptr3 declared but not used
+free_nondynamic_allocated_memory.c: (in function free_nondynamic_allocated_memory_007)
+free_nondynamic_allocated_memory.c:114:8:
+    Test expression for while not boolean, type int: 1
+free_nondynamic_allocated_memory.c:115:7:
+    Function call may modify observer ptr: ptr
+   free_nondynamic_allocated_memory.c:113:12: Storage ptr becomes observer
+free_nondynamic_allocated_memory.c:115:7:
+    Observer storage ptr passed as only param: free (ptr)
+   free_nondynamic_allocated_memory.c:113:12: Storage ptr becomes observer
+free_nondynamic_allocated_memory.c: (in function free_nondynamic_allocated_memory_008)
+free_nondynamic_allocated_memory.c:128:7:
+    Function call may modify observer ptr: ptr
+   free_nondynamic_allocated_memory.c:125:12: Storage ptr becomes observer
+free_nondynamic_allocated_memory.c:128:7:
+    Observer storage ptr passed as only param: free (ptr)
+   free_nondynamic_allocated_memory.c:125:12: Storage ptr becomes observer
+free_nondynamic_allocated_memory.c:127:8:
+    Suspected infinite loop.  No value used in loop test (a, b) is modified by
+    test or loop body.
+  This appears to be an infinite loop. Nothing in the body of the loop or the
+  loop test modifies the value of the loop test. Perhaps the specification of a
+  function called in the loop body is missing a modification. (Use -infloops to
+  inhibit warning)
+free_nondynamic_allocated_memory.c: (in function free_nondynamic_allocated_memory_009)
+free_nondynamic_allocated_memory.c:141:7:
+    Function call may modify observer ptr: ptr
+   free_nondynamic_allocated_memory.c:138:12: Storage ptr becomes observer
+free_nondynamic_allocated_memory.c:141:7:
+    Observer storage ptr passed as only param: free (ptr)
+   free_nondynamic_allocated_memory.c:138:12: Storage ptr becomes observer
+free_nondynamic_allocated_memory.c:140:8:
+    Suspected infinite loop.  No value used in loop test (a, b) is modified by
+    test or loop body.
+free_nondynamic_allocated_memory.c: (in function free_nondynamic_allocated_memory_010)
+free_nondynamic_allocated_memory.c:155:8:
+    Function call may modify observer ptr: ptr
+   free_nondynamic_allocated_memory.c:154:13: Storage ptr becomes observer
+free_nondynamic_allocated_memory.c:155:8:
+    Observer storage ptr passed as only param: free (ptr)
+   free_nondynamic_allocated_memory.c:154:13: Storage ptr becomes observer
+free_nondynamic_allocated_memory.c: (in function free_nondynamic_allocated_memory_011)
+free_nondynamic_allocated_memory.c:170:8:
+    Function call may modify observer ptr: ptr
+   free_nondynamic_allocated_memory.c:169:13: Storage ptr becomes observer
+free_nondynamic_allocated_memory.c:170:8:
+    Observer storage ptr passed as only param: free (ptr)
+   free_nondynamic_allocated_memory.c:169:13: Storage ptr becomes observer
+free_nondynamic_allocated_memory.c: (in function free_nondynamic_allocated_memory_012)
+free_nondynamic_allocated_memory.c:187:8:
+    Function call may modify observer ptr: ptr
+   free_nondynamic_allocated_memory.c:181:12: Storage ptr becomes observer
+free_nondynamic_allocated_memory.c:187:8:
+    Observer storage ptr passed as only param: free (ptr)
+   free_nondynamic_allocated_memory.c:181:12: Storage ptr becomes observer
+free_nondynamic_allocated_memory.c: (in function free_nondynamic_allocated_memory_013)
+free_nondynamic_allocated_memory.c:208:12:
+    Arrow access from possibly null pointer new_struct: new_struct->next
+  A possibly null pointer is dereferenced.  Value is either the result of a
+  function which may return null (in which case, code should check it is not
+  null), or a global, parameter or structure field declared with the null
+  qualifier. (Use -nullderef to inhibit warning)
+   free_nondynamic_allocated_memory.c:206:58:
+   Storage new_struct may become null
+free_nondynamic_allocated_memory.c:208:2:
+    Immediate address &str assigned to implicitly only: new_struct->next = &str
+  An immediate address (result of & operator) is transferred inconsistently.
+  (Use -immediatetrans to inhibit warning)
+free_nondynamic_allocated_memory.c: (in function free_nondynamic_allocated_memory_014)
+free_nondynamic_allocated_memory.c:229:7:
+    Unqualified storage free_nondynamic_allocated_memory_str passed as only
+    param: free (free_nondynamic_allocated_memory_str)
+  Unqualified storage is transferred in an inconsistent way. (Use
+  -unqualifiedtrans to inhibit warning)
+free_nondynamic_allocated_memory.c:230:2:
+    Function returns with global free_nondynamic_allocated_memory_str
+    referencing released storage
+   free_nondynamic_allocated_memory.c:229:7:
+   Storage free_nondynamic_allocated_memory_str released
+free_nondynamic_allocated_memory.c: (in function free_nondynamic_allocated_memory_015_func_001)
+free_nondynamic_allocated_memory.c:239:7:
+    Unqualified storage free_nondynamic_allocated_memory_015_gbl_ptr passed as
+    only param: free (free_nondynamic_allocated_memory_015_gbl_ptr)
+free_nondynamic_allocated_memory.c:240:2:
+    Function returns with global free_nondynamic_allocated_memory_015_gbl_ptr
+    referencing released storage
+   free_nondynamic_allocated_memory.c:239:7:
+   Storage free_nondynamic_allocated_memory_015_gbl_ptr released
+free_nondynamic_allocated_memory.c: (in function free_nondynamic_allocated_memory_015)
+free_nondynamic_allocated_memory.c:244:2:
+    Observer storage assigned to unqualified reference:
+    free_nondynamic_allocated_memory_015_gbl_ptr = "STRING"
+   free_nondynamic_allocated_memory.c:244:49: Storage becomes observer
+free_nondynamic_allocated_memory.c:246:2:
+    Observer storage *free_nondynamic_allocated_memory_015_gbl_ptr reachable
+    from unqualified global
+   free_nondynamic_allocated_memory.c:244:49:
+   Storage *free_nondynamic_allocated_memory_015_gbl_ptr becomes observer
+free_nondynamic_allocated_memory.c: (in function free_nondynamic_allocated_memory_016_func_001)
+free_nondynamic_allocated_memory.c:256:2:
+    Observer storage assigned to unqualified reference:
+    free_nondynamic_allocated_memory_016_gbl_ptr = "STRING"
+   free_nondynamic_allocated_memory.c:256:49: Storage becomes observer
+free_nondynamic_allocated_memory.c:257:2:
+    Observer storage *free_nondynamic_allocated_memory_016_gbl_ptr reachable
+    from unqualified global
+   free_nondynamic_allocated_memory.c:256:49:
+   Storage *free_nondynamic_allocated_memory_016_gbl_ptr becomes observer
+free_nondynamic_allocated_memory.c: (in function free_nondynamic_allocated_memory_016_func_002)
+free_nondynamic_allocated_memory.c:262:10:
+    Unqualified storage free_nondynamic_allocated_memory_016_gbl_ptr passed as
+    only param: free (free_nondynamic_allocated_memory_016_gbl_ptr)
+   free_nondynamic_allocated_memory.c:256:2:
+   Storage free_nondynamic_allocated_memory_016_gbl_ptr changed <unknown
+   modification>
+free_nondynamic_allocated_memory.c:263:2:
+    Function returns with global free_nondynamic_allocated_memory_016_gbl_ptr
+    referencing released storage
+   free_nondynamic_allocated_memory.c:262:10:
+   Storage free_nondynamic_allocated_memory_016_gbl_ptr released
+free_nondynamic_allocated_memory.c:18:6:
+    Function exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_001
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   free_nondynamic_allocated_memory.c:24:1:
+   Definition of free_nondynamic_allocated_memory_001
+free_nondynamic_allocated_memory.c:31:6:
+    Function exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_002
+   free_nondynamic_allocated_memory.c:37:1:
+   Definition of free_nondynamic_allocated_memory_002
+free_nondynamic_allocated_memory.c:43:7:
+    Variable exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_003_gbl_ptr
+free_nondynamic_allocated_memory.c:45:6:
+    Function exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_003
+   free_nondynamic_allocated_memory.c:49:1:
+   Definition of free_nondynamic_allocated_memory_003
+free_nondynamic_allocated_memory.c:57:6:
+    Function exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_004
+   free_nondynamic_allocated_memory.c:63:1:
+   Definition of free_nondynamic_allocated_memory_004
+free_nondynamic_allocated_memory.c:70:6:
+    Function exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_005
+   free_nondynamic_allocated_memory.c:87:1:
+   Definition of free_nondynamic_allocated_memory_005
+free_nondynamic_allocated_memory.c:94:6:
+    Function exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_006
+   free_nondynamic_allocated_memory.c:104:1:
+   Definition of free_nondynamic_allocated_memory_006
+free_nondynamic_allocated_memory.c:111:6:
+    Function exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_007
+   free_nondynamic_allocated_memory.c:116:1:
+   Definition of free_nondynamic_allocated_memory_007
+free_nondynamic_allocated_memory.c:123:6:
+    Function exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_008
+   free_nondynamic_allocated_memory.c:129:1:
+   Definition of free_nondynamic_allocated_memory_008
+free_nondynamic_allocated_memory.c:136:6:
+    Function exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_009
+   free_nondynamic_allocated_memory.c:142:1:
+   Definition of free_nondynamic_allocated_memory_009
+free_nondynamic_allocated_memory.c:149:6:
+    Function exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_010
+   free_nondynamic_allocated_memory.c:157:1:
+   Definition of free_nondynamic_allocated_memory_010
+free_nondynamic_allocated_memory.c:164:6:
+    Function exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_011
+   free_nondynamic_allocated_memory.c:172:1:
+   Definition of free_nondynamic_allocated_memory_011
+free_nondynamic_allocated_memory.c:179:6:
+    Function exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_012
+   free_nondynamic_allocated_memory.c:189:1:
+   Definition of free_nondynamic_allocated_memory_012
+free_nondynamic_allocated_memory.c:204:6:
+    Function exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_013
+   free_nondynamic_allocated_memory.c:211:1:
+   Definition of free_nondynamic_allocated_memory_013
+free_nondynamic_allocated_memory.c:224:47:
+    Variable exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_str
+free_nondynamic_allocated_memory.c:225:6:
+    Function exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_014
+   free_nondynamic_allocated_memory.c:230:1:
+   Definition of free_nondynamic_allocated_memory_014
+free_nondynamic_allocated_memory.c:236:7:
+    Variable exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_015_gbl_ptr
+free_nondynamic_allocated_memory.c:237:6:
+    Function exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_015_func_001
+   free_nondynamic_allocated_memory.c:240:1:
+   Definition of free_nondynamic_allocated_memory_015_func_001
+free_nondynamic_allocated_memory.c:242:6:
+    Function exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_015
+   free_nondynamic_allocated_memory.c:246:1:
+   Definition of free_nondynamic_allocated_memory_015
+free_nondynamic_allocated_memory.c:252:7:
+    Variable exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_016_gbl_ptr
+free_nondynamic_allocated_memory.c:253:6:
+    Variable exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_016_gbl_var
+free_nondynamic_allocated_memory.c:254:6:
+    Function exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_016_func_001
+   free_nondynamic_allocated_memory.c:257:1:
+   Definition of free_nondynamic_allocated_memory_016_func_001
+free_nondynamic_allocated_memory.c:259:6:
+    Function exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_016_func_002
+   free_nondynamic_allocated_memory.c:263:1:
+   Definition of free_nondynamic_allocated_memory_016_func_002
+free_nondynamic_allocated_memory.c:265:6:
+    Function exported but not used outside free_nondynamic_allocated_memory:
+    free_nondynamic_allocated_memory_016
+   free_nondynamic_allocated_memory.c:270:1:
+   Definition of free_nondynamic_allocated_memory_016
+

@@ -1,0 +1,17 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+st_cross_thread_access.c: (in function st_cross_thread_access_001_tsk_001)
+st_cross_thread_access.c:47:2: Return value (type int) ignored:
+                                  pthread_mutex_lo...
+  Result returned by function call is not used. If this is intended, can cast
+  result to (void) to eliminate message. (Use -retvalint to inhibit warning)
+st_cross_thread_access.c:50:2: Return value (type int) ignored:
+                                  pthread_mutex_un...

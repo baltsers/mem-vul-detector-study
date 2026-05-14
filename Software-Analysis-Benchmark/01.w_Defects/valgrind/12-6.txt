@@ -1,0 +1,30 @@
+==69368== Memcheck, a memory error detector
+==69368== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==69368== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==69368== Command: ./01_w_Defects 12006
+==69368== 
+==69368== Invalid free() / delete / delete[] / realloc()
+==69368==    at 0x4C30D3B: free (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==69368==    by 0x40D710: double_free_006 (double_free.c:115)
+==69368==    by 0x40D97D: double_free_main (double_free.c:260)
+==69368==    by 0x401925: main (main.c:92)
+==69368==  Address 0x57ea480 is 0 bytes inside a block of size 1 free'd
+==69368==    at 0x4C30D3B: free (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==69368==    by 0x40D704: double_free_006 (double_free.c:113)
+==69368==    by 0x40D97D: double_free_main (double_free.c:260)
+==69368==    by 0x401925: main (main.c:92)
+==69368==  Block was alloc'd at
+==69368==    at 0x4C2FB0F: malloc (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==69368==    by 0x40D6F4: double_free_006 (double_free.c:111)
+==69368==    by 0x40D97D: double_free_main (double_free.c:260)
+==69368==    by 0x401925: main (main.c:92)
+==69368== 
+==69368== 
+==69368== HEAP SUMMARY:
+==69368==     in use at exit: 0 bytes in 0 blocks
+==69368==   total heap usage: 2 allocs, 3 frees, 1,025 bytes allocated
+==69368== 
+==69368== All heap blocks were freed -- no leaks are possible
+==69368== 
+==69368== For counts of detected and suppressed errors, rerun with: -v
+==69368== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)

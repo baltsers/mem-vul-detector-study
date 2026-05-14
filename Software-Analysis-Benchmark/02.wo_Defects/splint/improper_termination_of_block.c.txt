@@ -1,0 +1,33 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+improper_termination_of_block.c:18:6:
+    Function exported but not used outside improper_termination_of_block:
+    improper_termination_of_block_001
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   improper_termination_of_block.c:28:1:
+   Definition of improper_termination_of_block_001
+improper_termination_of_block.c:35:6:
+    Function exported but not used outside improper_termination_of_block:
+    improper_termination_of_block_002
+   improper_termination_of_block.c:45:1:
+   Definition of improper_termination_of_block_002
+improper_termination_of_block.c:52:6:
+    Function exported but not used outside improper_termination_of_block:
+    improper_termination_of_block_003
+   improper_termination_of_block.c:61:1:
+   Definition of improper_termination_of_block_003
+improper_termination_of_block.c:68:6:
+    Function exported but not used outside improper_termination_of_block:
+    improper_termination_of_block_004
+   improper_termination_of_block.c:79:1:
+   Definition of improper_termination_of_block_004
+

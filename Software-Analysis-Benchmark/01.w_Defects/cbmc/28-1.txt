@@ -1,0 +1,480 @@
+CBMC version 5.11 (cbmc-5.11) 64-bit x86_64 linux
+Parsing memory_allocation_failure.c
+Converting
+Type-checking memory_allocation_failure
+Generating GOTO Program
+Adding CPROVER library (x86_64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 8 object bits, 56 offset bits (default)
+Starting Bounded Model Checking
+Unwinding loop memory_allocation_failure_001.0 iteration 1 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 2 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 3 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 4 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 5 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 6 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 7 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 8 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 9 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 10 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 11 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 12 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 13 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 14 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 15 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 16 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 17 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 18 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 19 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 20 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 21 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 22 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 23 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 24 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 25 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+Unwinding loop memory_allocation_failure_001.0 iteration 26 file memory_allocation_failure.c line 39 function memory_allocation_failure_001 thread 0
+size of program expression: 1010 steps
+simple slicing removed 14 assignments
+Generated 182 VCC(s), 26 remaining after simplification
+Passing problem to propositional reduction
+converting SSA
+Running propositional reduction
+Post-processing
+Solving with MiniSAT 2.2.1 with simplifier
+7197 variables, 2702 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime decision procedure: 0.0106665s
+
+** Results:
+memory_allocation_failure.c function memory_allocation_failure_001
+[memory_allocation_failure_001.pointer_dereference.2] line 44 dereference failure: pointer invalid in buf[(signed long int)1]: SUCCESS
+[memory_allocation_failure_001.pointer_dereference.3] line 44 dereference failure: deallocated dynamic object in buf[(signed long int)1]: SUCCESS
+[memory_allocation_failure_001.pointer_dereference.4] line 44 dereference failure: dead object in buf[(signed long int)1]: SUCCESS
+[memory_allocation_failure_001.pointer_dereference.5] line 44 dereference failure: pointer outside dynamic object bounds in buf[(signed long int)1]: SUCCESS
+[memory_allocation_failure_001.pointer_dereference.6] line 44 dereference failure: pointer outside object bounds in buf[(signed long int)1]: SUCCESS
+[memory_allocation_failure_001.pointer_dereference.7] line 44 dereference failure: invalid integer address in buf[(signed long int)1]: SUCCESS
+[memory_allocation_failure_001.pointer_dereference.1] line 44 dereference failure: pointer NULL in buf[(signed long int)1]: SUCCESS
+
+memory_allocation_failure.c function memory_allocation_failure_002
+[memory_allocation_failure_002.pointer_dereference.3] line 59 dereference failure: deallocated dynamic object in ptr[i]: SUCCESS
+[memory_allocation_failure_002.pointer_dereference.7] line 59 dereference failure: invalid integer address in ptr[i]: SUCCESS
+[memory_allocation_failure_002.pointer_dereference.6] line 59 dereference failure: pointer outside object bounds in ptr[i]: SUCCESS
+[memory_allocation_failure_002.pointer_dereference.5] line 59 dereference failure: pointer outside dynamic object bounds in ptr[i]: SUCCESS
+[memory_allocation_failure_002.pointer_dereference.4] line 59 dereference failure: dead object in ptr[i]: SUCCESS
+[memory_allocation_failure_002.pointer_dereference.2] line 59 dereference failure: pointer invalid in ptr[i]: SUCCESS
+[memory_allocation_failure_002.pointer_dereference.1] line 59 dereference failure: pointer NULL in ptr[i]: SUCCESS
+
+memory_allocation_failure.c function memory_allocation_failure_003
+[memory_allocation_failure_003.pointer_dereference.1] line 75 dereference failure: pointer NULL in ptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.7] line 75 dereference failure: invalid integer address in ptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.6] line 75 dereference failure: pointer outside object bounds in ptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.5] line 75 dereference failure: pointer outside dynamic object bounds in ptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.4] line 75 dereference failure: dead object in ptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.3] line 75 dereference failure: deallocated dynamic object in ptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.2] line 75 dereference failure: pointer invalid in ptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.13] line 81 dereference failure: pointer outside object bounds in ptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.21] line 81 dereference failure: invalid integer address in ptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.20] line 81 dereference failure: pointer outside object bounds in ptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.19] line 81 dereference failure: pointer outside dynamic object bounds in ptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.18] line 81 dereference failure: dead object in ptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.17] line 81 dereference failure: deallocated dynamic object in ptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.16] line 81 dereference failure: pointer invalid in ptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.14] line 81 dereference failure: invalid integer address in ptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.8] line 81 dereference failure: pointer NULL in ptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.12] line 81 dereference failure: pointer outside dynamic object bounds in ptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.11] line 81 dereference failure: dead object in ptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.10] line 81 dereference failure: deallocated dynamic object in ptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.9] line 81 dereference failure: pointer invalid in ptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.15] line 81 dereference failure: pointer NULL in ptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.27] line 83 dereference failure: pointer outside object bounds in ptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.28] line 83 dereference failure: invalid integer address in ptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.26] line 83 dereference failure: pointer outside dynamic object bounds in ptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.25] line 83 dereference failure: dead object in ptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.24] line 83 dereference failure: deallocated dynamic object in ptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.23] line 83 dereference failure: pointer invalid in ptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_003.pointer_dereference.22] line 83 dereference failure: pointer NULL in ptr[(signed long int)i]: SUCCESS
+
+memory_allocation_failure.c function memory_allocation_failure_004
+[memory_allocation_failure_004.pointer_dereference.1] line 106 dereference failure: pointer NULL in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_004.pointer_dereference.2] line 106 dereference failure: pointer invalid in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_004.pointer_dereference.3] line 106 dereference failure: deallocated dynamic object in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_004.pointer_dereference.4] line 106 dereference failure: dead object in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_004.pointer_dereference.5] line 106 dereference failure: pointer outside dynamic object bounds in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_004.pointer_dereference.6] line 106 dereference failure: pointer outside object bounds in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_004.pointer_dereference.7] line 106 dereference failure: invalid integer address in ptr[(signed long int)1]: SUCCESS
+
+memory_allocation_failure.c function memory_allocation_failure_005_func_001
+[memory_allocation_failure_005_func_001.pointer_dereference.3] line 124 dereference failure: deallocated dynamic object in ((signed int *)vptr)[(signed long int)1]: SUCCESS
+[memory_allocation_failure_005_func_001.pointer_dereference.7] line 124 dereference failure: invalid integer address in ((signed int *)vptr)[(signed long int)1]: SUCCESS
+[memory_allocation_failure_005_func_001.pointer_dereference.6] line 124 dereference failure: pointer outside object bounds in ((signed int *)vptr)[(signed long int)1]: SUCCESS
+[memory_allocation_failure_005_func_001.pointer_dereference.5] line 124 dereference failure: pointer outside dynamic object bounds in ((signed int *)vptr)[(signed long int)1]: SUCCESS
+[memory_allocation_failure_005_func_001.pointer_dereference.4] line 124 dereference failure: dead object in ((signed int *)vptr)[(signed long int)1]: SUCCESS
+[memory_allocation_failure_005_func_001.pointer_dereference.2] line 124 dereference failure: pointer invalid in ((signed int *)vptr)[(signed long int)1]: SUCCESS
+[memory_allocation_failure_005_func_001.pointer_dereference.1] line 124 dereference failure: pointer NULL in ((signed int *)vptr)[(signed long int)1]: SUCCESS
+[memory_allocation_failure_005_func_001.pointer_dereference.8] line 131 dereference failure: pointer NULL in ((char *)vptr)[(signed long int)2]: SUCCESS
+[memory_allocation_failure_005_func_001.pointer_dereference.9] line 131 dereference failure: pointer invalid in ((char *)vptr)[(signed long int)2]: SUCCESS
+[memory_allocation_failure_005_func_001.pointer_dereference.10] line 131 dereference failure: deallocated dynamic object in ((char *)vptr)[(signed long int)2]: SUCCESS
+[memory_allocation_failure_005_func_001.pointer_dereference.11] line 131 dereference failure: dead object in ((char *)vptr)[(signed long int)2]: SUCCESS
+[memory_allocation_failure_005_func_001.pointer_dereference.12] line 131 dereference failure: pointer outside dynamic object bounds in ((char *)vptr)[(signed long int)2]: SUCCESS
+[memory_allocation_failure_005_func_001.pointer_dereference.13] line 131 dereference failure: pointer outside object bounds in ((char *)vptr)[(signed long int)2]: SUCCESS
+[memory_allocation_failure_005_func_001.pointer_dereference.14] line 131 dereference failure: invalid integer address in ((char *)vptr)[(signed long int)2]: SUCCESS
+[memory_allocation_failure_005_func_001.pointer_dereference.15] line 138 dereference failure: pointer NULL in ((float *)vptr)[(signed long int)3]: SUCCESS
+[memory_allocation_failure_005_func_001.pointer_dereference.21] line 138 dereference failure: invalid integer address in ((float *)vptr)[(signed long int)3]: SUCCESS
+[memory_allocation_failure_005_func_001.pointer_dereference.20] line 138 dereference failure: pointer outside object bounds in ((float *)vptr)[(signed long int)3]: SUCCESS
+[memory_allocation_failure_005_func_001.pointer_dereference.19] line 138 dereference failure: pointer outside dynamic object bounds in ((float *)vptr)[(signed long int)3]: SUCCESS
+[memory_allocation_failure_005_func_001.pointer_dereference.18] line 138 dereference failure: dead object in ((float *)vptr)[(signed long int)3]: SUCCESS
+[memory_allocation_failure_005_func_001.pointer_dereference.17] line 138 dereference failure: deallocated dynamic object in ((float *)vptr)[(signed long int)3]: SUCCESS
+[memory_allocation_failure_005_func_001.pointer_dereference.16] line 138 dereference failure: pointer invalid in ((float *)vptr)[(signed long int)3]: SUCCESS
+
+memory_allocation_failure.c function memory_allocation_failure_006_func_002
+[memory_allocation_failure_006_func_002.pointer_dereference.7] line 181 dereference failure: invalid integer address in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006_func_002.pointer_dereference.6] line 181 dereference failure: pointer outside object bounds in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006_func_002.pointer_dereference.5] line 181 dereference failure: pointer outside dynamic object bounds in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006_func_002.pointer_dereference.3] line 181 dereference failure: deallocated dynamic object in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006_func_002.pointer_dereference.2] line 181 dereference failure: pointer invalid in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006_func_002.pointer_dereference.1] line 181 dereference failure: pointer NULL in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006_func_002.pointer_dereference.4] line 181 dereference failure: dead object in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006_func_002.pointer_dereference.17] line 182 dereference failure: deallocated dynamic object in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i][(signed long int)0]: SUCCESS
+[memory_allocation_failure_006_func_002.pointer_dereference.21] line 182 dereference failure: invalid integer address in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i][(signed long int)0]: SUCCESS
+[memory_allocation_failure_006_func_002.pointer_dereference.20] line 182 dereference failure: pointer outside object bounds in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i][(signed long int)0]: SUCCESS
+[memory_allocation_failure_006_func_002.pointer_dereference.19] line 182 dereference failure: pointer outside dynamic object bounds in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i][(signed long int)0]: SUCCESS
+[memory_allocation_failure_006_func_002.pointer_dereference.18] line 182 dereference failure: dead object in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i][(signed long int)0]: SUCCESS
+[memory_allocation_failure_006_func_002.pointer_dereference.16] line 182 dereference failure: pointer invalid in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i][(signed long int)0]: SUCCESS
+[memory_allocation_failure_006_func_002.pointer_dereference.15] line 182 dereference failure: pointer NULL in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i][(signed long int)0]: SUCCESS
+[memory_allocation_failure_006_func_002.pointer_dereference.14] line 182 dereference failure: invalid integer address in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006_func_002.pointer_dereference.13] line 182 dereference failure: pointer outside object bounds in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006_func_002.pointer_dereference.12] line 182 dereference failure: pointer outside dynamic object bounds in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006_func_002.pointer_dereference.11] line 182 dereference failure: dead object in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006_func_002.pointer_dereference.10] line 182 dereference failure: deallocated dynamic object in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006_func_002.pointer_dereference.9] line 182 dereference failure: pointer invalid in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006_func_002.pointer_dereference.8] line 182 dereference failure: pointer NULL in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+
+memory_allocation_failure.c function memory_allocation_failure_006
+[memory_allocation_failure_006.pointer_dereference.1] line 199 dereference failure: pointer NULL in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006.pointer_dereference.2] line 199 dereference failure: pointer invalid in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006.pointer_dereference.3] line 199 dereference failure: deallocated dynamic object in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006.pointer_dereference.4] line 199 dereference failure: dead object in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006.pointer_dereference.5] line 199 dereference failure: pointer outside dynamic object bounds in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006.pointer_dereference.6] line 199 dereference failure: pointer outside object bounds in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006.pointer_dereference.7] line 199 dereference failure: invalid integer address in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006.pointer_dereference.12] line 202 dereference failure: pointer outside dynamic object bounds in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006.pointer_dereference.13] line 202 dereference failure: pointer outside object bounds in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006.pointer_dereference.14] line 202 dereference failure: invalid integer address in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006.pointer_dereference.8] line 202 dereference failure: pointer NULL in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006.pointer_dereference.10] line 202 dereference failure: deallocated dynamic object in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006.pointer_dereference.9] line 202 dereference failure: pointer invalid in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_006.pointer_dereference.11] line 202 dereference failure: dead object in memory_allocation_failure_006_gbl_doubleptr[(signed long int)i]: SUCCESS
+
+memory_allocation_failure.c function memory_allocation_failure_007_func_001
+[memory_allocation_failure_007_func_001.pointer_dereference.12] line 222 dereference failure: pointer outside dynamic object bounds in str1[(signed long int)((static_var - (unsigned int)j) - (unsigned int)1)]: SUCCESS
+[memory_allocation_failure_007_func_001.pointer_dereference.14] line 222 dereference failure: invalid integer address in str1[(signed long int)((static_var - (unsigned int)j) - (unsigned int)1)]: SUCCESS
+[memory_allocation_failure_007_func_001.pointer_dereference.13] line 222 dereference failure: pointer outside object bounds in str1[(signed long int)((static_var - (unsigned int)j) - (unsigned int)1)]: SUCCESS
+[memory_allocation_failure_007_func_001.pointer_dereference.11] line 222 dereference failure: dead object in str1[(signed long int)((static_var - (unsigned int)j) - (unsigned int)1)]: SUCCESS
+[memory_allocation_failure_007_func_001.pointer_dereference.10] line 222 dereference failure: deallocated dynamic object in str1[(signed long int)((static_var - (unsigned int)j) - (unsigned int)1)]: SUCCESS
+[memory_allocation_failure_007_func_001.pointer_dereference.9] line 222 dereference failure: pointer invalid in str1[(signed long int)((static_var - (unsigned int)j) - (unsigned int)1)]: SUCCESS
+[memory_allocation_failure_007_func_001.pointer_dereference.8] line 222 dereference failure: pointer NULL in str1[(signed long int)((static_var - (unsigned int)j) - (unsigned int)1)]: SUCCESS
+[memory_allocation_failure_007_func_001.pointer_dereference.6] line 222 dereference failure: pointer outside object bounds in memory_allocation_failure_007_str_gbl[(signed long int)j]: SUCCESS
+[memory_allocation_failure_007_func_001.pointer_dereference.5] line 222 dereference failure: pointer outside dynamic object bounds in memory_allocation_failure_007_str_gbl[(signed long int)j]: SUCCESS
+[memory_allocation_failure_007_func_001.pointer_dereference.4] line 222 dereference failure: dead object in memory_allocation_failure_007_str_gbl[(signed long int)j]: SUCCESS
+[memory_allocation_failure_007_func_001.pointer_dereference.1] line 222 dereference failure: pointer NULL in memory_allocation_failure_007_str_gbl[(signed long int)j]: SUCCESS
+[memory_allocation_failure_007_func_001.pointer_dereference.3] line 222 dereference failure: deallocated dynamic object in memory_allocation_failure_007_str_gbl[(signed long int)j]: SUCCESS
+[memory_allocation_failure_007_func_001.pointer_dereference.2] line 222 dereference failure: pointer invalid in memory_allocation_failure_007_str_gbl[(signed long int)j]: SUCCESS
+[memory_allocation_failure_007_func_001.pointer_dereference.7] line 222 dereference failure: invalid integer address in memory_allocation_failure_007_str_gbl[(signed long int)j]: SUCCESS
+[memory_allocation_failure_007_func_001.pointer_dereference.17] line 224 dereference failure: deallocated dynamic object in memory_allocation_failure_007_str_gbl[(signed long int)static_var]: SUCCESS
+[memory_allocation_failure_007_func_001.pointer_dereference.21] line 224 dereference failure: invalid integer address in memory_allocation_failure_007_str_gbl[(signed long int)static_var]: SUCCESS
+[memory_allocation_failure_007_func_001.pointer_dereference.20] line 224 dereference failure: pointer outside object bounds in memory_allocation_failure_007_str_gbl[(signed long int)static_var]: SUCCESS
+[memory_allocation_failure_007_func_001.pointer_dereference.19] line 224 dereference failure: pointer outside dynamic object bounds in memory_allocation_failure_007_str_gbl[(signed long int)static_var]: SUCCESS
+[memory_allocation_failure_007_func_001.pointer_dereference.18] line 224 dereference failure: dead object in memory_allocation_failure_007_str_gbl[(signed long int)static_var]: SUCCESS
+[memory_allocation_failure_007_func_001.pointer_dereference.16] line 224 dereference failure: pointer invalid in memory_allocation_failure_007_str_gbl[(signed long int)static_var]: SUCCESS
+[memory_allocation_failure_007_func_001.pointer_dereference.15] line 224 dereference failure: pointer NULL in memory_allocation_failure_007_str_gbl[(signed long int)static_var]: SUCCESS
+
+memory_allocation_failure.c function memory_allocation_failure_009_func_002
+[memory_allocation_failure_009_func_002.pointer_dereference.1] line 292 dereference failure: pointer NULL in *cptr: SUCCESS
+[memory_allocation_failure_009_func_002.pointer_dereference.7] line 292 dereference failure: invalid integer address in *cptr: SUCCESS
+[memory_allocation_failure_009_func_002.pointer_dereference.6] line 292 dereference failure: pointer outside object bounds in *cptr: SUCCESS
+[memory_allocation_failure_009_func_002.pointer_dereference.5] line 292 dereference failure: pointer outside dynamic object bounds in *cptr: SUCCESS
+[memory_allocation_failure_009_func_002.pointer_dereference.3] line 292 dereference failure: deallocated dynamic object in *cptr: SUCCESS
+[memory_allocation_failure_009_func_002.pointer_dereference.2] line 292 dereference failure: pointer invalid in *cptr: SUCCESS
+[memory_allocation_failure_009_func_002.pointer_dereference.4] line 292 dereference failure: dead object in *cptr: SUCCESS
+
+memory_allocation_failure.c function memory_allocation_failure_010_func_002
+[memory_allocation_failure_010_func_002.pointer_dereference.1] line 330 dereference failure: pointer NULL in *((signed int *)(char *)((char *)memory_allocation_failure_010_arr_gbl + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_010_func_002.pointer_dereference.2] line 330 dereference failure: pointer invalid in *((signed int *)(char *)((char *)memory_allocation_failure_010_arr_gbl + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_010_func_002.pointer_dereference.3] line 330 dereference failure: deallocated dynamic object in *((signed int *)(char *)((char *)memory_allocation_failure_010_arr_gbl + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_010_func_002.pointer_dereference.4] line 330 dereference failure: dead object in *((signed int *)(char *)((char *)memory_allocation_failure_010_arr_gbl + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_010_func_002.pointer_dereference.5] line 330 dereference failure: pointer outside dynamic object bounds in *((signed int *)(char *)((char *)memory_allocation_failure_010_arr_gbl + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_010_func_002.pointer_dereference.6] line 330 dereference failure: pointer outside object bounds in *((signed int *)(char *)((char *)memory_allocation_failure_010_arr_gbl + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_010_func_002.pointer_dereference.7] line 330 dereference failure: invalid integer address in *((signed int *)(char *)((char *)memory_allocation_failure_010_arr_gbl + (signed long int)0ul)): SUCCESS
+
+memory_allocation_failure.c function memory_allocation_failure_010
+[memory_allocation_failure_010.pointer_dereference.1] line 346 dereference failure: pointer NULL in *((signed int *)(char *)((char *)memory_allocation_failure_010_arr_gbl + (signed long int)4ul)): SUCCESS
+[memory_allocation_failure_010.pointer_dereference.7] line 346 dereference failure: invalid integer address in *((signed int *)(char *)((char *)memory_allocation_failure_010_arr_gbl + (signed long int)4ul)): SUCCESS
+[memory_allocation_failure_010.pointer_dereference.6] line 346 dereference failure: pointer outside object bounds in *((signed int *)(char *)((char *)memory_allocation_failure_010_arr_gbl + (signed long int)4ul)): SUCCESS
+[memory_allocation_failure_010.pointer_dereference.5] line 346 dereference failure: pointer outside dynamic object bounds in *((signed int *)(char *)((char *)memory_allocation_failure_010_arr_gbl + (signed long int)4ul)): SUCCESS
+[memory_allocation_failure_010.pointer_dereference.4] line 346 dereference failure: dead object in *((signed int *)(char *)((char *)memory_allocation_failure_010_arr_gbl + (signed long int)4ul)): SUCCESS
+[memory_allocation_failure_010.pointer_dereference.3] line 346 dereference failure: deallocated dynamic object in *((signed int *)(char *)((char *)memory_allocation_failure_010_arr_gbl + (signed long int)4ul)): SUCCESS
+[memory_allocation_failure_010.pointer_dereference.2] line 346 dereference failure: pointer invalid in *((signed int *)(char *)((char *)memory_allocation_failure_010_arr_gbl + (signed long int)4ul)): SUCCESS
+
+memory_allocation_failure.c function memory_allocation_failure_011_func_002
+[memory_allocation_failure_011_func_002.pointer_dereference.7] line 388 dereference failure: invalid integer address in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011_func_002.pointer_dereference.6] line 388 dereference failure: pointer outside object bounds in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011_func_002.pointer_dereference.3] line 388 dereference failure: deallocated dynamic object in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011_func_002.pointer_dereference.5] line 388 dereference failure: pointer outside dynamic object bounds in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011_func_002.pointer_dereference.2] line 388 dereference failure: pointer invalid in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011_func_002.pointer_dereference.1] line 388 dereference failure: pointer NULL in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011_func_002.pointer_dereference.4] line 388 dereference failure: dead object in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011_func_002.pointer_dereference.19] line 389 dereference failure: pointer outside dynamic object bounds in *((signed int **)(char *)((char *)byte_extract_little_endian(*memory_allocation_failure_011_gbl_u1, 0l, memory_allocation_failure_011_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_011_func_002.pointer_dereference.21] line 389 dereference failure: invalid integer address in *((signed int **)(char *)((char *)byte_extract_little_endian(*memory_allocation_failure_011_gbl_u1, 0l, memory_allocation_failure_011_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_011_func_002.pointer_dereference.20] line 389 dereference failure: pointer outside object bounds in *((signed int **)(char *)((char *)byte_extract_little_endian(*memory_allocation_failure_011_gbl_u1, 0l, memory_allocation_failure_011_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_011_func_002.pointer_dereference.18] line 389 dereference failure: dead object in *((signed int **)(char *)((char *)byte_extract_little_endian(*memory_allocation_failure_011_gbl_u1, 0l, memory_allocation_failure_011_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_011_func_002.pointer_dereference.17] line 389 dereference failure: deallocated dynamic object in *((signed int **)(char *)((char *)byte_extract_little_endian(*memory_allocation_failure_011_gbl_u1, 0l, memory_allocation_failure_011_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_011_func_002.pointer_dereference.16] line 389 dereference failure: pointer invalid in *((signed int **)(char *)((char *)byte_extract_little_endian(*memory_allocation_failure_011_gbl_u1, 0l, memory_allocation_failure_011_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_011_func_002.pointer_dereference.15] line 389 dereference failure: pointer NULL in *((signed int **)(char *)((char *)byte_extract_little_endian(*memory_allocation_failure_011_gbl_u1, 0l, memory_allocation_failure_011_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_011_func_002.pointer_dereference.13] line 389 dereference failure: pointer outside object bounds in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011_func_002.pointer_dereference.12] line 389 dereference failure: pointer outside dynamic object bounds in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011_func_002.pointer_dereference.11] line 389 dereference failure: dead object in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011_func_002.pointer_dereference.14] line 389 dereference failure: invalid integer address in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011_func_002.pointer_dereference.10] line 389 dereference failure: deallocated dynamic object in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011_func_002.pointer_dereference.9] line 389 dereference failure: pointer invalid in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011_func_002.pointer_dereference.8] line 389 dereference failure: pointer NULL in *memory_allocation_failure_011_gbl_u1: SUCCESS
+
+memory_allocation_failure.c function memory_allocation_failure_011
+[memory_allocation_failure_011.pointer_dereference.12] line 399 dereference failure: pointer outside dynamic object bounds in *((signed int **)(char *)((char *)byte_extract_little_endian(*p, 0l, memory_allocation_failure_011_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_011.pointer_dereference.13] line 399 dereference failure: pointer outside object bounds in *((signed int **)(char *)((char *)byte_extract_little_endian(*p, 0l, memory_allocation_failure_011_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_011.pointer_dereference.14] line 399 dereference failure: invalid integer address in *((signed int **)(char *)((char *)byte_extract_little_endian(*p, 0l, memory_allocation_failure_011_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_011.pointer_dereference.15] line 399 dereference failure: pointer NULL in byte_extract_little_endian(*p, 0l, memory_allocation_failure_011_s_001 *)->a[(signed long int)1]: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.16] line 399 dereference failure: pointer invalid in byte_extract_little_endian(*p, 0l, memory_allocation_failure_011_s_001 *)->a[(signed long int)1]: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.17] line 399 dereference failure: deallocated dynamic object in byte_extract_little_endian(*p, 0l, memory_allocation_failure_011_s_001 *)->a[(signed long int)1]: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.18] line 399 dereference failure: dead object in byte_extract_little_endian(*p, 0l, memory_allocation_failure_011_s_001 *)->a[(signed long int)1]: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.19] line 399 dereference failure: pointer outside dynamic object bounds in byte_extract_little_endian(*p, 0l, memory_allocation_failure_011_s_001 *)->a[(signed long int)1]: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.20] line 399 dereference failure: pointer outside object bounds in byte_extract_little_endian(*p, 0l, memory_allocation_failure_011_s_001 *)->a[(signed long int)1]: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.21] line 399 dereference failure: invalid integer address in byte_extract_little_endian(*p, 0l, memory_allocation_failure_011_s_001 *)->a[(signed long int)1]: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.6] line 399 dereference failure: pointer outside object bounds in *p: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.10] line 399 dereference failure: deallocated dynamic object in *((signed int **)(char *)((char *)byte_extract_little_endian(*p, 0l, memory_allocation_failure_011_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_011.pointer_dereference.1] line 399 dereference failure: pointer NULL in *p: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.2] line 399 dereference failure: pointer invalid in *p: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.3] line 399 dereference failure: deallocated dynamic object in *p: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.4] line 399 dereference failure: dead object in *p: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.5] line 399 dereference failure: pointer outside dynamic object bounds in *p: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.7] line 399 dereference failure: invalid integer address in *p: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.8] line 399 dereference failure: pointer NULL in *((signed int **)(char *)((char *)byte_extract_little_endian(*p, 0l, memory_allocation_failure_011_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_011.pointer_dereference.9] line 399 dereference failure: pointer invalid in *((signed int **)(char *)((char *)byte_extract_little_endian(*p, 0l, memory_allocation_failure_011_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_011.pointer_dereference.11] line 399 dereference failure: dead object in *((signed int **)(char *)((char *)byte_extract_little_endian(*p, 0l, memory_allocation_failure_011_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_011.pointer_dereference.35] line 401 dereference failure: invalid integer address in *((signed int **)(char *)((char *)byte_extract_little_endian(*memory_allocation_failure_011_gbl_u1, 0l, memory_allocation_failure_011_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_011.pointer_dereference.34] line 401 dereference failure: pointer outside object bounds in *((signed int **)(char *)((char *)byte_extract_little_endian(*memory_allocation_failure_011_gbl_u1, 0l, memory_allocation_failure_011_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_011.pointer_dereference.33] line 401 dereference failure: pointer outside dynamic object bounds in *((signed int **)(char *)((char *)byte_extract_little_endian(*memory_allocation_failure_011_gbl_u1, 0l, memory_allocation_failure_011_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_011.pointer_dereference.32] line 401 dereference failure: dead object in *((signed int **)(char *)((char *)byte_extract_little_endian(*memory_allocation_failure_011_gbl_u1, 0l, memory_allocation_failure_011_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_011.pointer_dereference.31] line 401 dereference failure: deallocated dynamic object in *((signed int **)(char *)((char *)byte_extract_little_endian(*memory_allocation_failure_011_gbl_u1, 0l, memory_allocation_failure_011_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_011.pointer_dereference.27] line 401 dereference failure: pointer outside object bounds in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.30] line 401 dereference failure: pointer invalid in *((signed int **)(char *)((char *)byte_extract_little_endian(*memory_allocation_failure_011_gbl_u1, 0l, memory_allocation_failure_011_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_011.pointer_dereference.28] line 401 dereference failure: invalid integer address in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.26] line 401 dereference failure: pointer outside dynamic object bounds in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.25] line 401 dereference failure: dead object in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.24] line 401 dereference failure: deallocated dynamic object in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.23] line 401 dereference failure: pointer invalid in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.22] line 401 dereference failure: pointer NULL in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.29] line 401 dereference failure: pointer NULL in *((signed int **)(char *)((char *)byte_extract_little_endian(*memory_allocation_failure_011_gbl_u1, 0l, memory_allocation_failure_011_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_allocation_failure_011.pointer_dereference.41] line 402 dereference failure: pointer outside object bounds in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.42] line 402 dereference failure: invalid integer address in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.40] line 402 dereference failure: pointer outside dynamic object bounds in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.39] line 402 dereference failure: dead object in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.38] line 402 dereference failure: deallocated dynamic object in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.37] line 402 dereference failure: pointer invalid in *memory_allocation_failure_011_gbl_u1: SUCCESS
+[memory_allocation_failure_011.pointer_dereference.36] line 402 dereference failure: pointer NULL in *memory_allocation_failure_011_gbl_u1: SUCCESS
+
+memory_allocation_failure.c function memory_allocation_failure_012_func_002
+[memory_allocation_failure_012_func_002.pointer_dereference.1] line 429 dereference failure: pointer NULL in pbuf[(signed long int)0]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.2] line 429 dereference failure: pointer invalid in pbuf[(signed long int)0]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.3] line 429 dereference failure: deallocated dynamic object in pbuf[(signed long int)0]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.4] line 429 dereference failure: dead object in pbuf[(signed long int)0]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.5] line 429 dereference failure: pointer outside dynamic object bounds in pbuf[(signed long int)0]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.6] line 429 dereference failure: pointer outside object bounds in pbuf[(signed long int)0]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.7] line 429 dereference failure: invalid integer address in pbuf[(signed long int)0]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.9] line 430 dereference failure: pointer invalid in pbuf[(signed long int)1]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.14] line 430 dereference failure: invalid integer address in pbuf[(signed long int)1]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.13] line 430 dereference failure: pointer outside object bounds in pbuf[(signed long int)1]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.12] line 430 dereference failure: pointer outside dynamic object bounds in pbuf[(signed long int)1]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.10] line 430 dereference failure: deallocated dynamic object in pbuf[(signed long int)1]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.8] line 430 dereference failure: pointer NULL in pbuf[(signed long int)1]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.11] line 430 dereference failure: dead object in pbuf[(signed long int)1]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.15] line 431 dereference failure: pointer NULL in pbuf[(signed long int)2]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.16] line 431 dereference failure: pointer invalid in pbuf[(signed long int)2]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.17] line 431 dereference failure: deallocated dynamic object in pbuf[(signed long int)2]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.18] line 431 dereference failure: dead object in pbuf[(signed long int)2]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.19] line 431 dereference failure: pointer outside dynamic object bounds in pbuf[(signed long int)2]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.20] line 431 dereference failure: pointer outside object bounds in pbuf[(signed long int)2]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.21] line 431 dereference failure: invalid integer address in pbuf[(signed long int)2]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.22] line 432 dereference failure: pointer NULL in pbuf[(signed long int)3]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.28] line 432 dereference failure: invalid integer address in pbuf[(signed long int)3]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.27] line 432 dereference failure: pointer outside object bounds in pbuf[(signed long int)3]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.26] line 432 dereference failure: pointer outside dynamic object bounds in pbuf[(signed long int)3]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.25] line 432 dereference failure: dead object in pbuf[(signed long int)3]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.24] line 432 dereference failure: deallocated dynamic object in pbuf[(signed long int)3]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.23] line 432 dereference failure: pointer invalid in pbuf[(signed long int)3]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.34] line 433 dereference failure: pointer outside object bounds in pbuf[(signed long int)4]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.35] line 433 dereference failure: invalid integer address in pbuf[(signed long int)4]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.33] line 433 dereference failure: pointer outside dynamic object bounds in pbuf[(signed long int)4]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.31] line 433 dereference failure: deallocated dynamic object in pbuf[(signed long int)4]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.29] line 433 dereference failure: pointer NULL in pbuf[(signed long int)4]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.30] line 433 dereference failure: pointer invalid in pbuf[(signed long int)4]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.32] line 433 dereference failure: dead object in pbuf[(signed long int)4]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.42] line 435 dereference failure: invalid integer address in pbuf[(signed long int)1]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.49] line 435 dereference failure: invalid integer address in pbuf[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.48] line 435 dereference failure: pointer outside object bounds in pbuf[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.47] line 435 dereference failure: pointer outside dynamic object bounds in pbuf[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.46] line 435 dereference failure: dead object in pbuf[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.45] line 435 dereference failure: deallocated dynamic object in pbuf[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.44] line 435 dereference failure: pointer invalid in pbuf[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.43] line 435 dereference failure: pointer NULL in pbuf[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.41] line 435 dereference failure: pointer outside object bounds in pbuf[(signed long int)1]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.40] line 435 dereference failure: pointer outside dynamic object bounds in pbuf[(signed long int)1]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.39] line 435 dereference failure: dead object in pbuf[(signed long int)1]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.38] line 435 dereference failure: deallocated dynamic object in pbuf[(signed long int)1]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.37] line 435 dereference failure: pointer invalid in pbuf[(signed long int)1]: SUCCESS
+[memory_allocation_failure_012_func_002.pointer_dereference.36] line 435 dereference failure: pointer NULL in pbuf[(signed long int)1]: SUCCESS
+
+memory_allocation_failure.c function memory_allocation_failure_012
+[memory_allocation_failure_012.pointer_dereference.7] line 445 dereference failure: invalid integer address in ptr[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_012.pointer_dereference.6] line 445 dereference failure: pointer outside object bounds in ptr[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_012.pointer_dereference.5] line 445 dereference failure: pointer outside dynamic object bounds in ptr[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_012.pointer_dereference.3] line 445 dereference failure: deallocated dynamic object in ptr[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_012.pointer_dereference.2] line 445 dereference failure: pointer invalid in ptr[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_012.pointer_dereference.1] line 445 dereference failure: pointer NULL in ptr[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_012.pointer_dereference.4] line 445 dereference failure: dead object in ptr[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_012.pointer_dereference.8] line 450 dereference failure: pointer NULL in ptr[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_012.pointer_dereference.9] line 450 dereference failure: pointer invalid in ptr[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_012.pointer_dereference.10] line 450 dereference failure: deallocated dynamic object in ptr[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_012.pointer_dereference.11] line 450 dereference failure: dead object in ptr[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_012.pointer_dereference.12] line 450 dereference failure: pointer outside dynamic object bounds in ptr[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_012.pointer_dereference.13] line 450 dereference failure: pointer outside object bounds in ptr[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_012.pointer_dereference.14] line 450 dereference failure: invalid integer address in ptr[(signed long int)1][(signed long int)1]: SUCCESS
+
+memory_allocation_failure.c function memory_allocation_failure_013
+[memory_allocation_failure_013.pointer_dereference.4] line 489 dereference failure: dead object in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.7] line 489 dereference failure: invalid integer address in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.6] line 489 dereference failure: pointer outside object bounds in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.5] line 489 dereference failure: pointer outside dynamic object bounds in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.3] line 489 dereference failure: deallocated dynamic object in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.2] line 489 dereference failure: pointer invalid in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.1] line 489 dereference failure: pointer NULL in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.8] line 495 dereference failure: pointer NULL in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.9] line 495 dereference failure: pointer invalid in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.10] line 495 dereference failure: deallocated dynamic object in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.11] line 495 dereference failure: dead object in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.12] line 495 dereference failure: pointer outside dynamic object bounds in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.13] line 495 dereference failure: pointer outside object bounds in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.14] line 495 dereference failure: invalid integer address in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.21] line 497 dereference failure: invalid integer address in dptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.20] line 497 dereference failure: pointer outside object bounds in dptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.19] line 497 dereference failure: pointer outside dynamic object bounds in dptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.17] line 497 dereference failure: deallocated dynamic object in dptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.18] line 497 dereference failure: dead object in dptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.15] line 497 dereference failure: pointer NULL in dptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.16] line 497 dereference failure: pointer invalid in dptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.22] line 500 dereference failure: pointer NULL in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.23] line 500 dereference failure: pointer invalid in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.24] line 500 dereference failure: deallocated dynamic object in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.25] line 500 dereference failure: dead object in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.26] line 500 dereference failure: pointer outside dynamic object bounds in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.27] line 500 dereference failure: pointer outside object bounds in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.28] line 500 dereference failure: invalid integer address in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.34] line 502 dereference failure: pointer outside object bounds in dptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.42] line 502 dereference failure: invalid integer address in dptr[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.41] line 502 dereference failure: pointer outside object bounds in dptr[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.40] line 502 dereference failure: pointer outside dynamic object bounds in dptr[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.39] line 502 dereference failure: dead object in dptr[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.38] line 502 dereference failure: deallocated dynamic object in dptr[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.37] line 502 dereference failure: pointer invalid in dptr[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.36] line 502 dereference failure: pointer NULL in dptr[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.35] line 502 dereference failure: invalid integer address in dptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.33] line 502 dereference failure: pointer outside dynamic object bounds in dptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.32] line 502 dereference failure: dead object in dptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.31] line 502 dereference failure: deallocated dynamic object in dptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.30] line 502 dereference failure: pointer invalid in dptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.29] line 502 dereference failure: pointer NULL in dptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.43] line 512 dereference failure: pointer NULL in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.49] line 512 dereference failure: invalid integer address in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.48] line 512 dereference failure: pointer outside object bounds in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.47] line 512 dereference failure: pointer outside dynamic object bounds in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.45] line 512 dereference failure: deallocated dynamic object in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.44] line 512 dereference failure: pointer invalid in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_013.pointer_dereference.46] line 512 dereference failure: dead object in dptr[(signed long int)i]: SUCCESS
+
+memory_allocation_failure.c function memory_allocation_failure_014_func_001
+[memory_allocation_failure_014_func_001.pointer_dereference.1] line 542 dereference failure: pointer NULL in p[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_allocation_failure_014_func_001.pointer_dereference.2] line 542 dereference failure: deallocated dynamic object in p[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_allocation_failure_014_func_001.pointer_dereference.3] line 542 dereference failure: dead object in p[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_allocation_failure_014_func_001.pointer_dereference.4] line 542 dereference failure: pointer outside dynamic object bounds in p[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_allocation_failure_014_func_001.pointer_dereference.5] line 542 dereference failure: pointer outside object bounds in p[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_allocation_failure_014_func_001.pointer_dereference.6] line 542 dereference failure: invalid integer address in p[(signed long int)i][(signed long int)j]: SUCCESS
+
+memory_allocation_failure.c function memory_allocation_failure_014
+[memory_allocation_failure_014.pointer_dereference.1] line 567 dereference failure: pointer NULL in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.7] line 567 dereference failure: invalid integer address in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.6] line 567 dereference failure: pointer outside object bounds in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.5] line 567 dereference failure: pointer outside dynamic object bounds in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.4] line 567 dereference failure: dead object in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.3] line 567 dereference failure: deallocated dynamic object in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.2] line 567 dereference failure: pointer invalid in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.14] line 575 dereference failure: invalid integer address in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.13] line 575 dereference failure: pointer outside object bounds in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.12] line 575 dereference failure: pointer outside dynamic object bounds in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.10] line 575 dereference failure: deallocated dynamic object in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.9] line 575 dereference failure: pointer invalid in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.8] line 575 dereference failure: pointer NULL in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.11] line 575 dereference failure: dead object in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.15] line 579 dereference failure: pointer NULL in dptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.16] line 579 dereference failure: pointer invalid in dptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.17] line 579 dereference failure: deallocated dynamic object in dptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.18] line 579 dereference failure: dead object in dptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.19] line 579 dereference failure: pointer outside dynamic object bounds in dptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.20] line 579 dereference failure: pointer outside object bounds in dptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.21] line 579 dereference failure: invalid integer address in dptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.24] line 586 dereference failure: dead object in ptr1[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.27] line 586 dereference failure: invalid integer address in ptr1[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.26] line 586 dereference failure: pointer outside object bounds in ptr1[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.25] line 586 dereference failure: pointer outside dynamic object bounds in ptr1[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.23] line 586 dereference failure: deallocated dynamic object in ptr1[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.22] line 586 dereference failure: pointer NULL in ptr1[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.28] line 596 dereference failure: pointer NULL in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.29] line 596 dereference failure: pointer invalid in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.30] line 596 dereference failure: deallocated dynamic object in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.31] line 596 dereference failure: dead object in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.32] line 596 dereference failure: pointer outside dynamic object bounds in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.33] line 596 dereference failure: pointer outside object bounds in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.34] line 596 dereference failure: invalid integer address in ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.36] line 602 dereference failure: deallocated dynamic object in ptr1[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.40] line 602 dereference failure: invalid integer address in ptr1[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.39] line 602 dereference failure: pointer outside object bounds in ptr1[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.37] line 602 dereference failure: dead object in ptr1[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.35] line 602 dereference failure: pointer NULL in ptr1[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.38] line 602 dereference failure: pointer outside dynamic object bounds in ptr1[(signed long int)1][(signed long int)1]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.41] line 614 dereference failure: pointer NULL in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.42] line 614 dereference failure: pointer invalid in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.43] line 614 dereference failure: deallocated dynamic object in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.44] line 614 dereference failure: dead object in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.45] line 614 dereference failure: pointer outside dynamic object bounds in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.46] line 614 dereference failure: pointer outside object bounds in dptr[(signed long int)i]: SUCCESS
+[memory_allocation_failure_014.pointer_dereference.47] line 614 dereference failure: invalid integer address in dptr[(signed long int)i]: SUCCESS
+
+memory_allocation_failure.c function memory_allocation_failure_015_func_003
+[memory_allocation_failure_015_func_003.pointer_dereference.3] line 660 dereference failure: deallocated dynamic object in memory_allocation_failure_015_gbl_ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_015_func_003.pointer_dereference.7] line 660 dereference failure: invalid integer address in memory_allocation_failure_015_gbl_ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_015_func_003.pointer_dereference.6] line 660 dereference failure: pointer outside object bounds in memory_allocation_failure_015_gbl_ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_015_func_003.pointer_dereference.5] line 660 dereference failure: pointer outside dynamic object bounds in memory_allocation_failure_015_gbl_ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_015_func_003.pointer_dereference.4] line 660 dereference failure: dead object in memory_allocation_failure_015_gbl_ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_015_func_003.pointer_dereference.2] line 660 dereference failure: pointer invalid in memory_allocation_failure_015_gbl_ptr[(signed long int)1]: SUCCESS
+[memory_allocation_failure_015_func_003.pointer_dereference.1] line 660 dereference failure: pointer NULL in memory_allocation_failure_015_gbl_ptr[(signed long int)1]: SUCCESS
+
+memory_allocation_failure.c function memory_allocation_failure_016
+[memory_allocation_failure_016.pointer_dereference.1] line 709 dereference failure: pointer NULL in ptr1[(signed long int)1]: SUCCESS
+[memory_allocation_failure_016.pointer_dereference.2] line 709 dereference failure: pointer invalid in ptr1[(signed long int)1]: SUCCESS
+[memory_allocation_failure_016.pointer_dereference.3] line 709 dereference failure: deallocated dynamic object in ptr1[(signed long int)1]: SUCCESS
+[memory_allocation_failure_016.pointer_dereference.4] line 709 dereference failure: dead object in ptr1[(signed long int)1]: SUCCESS
+[memory_allocation_failure_016.pointer_dereference.5] line 709 dereference failure: pointer outside dynamic object bounds in ptr1[(signed long int)1]: SUCCESS
+[memory_allocation_failure_016.pointer_dereference.6] line 709 dereference failure: pointer outside object bounds in ptr1[(signed long int)1]: SUCCESS
+[memory_allocation_failure_016.pointer_dereference.7] line 709 dereference failure: invalid integer address in ptr1[(signed long int)1]: SUCCESS
+
+** 0 of 389 failed (1 iteration)
+VERIFICATION SUCCESSFUL

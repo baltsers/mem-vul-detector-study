@@ -1,0 +1,15 @@
+SAFECode:Violation Type 0x4 when accessing  0x7ffec0a8e340 at IP=0x4188f6
+
+=======+++++++    SAFECODE RUNTIME ALERT +++++++=======
+= Error type                            :	Freeing Non-Heap Object Error
+= CWE ID                                :	590
+= Faulting pointer                      :	0x7ffec0a8e340
+= Program counter                       :	0x4188f6
+= Fault PC Source                       :	/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/free_nondynamic_allocated_memory.c:229
+=
+= Object allocated at PC                :	0x4183ac
+= Allocated in Source File              :	free_nondynamic_allocated_memory_main:42
+= Object start                          :	0x7ffec0a8e340
+= Object length                         :	0x10
+munmap_chunk(): invalid pointer
+Aborted (core dumped)

@@ -1,0 +1,301 @@
+SAFECode: Fault!
+ unprotect error: Failed to make shadow page accessible 
+: Cannot allocate memory
+SAFECode:Violation Type 0x1 when accessing  0x4 at IP=0x407bb8
+
+=======+++++++    SAFECODE RUNTIME ALERT +++++++=======
+= Error type                            :	Use After Free Error
+= CWE ID                                :	120
+= Faulting pointer                      :	0x4
+= Program counter                       :	0x407bb8
+= Fault PC Source                       :	UNKNOWN:0
+=
+= Object allocated at PC                :	0x407bb1
+= Allocated in Source File              :	/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:644
+= Object allocation sequence number     :	1
+SAFECode: Fault!
+ unprotect error: Failed to make shadow page accessible 
+: Cannot allocate memory
+SAFECode:Violation Type 0x1 when accessing  0x4 at IP=0x407bb8
+
+=======+++++++    SAFECODE RUNTIME ALERT +++++++=======
+= Error type                            :	Use After Free Error
+= CWE ID                                :	120
+= Faulting pointer                      :	0x4
+= Program counter                       :	0x407bb8
+= Fault PC Source                       :	UNKNOWN:0
+=
+= Object allocated at PC                :	0x407bb1
+= Allocated in Source File              :	/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:644
+= Object allocation sequence number     :	1
+SAFECode: Fault!
+ unprotect error: Failed to make shadow page accessible 
+: Cannot allocate memory
+SAFECode:Violation Type 0x1 when accessing  0x4 at IP=0x407bb8
+
+=======+++++++    SAFECODE RUNTIME ALERT +++++++=======
+= Error type                            :	Use After Free Error
+= CWE ID                                :	120
+= Faulting pointer                      :	0x4
+= Program counter                       :	0x407bb8
+= Fault PC Source                       :	UNKNOWN:0
+=
+= Object allocated at PC                :	0x407bb1
+= Allocated in Source File              :	/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:644
+= Object allocation sequence number     :	1
+SAFECode: Fault!
+ unprotect error: Failed to make shadow page accessible 
+: Cannot allocate memory
+SAFECode:Violation Type 0x1 when accessing  0x4 at IP=0x407bb8
+
+=======+++++++    SAFECODE RUNTIME ALERT +++++++=======
+= Error type                            :	Use After Free Error
+= CWE ID                                :	120
+= Faulting pointer                      :	0x4
+= Program counter                       :	0x407bb8
+= Fault PC Source                       :	UNKNOWN:0
+=
+= Object allocated at PC                :	0x407bb1
+= Allocated in Source File              :	/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:644
+= Object allocation sequence number     :	1
+SAFECode: Fault!
+ unprotect error: Failed to make shadow page accessible 
+: Cannot allocate memory
+SAFECode:Violation Type 0x1 when accessing  0x4 at IP=0x407bb8
+
+=======+++++++    SAFECODE RUNTIME ALERT +++++++=======
+= Error type                            :	Use After Free Error
+= CWE ID                                :	120
+= Faulting pointer                      :	0x4
+= Program counter                       :	0x407bb8
+= Fault PC Source                       :	UNKNOWN:0
+=
+= Object allocated at PC                :	0x407bb1
+= Allocated in Source File              :	/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:644
+= Object allocation sequence number     :	1
+SAFECode: Fault!
+ unprotect error: Failed to make shadow page accessible 
+: Cannot allocate memory
+SAFECode:Violation Type 0x1 when accessing  0x4 at IP=0x407bb8
+
+=======+++++++    SAFECODE RUNTIME ALERT +++++++=======
+= Error type                            :	Use After Free Error
+= CWE ID                                :	120
+= Faulting pointer                      :	0x4
+= Program counter                       :	0x407bb8
+= Fault PC Source                       :	UNKNOWN:0
+=
+= Object allocated at PC                :	0x407bb1
+= Allocated in Source File              :	/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:644
+= Object allocation sequence number     :	1
+SAFECode: Fault!
+ unprotect error: Failed to make shadow page accessible 
+: Cannot allocate memory
+SAFECode:Violation Type 0x1 when accessing  0x4 at IP=0x407bb8
+
+=======+++++++    SAFECODE RUNTIME ALERT +++++++=======
+= Error type                            :	Use After Free Error
+= CWE ID                                :	120
+= Faulting pointer                      :	0x4
+= Program counter                       :	0x407bb8
+= Fault PC Source                       :	UNKNOWN:0
+=
+= Object allocated at PC                :	0x407bb1
+= Allocated in Source File              :	/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:644
+= Object allocation sequence number     :	1
+SAFECode: Fault!
+ unprotect error: Failed to make shadow page accessible 
+: Cannot allocate memory
+SAFECode:Violation Type 0x1 when accessing  0x4 at IP=0x407bb8
+
+=======+++++++    SAFECODE RUNTIME ALERT +++++++=======
+= Error type                            :	Use After Free Error
+= CWE ID                                :	120
+= Faulting pointer                      :	0x4
+= Program counter                       :	0x407bb8
+= Fault PC Source                       :	UNKNOWN:0
+=
+= Object allocated at PC                :	0x407bb1
+= Allocated in Source File              :	/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:644
+= Object allocation sequence number     :	1
+SAFECode: Fault!
+ unprotect error: Failed to make shadow page accessible 
+: Cannot allocate memory
+SAFECode:Violation Type 0x1 when accessing  0x4 at IP=0x407bb8
+
+=======+++++++    SAFECODE RUNTIME ALERT +++++++=======
+= Error type                            :	Use After Free Error
+= CWE ID                                :	120
+= Faulting pointer                      :	0x4
+= Program counter                       :	0x407bb8
+= Fault PC Source                       :	UNKNOWN:0
+=
+= Object allocated at PC                :	0x407bb1
+= Allocated in Source File              :	/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:644
+= Object allocation sequence number     :	1
+SAFECode: Fault!
+ unprotect error: Failed to make shadow page accessible 
+: Cannot allocate memory
+SAFECode:Violation Type 0x1 when accessing  0x4 at IP=0x407bb8
+
+=======+++++++    SAFECODE RUNTIME ALERT +++++++=======
+= Error type                            :	Use After Free Error
+= CWE ID                                :	120
+= Faulting pointer                      :	0x4
+= Program counter                       :	0x407bb8
+= Fault PC Source                       :	UNKNOWN:0
+=
+= Object allocated at PC                :	0x407bb1
+= Allocated in Source File              :	/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:644
+= Object allocation sequence number     :	1
+SAFECode: Fault!
+ unprotect error: Failed to make shadow page accessible 
+: Cannot allocate memory
+SAFECode:Violation Type 0x1 when accessing  0x4 at IP=0x407bb8
+
+=======+++++++    SAFECODE RUNTIME ALERT +++++++=======
+= Error type                            :	Use After Free Error
+= CWE ID                                :	120
+= Faulting pointer                      :	0x4
+= Program counter                       :	0x407bb8
+= Fault PC Source                       :	UNKNOWN:0
+=
+= Object allocated at PC                :	0x407bb1
+= Allocated in Source File              :	/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:644
+= Object allocation sequence number     :	1
+SAFECode: Fault!
+ unprotect error: Failed to make shadow page accessible 
+: Cannot allocate memory
+SAFECode:Violation Type 0x1 when accessing  0x4 at IP=0x407bb8
+
+=======+++++++    SAFECODE RUNTIME ALERT +++++++=======
+= Error type                            :	Use After Free Error
+= CWE ID                                :	120
+= Faulting pointer                      :	0x4
+= Program counter                       :	0x407bb8
+= Fault PC Source                       :	UNKNOWN:0
+=
+= Object allocated at PC                :	0x407bb1
+= Allocated in Source File              :	/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:644
+= Object allocation sequence number     :	1
+SAFECode: Fault!
+ unprotect error: Failed to make shadow page accessible 
+: Cannot allocate memory
+SAFECode:Violation Type 0x1 when accessing  0x4 at IP=0x407bb8
+
+=======+++++++    SAFECODE RUNTIME ALERT +++++++=======
+= Error type                            :	Use After Free Error
+= CWE ID                                :	120
+= Faulting pointer                      :	0x4
+= Program counter                       :	0x407bb8
+= Fault PC Source                       :	UNKNOWN:0
+=
+= Object allocated at PC                :	0x407bb1
+= Allocated in Source File              :	/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:644
+= Object allocation sequence number     :	1
+SAFECode: Fault!
+ unprotect error: Failed to make shadow page accessible 
+: Cannot allocate memory
+SAFECode:Violation Type 0x1 when accessing  0x4 at IP=0x407bb8
+
+=======+++++++    SAFECODE RUNTIME ALERT +++++++=======
+= Error type                            :	Use After Free Error
+= CWE ID                                :	120
+= Faulting pointer                      :	0x4
+= Program counter                       :	0x407bb8
+= Fault PC Source                       :	UNKNOWN:0
+=
+= Object allocated at PC                :	0x407bb1
+= Allocated in Source File              :	/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:644
+= Object allocation sequence number     :	1
+SAFECode: Fault!
+ unprotect error: Failed to make shadow page accessible 
+: Cannot allocate memory
+SAFECode:Violation Type 0x1 when accessing  0x4 at IP=0x407bb8
+
+=======+++++++    SAFECODE RUNTIME ALERT +++++++=======
+= Error type                            :	Use After Free Error
+= CWE ID                                :	120
+= Faulting pointer                      :	0x4
+= Program counter                       :	0x407bb8
+= Fault PC Source                       :	UNKNOWN:0
+=
+= Object allocated at PC                :	0x407bb1
+= Allocated in Source File              :	/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:644
+= Object allocation sequence number     :	1
+SAFECode: Fault!
+ unprotect error: Failed to make shadow page accessible 
+: Cannot allocate memory
+SAFECode:Violation Type 0x1 when accessing  0x4 at IP=0x407bb8
+
+=======+++++++    SAFECODE RUNTIME ALERT +++++++=======
+= Error type                            :	Use After Free Error
+= CWE ID                                :	120
+= Faulting pointer                      :	0x4
+= Program counter                       :	0x407bb8
+= Fault PC Source                       :	UNKNOWN:0
+=
+= Object allocated at PC                :	0x407bb1
+= Allocated in Source File              :	/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:644
+= Object allocation sequence number     :	1
+SAFECode: Fault!
+ unprotect error: Failed to make shadow page accessible 
+: Cannot allocate memory
+SAFECode:Violation Type 0x1 when accessing  0x4 at IP=0x407bb8
+
+=======+++++++    SAFECODE RUNTIME ALERT +++++++=======
+= Error type                            :	Use After Free Error
+= CWE ID                                :	120
+= Faulting pointer                      :	0x4
+= Program counter                       :	0x407bb8
+= Fault PC Source                       :	UNKNOWN:0
+=
+= Object allocated at PC                :	0x407bb1
+= Allocated in Source File              :	/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:644
+= Object allocation sequence number     :	1
+SAFECode: Fault!
+ unprotect error: Failed to make shadow page accessible 
+: Cannot allocate memory
+SAFECode:Violation Type 0x1 when accessing  0x4 at IP=0x407bb8
+
+=======+++++++    SAFECODE RUNTIME ALERT +++++++=======
+= Error type                            :	Use After Free Error
+= CWE ID                                :	120
+= Faulting pointer                      :	0x4
+= Program counter                       :	0x407bb8
+= Fault PC Source                       :	UNKNOWN:0
+=
+= Object allocated at PC                :	0x407bb1
+= Allocated in Source File              :	/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:644
+= Object allocation sequence number     :	1
+SAFECode: Fault!
+ unprotect error: Failed to make shadow page accessible 
+: Cannot allocate memory
+SAFECode:Violation Type 0x1 when accessing  0x4 at IP=0x407bb8
+
+=======+++++++    SAFECODE RUNTIME ALERT +++++++=======
+= Error type                            :	Use After Free Error
+= CWE ID                                :	120
+= Faulting pointer                      :	0x4
+= Program counter                       :	0x407bb8
+= Fault PC Source                       :	UNKNOWN:0
+=
+= Object allocated at PC                :	0x407bb1
+= Allocated in Source File              :	/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:644
+= Object allocation sequence number     :	1
+SAFECode: Fault!
+ unprotect error: Failed to make shadow page accessible 
+: Cannot allocate memory
+SAFECode:Violation Type 0x1 when accessing  0x4 at IP=0x407bb8
+
+=======+++++++    SAFECODE RUNTIME ALERT +++++++=======
+= Error type                            :	Use After Free Error
+= CWE ID                                :	120
+= Faulting pointer                      :	0x4
+= Program counter                       :	0x407bb8
+= Fault PC Source                       :	UNKNOWN:0
+=
+= Object allocated at PC                :	0x407bb1
+= Allocated in Source File              :	/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:644
+= Object allocation sequence number     :	1
+Aborted (core dumped)

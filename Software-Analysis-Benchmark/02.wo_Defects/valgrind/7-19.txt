@@ -1,0 +1,14 @@
+==74478== Memcheck, a memory error detector
+==74478== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==74478== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==74478== Command: ./02_wo_Defects 7019
+==74478== 
+==74478== 
+==74478== HEAP SUMMARY:
+==74478==     in use at exit: 0 bytes in 0 blocks
+==74478==   total heap usage: 1 allocs, 1 frees, 1,024 bytes allocated
+==74478== 
+==74478== All heap blocks were freed -- no leaks are possible
+==74478== 
+==74478== For counts of detected and suppressed errors, rerun with: -v
+==74478== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

@@ -1,0 +1,32 @@
+==71071== Memcheck, a memory error detector
+==71071== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==71071== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==71071== Command: ./01_w_Defects 17013
+==71071== 
+==71071== Invalid write of size 8
+==71071==    at 0x411928: free_null_pointer_013 (free_null_pointer.c:483)
+==71071==    by 0x411CCF: free_null_pointer_main (free_null_pointer.c:632)
+==71071==    by 0x4019CF: main (main.c:122)
+==71071==  Address 0x18 is not stack'd, malloc'd or (recently) free'd
+==71071== 
+==71071== 
+==71071== Process terminating with default action of signal 11 (SIGSEGV)
+==71071==  Access not within mapped region at address 0x18
+==71071==    at 0x411928: free_null_pointer_013 (free_null_pointer.c:483)
+==71071==    by 0x411CCF: free_null_pointer_main (free_null_pointer.c:632)
+==71071==    by 0x4019CF: main (main.c:122)
+==71071==  If you believe this happened as a result of a stack
+==71071==  overflow in your program's main thread (unlikely but
+==71071==  possible), you can try to increase the size of the
+==71071==  main thread stack using the --main-stacksize= flag.
+==71071==  The main thread stack size used in this run was 8388608.
+==71071== 
+==71071== HEAP SUMMARY:
+==71071==     in use at exit: 0 bytes in 0 blocks
+==71071==   total heap usage: 1 allocs, 1 frees, 1,024 bytes allocated
+==71071== 
+==71071== All heap blocks were freed -- no leaks are possible
+==71071== 
+==71071== For counts of detected and suppressed errors, rerun with: -v
+==71071== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)
+Segmentation fault (core dumped)

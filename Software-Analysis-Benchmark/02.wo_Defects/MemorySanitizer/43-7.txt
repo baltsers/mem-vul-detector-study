@@ -1,0 +1,14 @@
+Uninitialized bytes in __interceptor_strlen at offset 1 inside [0x7ffc66b2f320, 7)
+==20607==WARNING: MemorySanitizer: use-of-uninitialized-value
+    #0 0x53553f in st_underrun_007_func_001 /home/ynong/Download/Software-Analysis-Benchmark/02.wo_Defects/st_underrun.c:233:13
+    #1 0x535c0b in st_underrun_007 /home/ynong/Download/Software-Analysis-Benchmark/02.wo_Defects/st_underrun.c:260:3
+    #2 0x5363e7 in st_underrun_main /home/ynong/Download/Software-Analysis-Benchmark/02.wo_Defects/st_underrun.c:304:3
+    #3 0x4ab6a9 in main /home/ynong/Download/Software-Analysis-Benchmark/02.wo_Defects/main.c:281:3
+    #4 0x7f1ea475cb96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #5 0x41b599 in _start (/home/ynong/Download/Software-Analysis-Benchmark/02.wo_Defects/02_wo_Defects+0x41b599)
+
+  Uninitialized value was created by an allocation of 's' in the stack frame of function 'st_underrun_007'
+    #0 0x535a60 in st_underrun_007 /home/ynong/Download/Software-Analysis-Benchmark/02.wo_Defects/st_underrun.c:250
+
+SUMMARY: MemorySanitizer: use-of-uninitialized-value /home/ynong/Download/Software-Analysis-Benchmark/02.wo_Defects/st_underrun.c:233:13 in st_underrun_007_func_001
+Exiting

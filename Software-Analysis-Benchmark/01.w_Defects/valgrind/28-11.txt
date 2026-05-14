@@ -1,0 +1,16 @@
+==38116== Memcheck, a memory error detector
+==38116== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==38116== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==38116== Command: ./01_w_Defects 28011
+==38116== 
+==38116== Warning: set address range perms: large range [0x59e43040, 0x126b0fce8) (undefined)
+==38116== Warning: set address range perms: large range [0x59e43028, 0x126b0fd00) (noaccess)
+==38116== 
+==38116== HEAP SUMMARY:
+==38116==     in use at exit: 0 bytes in 0 blocks
+==38116==   total heap usage: 4 allocs, 4 frees, 3,435,974,860 bytes allocated
+==38116== 
+==38116== All heap blocks were freed -- no leaks are possible
+==38116== 
+==38116== For counts of detected and suppressed errors, rerun with: -v
+==38116== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

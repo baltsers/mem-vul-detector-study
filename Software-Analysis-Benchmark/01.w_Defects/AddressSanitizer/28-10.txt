@@ -1,0 +1,14 @@
+
+=================================================================
+==66060==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 34359738000 byte(s) in 429496725 object(s) allocated from:
+    #0 0x4c6633 in malloc /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:146:3
+    #1 0x4fcb79 in memory_allocation_failure_010_func_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:320:84
+    #2 0x4fcb79 in memory_allocation_failure_010_func_002 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:328
+    #3 0x4fcb79 in memory_allocation_failure_010 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:345
+    #4 0x4fcb79 in memory_allocation_failure_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:773
+    #5 0x4f705a in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:188:3
+    #6 0x7f18c6d12b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+
+SUMMARY: AddressSanitizer: 34359738000 byte(s) leaked in 429496725 allocation(s).

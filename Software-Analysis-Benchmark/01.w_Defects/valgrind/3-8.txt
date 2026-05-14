@@ -1,0 +1,48 @@
+==72151== Memcheck, a memory error detector
+==72151== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==72151== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==72151== Command: ./01_w_Defects 3008
+==72151== 
+==72151== Invalid read of size 8
+==72151==    at 0x4046F1: dynamic_buffer_underrun_008 (buffer_underrun_dynamic.c:154)
+==72151==    by 0x4056E8: dynamic_buffer_underrun_main (buffer_underrun_dynamic.c:829)
+==72151==    by 0x4017F3: main (main.c:38)
+==72151==  Address 0x57ea478 is 8 bytes before a block of size 40 alloc'd
+==72151==    at 0x4C31B25: calloc (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==72151==    by 0x40468C: dynamic_buffer_underrun_008 (buffer_underrun_dynamic.c:144)
+==72151==    by 0x4056E8: dynamic_buffer_underrun_main (buffer_underrun_dynamic.c:829)
+==72151==    by 0x4017F3: main (main.c:38)
+==72151== 
+==72151== Invalid write of size 4
+==72151==    at 0x404704: dynamic_buffer_underrun_008 (buffer_underrun_dynamic.c:154)
+==72151==    by 0x4056E8: dynamic_buffer_underrun_main (buffer_underrun_dynamic.c:829)
+==72151==    by 0x4017F3: main (main.c:38)
+==72151==  Address 0x0 is not stack'd, malloc'd or (recently) free'd
+==72151== 
+==72151== 
+==72151== Process terminating with default action of signal 11 (SIGSEGV)
+==72151==  Access not within mapped region at address 0x0
+==72151==    at 0x404704: dynamic_buffer_underrun_008 (buffer_underrun_dynamic.c:154)
+==72151==    by 0x4056E8: dynamic_buffer_underrun_main (buffer_underrun_dynamic.c:829)
+==72151==    by 0x4017F3: main (main.c:38)
+==72151==  If you believe this happened as a result of a stack
+==72151==  overflow in your program's main thread (unlikely but
+==72151==  possible), you can try to increase the size of the
+==72151==  main thread stack using the --main-stacksize= flag.
+==72151==  The main thread stack size used in this run was 8388608.
+==72151== 
+==72151== HEAP SUMMARY:
+==72151==     in use at exit: 140 bytes in 6 blocks
+==72151==   total heap usage: 7 allocs, 1 frees, 1,164 bytes allocated
+==72151== 
+==72151== LEAK SUMMARY:
+==72151==    definitely lost: 0 bytes in 0 blocks
+==72151==    indirectly lost: 0 bytes in 0 blocks
+==72151==      possibly lost: 0 bytes in 0 blocks
+==72151==    still reachable: 140 bytes in 6 blocks
+==72151==         suppressed: 0 bytes in 0 blocks
+==72151== Rerun with --leak-check=full to see details of leaked memory
+==72151== 
+==72151== For counts of detected and suppressed errors, rerun with: -v
+==72151== ERROR SUMMARY: 2 errors from 2 contexts (suppressed: 0 from 0)
+Segmentation fault (core dumped)

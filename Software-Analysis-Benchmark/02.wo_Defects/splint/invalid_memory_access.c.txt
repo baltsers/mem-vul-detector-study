@@ -1,0 +1,104 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+invalid_memory_access.c: (in function invalid_memory_access_001)
+invalid_memory_access.c:40:14: Value *ptr used before definition
+  An rvalue is used that may not be initialized to a value on some execution
+  path. (Use -usedef to inhibit warning)
+invalid_memory_access.c:49:2: Fresh storage ptr not released before return
+  A memory leak has been detected. Storage allocated locally is not released
+  before the last reference to it is lost. (Use -mustfreefresh to inhibit
+  warning)
+   invalid_memory_access.c:33:20: Fresh storage ptr created
+invalid_memory_access.c: (in function invalid_memory_access_002)
+invalid_memory_access.c:66:30: Variable ptr used before definition
+invalid_memory_access.c:74:10: Value *dptr used before definition
+invalid_memory_access.c:88:2: Fresh storage dptr not released before return
+   invalid_memory_access.c:64:10: Fresh storage dptr created
+invalid_memory_access.c: (in function invalid_memory_access_003)
+invalid_memory_access.c:113:17: Variable c used after being released
+  Memory is used after it has been released (either by passing as an only param
+  or assigning to an only global). (Use -usereleased to inhibit warning)
+   invalid_memory_access.c:106:15: Storage c released
+invalid_memory_access.c:114:2: Function returns with non-null global psink
+                                  referencing null storage
+  A global variable does not satisfy its annotations when control is
+  transferred. (Use -globstate to inhibit warning)
+   invalid_memory_access.c:113:17: Storage psink may become null
+invalid_memory_access.c: (in function invalid_memory_access_004)
+invalid_memory_access.c:124:8: Test expression for if not boolean, type int:
+                                  staticflag1
+  Test expression type is not boolean or int. (Use -predboolint to inhibit
+  warning)
+invalid_memory_access.c:129:22: Function memset expects arg 2 to be int gets
+                                   char: 'A'
+  A character constant is used as an int. Use +charintliteral to allow
+  character constants to be used as ints.  (This is safe since the actual type
+  of a char constant is int.)
+invalid_memory_access.c: (in function invalid_memory_access_005)
+invalid_memory_access.c:152:28: Function calloc expects arg 1 to be size_t gets
+                                   int: count
+  To allow arbitrary integral types to match any integral type, use
+  +matchanyintegral.
+invalid_memory_access.c: (in function invalid_memory_access_006)
+invalid_memory_access.c:174:21: Storage buf1 reachable from initial value is
+                                   fresh (should be unqualified)
+  Storage derivable from a parameter does not match the alias kind expected for
+  the formal parameter. (Use -compmempass to inhibit warning)
+   invalid_memory_access.c:169:46: Fresh storage buf1 created
+invalid_memory_access.c:174:28: Storage buf2 reachable from initial value is
+                                   fresh (should be unqualified)
+   invalid_memory_access.c:170:46: Fresh storage buf2 created
+invalid_memory_access.c:174:35: Storage buf3 reachable from initial value is
+                                   fresh (should be unqualified)
+   invalid_memory_access.c:171:46: Fresh storage buf3 created
+invalid_memory_access.c:174:42: Storage buf4 reachable from initial value is
+                                   fresh (should be unqualified)
+   invalid_memory_access.c:172:46: Fresh storage buf4 created
+invalid_memory_access.c:174:49: Storage buf5 reachable from initial value is
+                                   fresh (should be unqualified)
+   invalid_memory_access.c:173:46: Fresh storage buf5 created
+invalid_memory_access.c: (in function invalid_memory_access_007)
+invalid_memory_access.c:208:3: Index of possibly null pointer ptr: ptr
+  A possibly null pointer is dereferenced.  Value is either the result of a
+  function which may return null (in which case, code should check it is not
+  null), or a global, parameter or structure field declared with the null
+  qualifier. (Use -nullderef to inhibit warning)
+   invalid_memory_access.c:204:15: Storage ptr may become null
+invalid_memory_access.c:212:10: Unallocated storage *ptr passed as out
+                                   parameter to strcpy: *(ptr + i)
+invalid_memory_access.c:213:11: Unallocated storage ptr[] passed as out
+                                   parameter: ptr[i]
+invalid_memory_access.c: (in function invalid_memory_access_009)
+invalid_memory_access.c:274:7: Arrow access from possibly null pointer p->s1:
+                                  p->s1->a
+   invalid_memory_access.c:269:10: Storage p->s1 may become null
+invalid_memory_access.c:274:2: Field p->s1->a used before definition
+invalid_memory_access.c:276:12: Arrow access from possibly null pointer u->s1:
+                                   u->s1->a
+   invalid_memory_access.c:269:10: Storage u->s1 may become null
+invalid_memory_access.c:276:7: Unallocated storage u->s1->a passed as out
+                                  parameter: u->s1->a
+invalid_memory_access.c: (in function invalid_memory_access_func_010)
+invalid_memory_access.c:290:2: Function returns with possibly null storage
+                                  derivable from parameter *Ptr
+  A possibly null pointer is reachable from a parameter or global variable that
+  is not declared using a /*@null@*/ annotation. (Use -nullstate to inhibit
+  warning)
+   invalid_memory_access.c:289:9: Storage *Ptr may become null
+invalid_memory_access.c:290:2: Function returns storage Ptr reachable from
+    parameter not completely defined (**Ptr is undefined)
+  Storage derivable from a parameter, return value or global is not defined.
+  Use /*@out@*/ to denote passed or returned storage which need not be defined.
+  (Use -compdef to inhibit warning)
+   invalid_memory_access.c:289:9: Storage **Ptr allocated
+invalid_memory_access.c: (in function invalid_memory_access_010)
+invalid_memory_access.c:296:35: Passed storage &ptr1 not completely defined:
+                                   invalid_memory_access_func_010 (..., &ptr1)

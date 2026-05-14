@@ -1,0 +1,50 @@
+=================================================================
+==64286==ERROR: AddressSanitizer: stack-buffer-underflow on address 0x7ffd9861589c at pc 0x000000540498 bp 0x7ffd98615870 sp 0x7ffd98615868
+READ of size 4 at 0x7ffd9861589c thread T0
+    #0 0x540497 in underrun_st_004 /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/underrun_st.c:55:8
+    #1 0x54123b in underrun_st_main /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/underrun_st.c:219:3
+    #2 0x4f9d5e in main /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/main.c:284:3
+    #3 0x7fb188f40b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #4 0x41ad39 in _start (/home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ad39)
+
+Address 0x7ffd9861589c is located in stack of thread T0 at offset 28 in frame
+    #0 0x54034f in underrun_st_004 /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/underrun_st.c:50
+
+  This frame has 1 object(s):
+    [32, 52) 'buf' (line 51) <== Memory access at offset 28 underflows this variable
+HINT: this may be a false positive if your program uses some custom stack unwind mechanism, swapcontext or vfork
+      (longjmp and C++ exceptions *are* supported)
+SUMMARY: AddressSanitizer: stack-buffer-underflow /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/underrun_st.c:55:8 in underrun_st_004
+Shadow bytes around the buggy address:
+  0x1000330baac0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x1000330baad0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x1000330baae0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x1000330baaf0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x1000330bab00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+=>0x1000330bab10: f1 f1 f1[f1]00 00 04 f3 f3 f3 f3 f3 00 00 00 00
+  0x1000330bab20: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x1000330bab30: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x1000330bab40: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x1000330bab50: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x1000330bab60: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+  Shadow gap:              cc
+==64286==ABORTING

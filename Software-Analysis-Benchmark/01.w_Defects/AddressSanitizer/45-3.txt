@@ -1,0 +1,16 @@
+AddressSanitizer:DEADLYSIGNAL
+=================================================================
+==70381==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000000 (pc 0x7f4dcde38646 bp 0x7fff0b69b3f0 sp 0x7fff0b69ab78 T0)
+==70381==The signal is caused by a READ memory access.
+==70381==Hint: address points to the zero page.
+    #0 0x7f4dcde38645  (/lib/x86_64-linux-gnu/libc.so.6+0xb1645)
+    #1 0x4b059f in __interceptor_strcpy /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_interceptors.cc:430:22
+    #2 0x530484 in uninit_memory_access_003 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/uninit_memory_access.c:53:3
+    #3 0x530484 in uninit_memory_access_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/uninit_memory_access.c:473
+    #4 0x4f7577 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:290:3
+    #5 0x7f4dcdda8b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #6 0x41ac89 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ac89)
+
+AddressSanitizer can not provide additional info.
+SUMMARY: AddressSanitizer: SEGV (/lib/x86_64-linux-gnu/libc.so.6+0xb1645) 
+==70381==ABORTING

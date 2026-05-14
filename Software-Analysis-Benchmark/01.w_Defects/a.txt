@@ -1,0 +1,130 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+free_null_pointer.c:13:38: Global free_null_pointer_002_gbl_ptr initialized to
+                              null value: free_null_pointer_002_gbl_ptr = NULL
+  A reference with no null annotation is assigned or initialized to NULL.  Use
+  /*@null@*/ to declare the reference as a possibly null pointer. (Use
+  -nullassign to inhibit warning)
+free_null_pointer.c:13:38: Global free_null_pointer_002_gbl_ptr initialized to
+    null value: int * free_null_pointer_002_gbl_ptr = NULL = NULL
+free_null_pointer.c:14:38: Global free_null_pointer_010_gbl_dst initialized to
+                              null value: free_null_pointer_010_gbl_dst = NULL
+free_null_pointer.c:14:38: Global free_null_pointer_010_gbl_dst initialized to
+    null value: char ** free_null_pointer_010_gbl_dst = NULL = NULL
+free_null_pointer.c: (in function free_null_pointer_002)
+free_null_pointer.c:36:13: Unqualified storage free_null_pointer_002_gbl_ptr
+    passed as only param: free (free_null_pointer_002_gbl_ptr)
+  Unqualified storage is transferred in an inconsistent way. (Use
+  -unqualifiedtrans to inhibit warning)
+free_null_pointer.c:39:2: Function returns with non-null global
+    free_null_pointer_002_gbl_ptr referencing null storage
+  A global variable does not satisfy its annotations when control is
+  transferred. (Use -globstate to inhibit warning)
+   free_null_pointer.c:37:40: Storage free_null_pointer_002_gbl_ptr becomes
+   null
+free_null_pointer.c: (in function free_null_pointer_003)
+free_null_pointer.c:54:4: Index of possibly null pointer buf: buf
+  A possibly null pointer is dereferenced.  Value is either the result of a
+  function which may return null (in which case, code should check it is not
+  null), or a global, parameter or structure field declared with the null
+  qualifier. (Use -nullderef to inhibit warning)
+   free_null_pointer.c:53:8: Storage buf may become null
+free_null_pointer.c: (in function free_null_pointer_004)
+free_null_pointer.c:74:2: Index of possibly null pointer fptr: fptr
+   free_null_pointer.c:69:17: Storage fptr may become null
+free_null_pointer.c: (in function free_null_pointer_005_func_001)
+free_null_pointer.c:101:5: Incompatible types for != (unsigned char, char):
+                              a != 'a'
+  To ignore signs in type comparisons use +ignoresigns
+free_null_pointer.c:103:2: Function returns with non-null global
+    free_null_pointer_005_gbl_ptr referencing null storage
+   free_null_pointer.c:100:32: Storage free_null_pointer_005_gbl_ptr may become
+   null
+free_null_pointer.c: (in function free_null_pointer_005)
+free_null_pointer.c:108:33: Function free_null_pointer_005_func_001 expects arg
+                               1 to be int gets size_t: strlen(str)
+  To allow arbitrary integral types to match any integral type, use
+  +matchanyintegral.
+free_null_pointer.c:110:7: Unqualified storage free_null_pointer_005_gbl_ptr
+    passed as only param: free (free_null_pointer_005_gbl_ptr)
+   free_null_pointer.c:102:3: Storage free_null_pointer_005_gbl_ptr created
+free_null_pointer.c:112:2: Function returns with non-null global
+    free_null_pointer_005_gbl_ptr referencing null storage
+   free_null_pointer.c:111:34: Storage free_null_pointer_005_gbl_ptr becomes
+   null
+free_null_pointer.c: (in function free_null_pointer_006)
+free_null_pointer.c:144:4: Implicitly only storage s->buf (type char *) not
+                              released before assignment: (s + i)->buf = NULL
+  A memory leak has been detected. Only-qualified storage is not released
+  before the last reference to it is lost. (Use -mustfreeonly to inhibit
+  warning)
+free_null_pointer.c:152:2: Storage s->buf is released in one path, but live in
+                              another.
+  The state of a variable is different depending on which branch is taken. This
+  means no annotation can sensibly be applied to the storage. (Use -branchstate
+  to inhibit warning)
+   free_null_pointer.c:151:9: Storage s->buf released
+free_null_pointer.c: (in function free_null_pointer_007_func_002)
+free_null_pointer.c:177:3: Index of possibly null pointer free_null_pointer_007_
+    gbl_doubleptr: free_null_pointer_007_gbl_doubleptr
+   free_null_pointer.c:173:38: Storage free_null_pointer_007_gbl_doubleptr may
+   become null
+free_null_pointer.c:183:4: Index of possibly null pointer free_null_pointer_007_
+    gbl_doubleptr[]: free_null_pointer_007_gbl_doubleptr[i]
+   free_null_pointer.c:177:42: Storage free_null_pointer_007_gbl_doubleptr[]
+   may become null
+free_null_pointer.c:186:2: Storage free_null_pointer_007_gbl_doubleptr[]
+    reachable from global is fresh (should be unqualified)
+  Storage derivable from a parameter does not match the alias kind expected for
+  the formal parameter. (Use -compmempass to inhibit warning)
+   free_null_pointer.c:177:3: Fresh storage free_null_pointer_007_gbl_doubleptr[
+   ] created
+free_null_pointer.c: (in function free_null_pointer_007)
+free_null_pointer.c:201:5: Index of null pointer free_null_pointer_007_gbl_doubl
+                              eptr: free_null_pointer_007_gbl_doubleptr
+   free_null_pointer.c:192:38: Storage free_null_pointer_007_gbl_doubleptr
+   becomes null
+free_null_pointer.c:203:10: Unqualified storage free_null_pointer_007_gbl_double
+    ptr[i] passed as only param: free (free_null_pointer_007_gbl_doubleptr[i])
+free_null_pointer.c:211:5: Unreachable code: if (free_null_po...
+  This code will never be reached on any possible execution. (Use -unreachable
+  to inhibit warning)
+free_null_pointer.c:217:2: Function returns with non-null global
+    free_null_pointer_007_gbl_doubleptr referencing null storage
+   free_null_pointer.c:210:44: Storage free_null_pointer_007_gbl_doubleptr
+   becomes null
+free_null_pointer.c:224:25: Variable min initialized to type int, expects
+                               unsigned int: min_buffer + 2
+free_null_pointer.c:225:25: Variable max initialized to type int, expects
+                               unsigned int: max_buffer + 2
+free_null_pointer.c: (in function free_null_pointer_008_func_001)
+free_null_pointer.c:234:2: Function returns with possibly null storage
+                              derivable from parameter *stringPtr
+  A possibly null pointer is reachable from a parameter or global variable that
+  is not declared using a /*@null@*/ annotation. (Use -nullstate to inhibit
+  warning)
+   free_null_pointer.c:232:19: Storage *stringPtr may become null
+free_null_pointer.c:234:2: Function returns storage stringPtr reachable from
+    parameter not completely defined (**stringPtr is undefined)
+  Storage derivable from a parameter, return value or global is not defined.
+  Use /*@out@*/ to denote passed or returned storage which need not be defined.
+  (Use -compdef to inhibit warning)
+   free_null_pointer.c:232:19: Storage **stringPtr allocated
+free_null_pointer.c: (in function free_null_pointer_008)
+free_null_pointer.c:240:33: Function free_null_pointer_008_func_001 expects arg
+                               1 to be int gets size_t: strlen(str)
+free_null_pointer.c:241:9: Null storage str1 passed as non-null param:
+                              strcpy (str1, ...)
+  A possibly null pointer is passed as a parameter corresponding to a formal
+  parameter with no /*@null@*/ annotation.  If NULL may be used for this
+  parameter, add a /*@null@*/ annotation to the function parameter declaration.
+  (Use -nullpass to inhibit warning)
+   free_null_pointer.c:239:13: Storage str1 becomes null

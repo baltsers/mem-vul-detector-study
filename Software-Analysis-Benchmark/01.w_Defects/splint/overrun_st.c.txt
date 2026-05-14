@@ -1,0 +1,309 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+overrun_st.c: (in function overrun_st_001)
+overrun_st.c:21:2: Assignment of int to char: buf[5] = 1
+  To make char and int types equivalent, use +charint.
+overrun_st.c:22:9: Assignment of char to int: sink = buf[idx]
+overrun_st.c: (in function overrun_st_005)
+overrun_st.c:67:9: Assignment of long int to int: sink = buf[idx]
+  To ignore type qualifiers in type comparisons use +ignorequals.
+overrun_st.c: (in function overrun_st_006)
+overrun_st.c:78:9: Assignment of float to int: sink = buf[idx]
+  To allow all numeric types to match, use +relaxtypes.
+overrun_st.c: (in function overrun_st_007)
+overrun_st.c:89:9: Assignment of double to int: sink = buf[idx]
+overrun_st.c: (in function overrun_st_008)
+overrun_st.c:100:16: Value buf[][] used before definition
+  An rvalue is used that may not be initialized to a value on some execution
+  path. (Use -usedef to inhibit warning)
+overrun_st.c: (in function overrun_st_009)
+overrun_st.c:111:16: Value buf[][][] used before definition
+overrun_st.c: (in function overrun_st_010)
+overrun_st.c:125:18: Initialized storage buf1 not completely defined (*buf1 is
+                        undefined): pbuf[0] = buf1
+  Storage derivable from a parameter, return value or global is not defined.
+  Use /*@out@*/ to denote passed or returned storage which need not be defined.
+  (Use -compdef to inhibit warning)
+overrun_st.c:125:24: Initialized storage buf2 not completely defined (*buf2 is
+                        undefined): pbuf[1] = buf2
+overrun_st.c:125:30: Initialized storage buf3 not completely defined (*buf3 is
+                        undefined): pbuf[2] = buf3
+overrun_st.c:125:36: Initialized storage buf4 not completely defined (*buf4 is
+                        undefined): pbuf[3] = buf4
+overrun_st.c:125:42: Initialized storage buf5 not completely defined (*buf5 is
+                        undefined): pbuf[4] = buf5
+overrun_st.c: (in function overrun_st_022)
+overrun_st.c:293:2: Assignment of int to char: *(p + 5) = 1
+overrun_st.c:294:9: Assignment of char to int: sink = buf[idx]
+overrun_st.c:294:16: Value buf[] used before definition
+overrun_st.c: (in function overrun_st_023)
+overrun_st.c:307:16: Value buf[] used before definition
+overrun_st.c: (in function overrun_st_025)
+overrun_st.c:334:16: Value buf[] used before definition
+overrun_st.c: (in function overrun_st_026)
+overrun_st.c:347:9: Assignment of long int to int: sink = buf[idx]
+overrun_st.c:347:16: Value buf[] used before definition
+overrun_st.c: (in function overrun_st_027)
+overrun_st.c:360:9: Assignment of float to int: sink = buf[idx]
+overrun_st.c:360:16: Value buf[] used before definition
+overrun_st.c: (in function overrun_st_028)
+overrun_st.c:373:9: Assignment of double to int: sink = buf[idx]
+overrun_st.c:373:16: Value buf[] used before definition
+overrun_st.c: (in function overrun_st_029)
+overrun_st.c:387:4: Value *pp used before definition
+overrun_st.c:387:3: Value *pp used before definition
+overrun_st.c:388:16: Value buf[] used before definition
+overrun_st.c: (in function overrun_st_030)
+overrun_st.c:403:16: Value buf[] used before definition
+overrun_st.c: (in function overrun_st_032)
+overrun_st.c:429:16: Value buf[] used before definition
+overrun_st.c: (in function overrun_st_033)
+overrun_st.c:444:16: Value buf[] used before definition
+overrun_st.c: (in function overrun_st_034)
+overrun_st.c:458:16: Value buf[] used before definition
+overrun_st.c: (in function overrun_st_035)
+overrun_st.c:472:16: Value buf[] used before definition
+overrun_st.c: (in function overrun_st_036)
+overrun_st.c:490:16: Value buf[] used before definition
+overrun_st.c: (in function overrun_st_037_func_001)
+overrun_st.c:503:16: Value buf[] used before definition
+overrun_st.c: (in function overrun_st_038)
+overrun_st.c:523:16: Value buf[] used before definition
+overrun_st.c: (in function overrun_st_039)
+overrun_st.c:539:16: Value buf[] used before definition
+overrun_st.c: (in function overrun_st_040)
+overrun_st.c:557:16: Value buf[] used before definition
+overrun_st.c: (in function overrun_st_043)
+overrun_st.c:605:18: Initialized storage buf1 not completely defined (*buf1 is
+                        undefined): pbuf[0] = buf1
+overrun_st.c:605:24: Initialized storage buf2 not completely defined (*buf2 is
+                        undefined): pbuf[1] = buf2
+overrun_st.c:605:30: Initialized storage buf3 not completely defined (*buf3 is
+                        undefined): pbuf[2] = buf3
+overrun_st.c:605:36: Initialized storage buf4 not completely defined (*buf4 is
+                        undefined): pbuf[3] = buf4
+overrun_st.c:605:42: Initialized storage buf5 not completely defined (*buf5 is
+                        undefined): pbuf[4] = buf5
+overrun_st.c: (in function overrun_st_044)
+overrun_st.c:633:16: Value buf[] used before definition
+overrun_st.c: (in function overrun_st_045)
+overrun_st.c:648:26: Passed storage buf not completely defined (*buf is
+                        undefined): overrun_st_045_func_001 (buf)
+overrun_st.c: (in function overrun_st_046)
+overrun_st.c:664:26: Passed storage buf not completely defined (*buf is
+                        undefined): overrun_st_046_func_001 (buf)
+overrun_st.c: (in function overrun_st_047)
+overrun_st.c:680:26: Passed storage buf not completely defined (*buf is
+                        undefined): overrun_st_047_func_001 (buf)
+overrun_st.c: (in function overrun_st_048)
+overrun_st.c:695:26: Passed storage buf not completely defined (*buf is
+                        undefined): overrun_st_048_func_001 (buf)
+overrun_st.c: (in function overrun_st_052)
+overrun_st.c:749:2: Assignment of int to char: buf[5] = 1
+overrun_st.c: (in function overrun_st_054)
+overrun_st.c:773:2: Assignment of int to char: *(p + 50) = 1
+overrun_st.c:18:6: Function exported but not used outside overrun_st:
+                      overrun_st_001
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   overrun_st.c:23:1: Definition of overrun_st_001
+overrun_st.c:29:6: Function exported but not used outside overrun_st:
+                      overrun_st_002
+   overrun_st.c:34:1: Definition of overrun_st_002
+overrun_st.c:40:6: Function exported but not used outside overrun_st:
+                      overrun_st_003
+   overrun_st.c:46:1: Definition of overrun_st_003
+overrun_st.c:52:6: Function exported but not used outside overrun_st:
+                      overrun_st_004
+   overrun_st.c:57:1: Definition of overrun_st_004
+overrun_st.c:63:6: Function exported but not used outside overrun_st:
+                      overrun_st_005
+   overrun_st.c:68:1: Definition of overrun_st_005
+overrun_st.c:74:6: Function exported but not used outside overrun_st:
+                      overrun_st_006
+   overrun_st.c:79:1: Definition of overrun_st_006
+overrun_st.c:85:6: Function exported but not used outside overrun_st:
+                      overrun_st_007
+   overrun_st.c:90:1: Definition of overrun_st_007
+overrun_st.c:96:6: Function exported but not used outside overrun_st:
+                      overrun_st_008
+   overrun_st.c:101:1: Definition of overrun_st_008
+overrun_st.c:107:6: Function exported but not used outside overrun_st:
+                       overrun_st_009
+   overrun_st.c:112:1: Definition of overrun_st_009
+overrun_st.c:118:6: Function exported but not used outside overrun_st:
+                       overrun_st_010
+   overrun_st.c:127:1: Definition of overrun_st_010
+overrun_st.c:139:6: Function exported but not used outside overrun_st:
+                       overrun_st_011
+   overrun_st.c:143:1: Definition of overrun_st_011
+overrun_st.c:154:22: Variable exported but not used outside overrun_st:
+                        overrun_st_012_s_gbl
+overrun_st.c:155:6: Function exported but not used outside overrun_st:
+                       overrun_st_012
+   overrun_st.c:159:1: Definition of overrun_st_012
+overrun_st.c:165:6: Function exported but not used outside overrun_st:
+                       overrun_st_013
+   overrun_st.c:171:1: Definition of overrun_st_013
+overrun_st.c:177:6: Function exported but not used outside overrun_st:
+                       overrun_st_014
+   overrun_st.c:184:1: Definition of overrun_st_014
+overrun_st.c:190:6: Function exported but not used outside overrun_st:
+                       overrun_st_015
+   overrun_st.c:196:1: Definition of overrun_st_015
+overrun_st.c:202:6: Function exported but not used outside overrun_st:
+                       overrun_st_016
+   overrun_st.c:208:1: Definition of overrun_st_016
+overrun_st.c:214:5: Function exported but not used outside overrun_st:
+                       overrun_st_017_func_001
+   overrun_st.c:217:1: Definition of overrun_st_017_func_001
+overrun_st.c:219:6: Function exported but not used outside overrun_st:
+                       overrun_st_017
+   overrun_st.c:224:1: Definition of overrun_st_017
+overrun_st.c:230:5: Variable exported but not used outside overrun_st:
+                       overrun_st_018_buf
+overrun_st.c:231:6: Function exported but not used outside overrun_st:
+                       overrun_st_018_func_001
+   overrun_st.c:234:1: Definition of overrun_st_018_func_001
+overrun_st.c:236:6: Function exported but not used outside overrun_st:
+                       overrun_st_018
+   overrun_st.c:239:1: Definition of overrun_st_018
+overrun_st.c:245:6: Function exported but not used outside overrun_st:
+                       overrun_st_019
+   overrun_st.c:252:1: Definition of overrun_st_019
+overrun_st.c:258:6: Function exported but not used outside overrun_st:
+                       overrun_st_020
+   overrun_st.c:266:1: Definition of overrun_st_020
+overrun_st.c:272:6: Function exported but not used outside overrun_st:
+                       overrun_st_021
+   overrun_st.c:282:1: Definition of overrun_st_021
+overrun_st.c:288:6: Function exported but not used outside overrun_st:
+                       overrun_st_022
+   overrun_st.c:295:1: Definition of overrun_st_022
+overrun_st.c:301:6: Function exported but not used outside overrun_st:
+                       overrun_st_023
+   overrun_st.c:308:1: Definition of overrun_st_023
+overrun_st.c:314:6: Function exported but not used outside overrun_st:
+                       overrun_st_024
+   overrun_st.c:322:1: Definition of overrun_st_024
+overrun_st.c:328:6: Function exported but not used outside overrun_st:
+                       overrun_st_025
+   overrun_st.c:335:1: Definition of overrun_st_025
+overrun_st.c:341:6: Function exported but not used outside overrun_st:
+                       overrun_st_026
+   overrun_st.c:348:1: Definition of overrun_st_026
+overrun_st.c:354:6: Function exported but not used outside overrun_st:
+                       overrun_st_027
+   overrun_st.c:361:1: Definition of overrun_st_027
+overrun_st.c:367:6: Function exported but not used outside overrun_st:
+                       overrun_st_028
+   overrun_st.c:374:1: Definition of overrun_st_028
+overrun_st.c:380:6: Function exported but not used outside overrun_st:
+                       overrun_st_029
+   overrun_st.c:389:1: Definition of overrun_st_029
+overrun_st.c:395:6: Function exported but not used outside overrun_st:
+                       overrun_st_030
+   overrun_st.c:404:1: Definition of overrun_st_030
+overrun_st.c:410:5: Variable exported but not used outside overrun_st:
+                       overrun_st_031_buf_gbl
+overrun_st.c:411:6: Function exported but not used outside overrun_st:
+                       overrun_st_031
+   overrun_st.c:416:1: Definition of overrun_st_031
+overrun_st.c:422:6: Function exported but not used outside overrun_st:
+                       overrun_st_032
+   overrun_st.c:430:1: Definition of overrun_st_032
+overrun_st.c:436:6: Function exported but not used outside overrun_st:
+                       overrun_st_033
+   overrun_st.c:445:1: Definition of overrun_st_033
+overrun_st.c:451:6: Function exported but not used outside overrun_st:
+                       overrun_st_034
+   overrun_st.c:459:1: Definition of overrun_st_034
+overrun_st.c:465:6: Function exported but not used outside overrun_st:
+                       overrun_st_035
+   overrun_st.c:473:1: Definition of overrun_st_035
+overrun_st.c:479:5: Function exported but not used outside overrun_st:
+                       overrun_st_036_func_001
+   overrun_st.c:482:1: Definition of overrun_st_036_func_001
+overrun_st.c:484:6: Function exported but not used outside overrun_st:
+                       overrun_st_036
+   overrun_st.c:491:1: Definition of overrun_st_036
+overrun_st.c:497:6: Function exported but not used outside overrun_st:
+                       overrun_st_037_func_001
+   overrun_st.c:504:1: Definition of overrun_st_037_func_001
+overrun_st.c:506:6: Function exported but not used outside overrun_st:
+                       overrun_st_037
+   overrun_st.c:509:1: Definition of overrun_st_037
+overrun_st.c:515:6: Function exported but not used outside overrun_st:
+                       overrun_st_038
+   overrun_st.c:524:1: Definition of overrun_st_038
+overrun_st.c:530:6: Function exported but not used outside overrun_st:
+                       overrun_st_039
+   overrun_st.c:540:1: Definition of overrun_st_039
+overrun_st.c:546:6: Function exported but not used outside overrun_st:
+                       overrun_st_040
+   overrun_st.c:558:1: Definition of overrun_st_040
+overrun_st.c:564:6: Function exported but not used outside overrun_st:
+                       overrun_st_041
+   overrun_st.c:573:1: Definition of overrun_st_041
+overrun_st.c:579:6: Function exported but not used outside overrun_st:
+                       overrun_st_042
+   overrun_st.c:592:1: Definition of overrun_st_042
+overrun_st.c:598:6: Function exported but not used outside overrun_st:
+                       overrun_st_043
+   overrun_st.c:616:1: Definition of overrun_st_043
+overrun_st.c:622:6: Function exported but not used outside overrun_st:
+                       overrun_st_044
+   overrun_st.c:634:1: Definition of overrun_st_044
+overrun_st.c:640:6: Function exported but not used outside overrun_st:
+                       overrun_st_045_func_001
+   overrun_st.c:643:1: Definition of overrun_st_045_func_001
+overrun_st.c:645:6: Function exported but not used outside overrun_st:
+                       overrun_st_045
+   overrun_st.c:650:1: Definition of overrun_st_045
+overrun_st.c:656:6: Function exported but not used outside overrun_st:
+                       overrun_st_046_func_001
+   overrun_st.c:659:1: Definition of overrun_st_046_func_001
+overrun_st.c:661:6: Function exported but not used outside overrun_st:
+                       overrun_st_046
+   overrun_st.c:666:1: Definition of overrun_st_046
+overrun_st.c:672:6: Function exported but not used outside overrun_st:
+                       overrun_st_047_func_001
+   overrun_st.c:675:1: Definition of overrun_st_047_func_001
+overrun_st.c:677:6: Function exported but not used outside overrun_st:
+                       overrun_st_047
+   overrun_st.c:681:1: Definition of overrun_st_047
+overrun_st.c:687:6: Function exported but not used outside overrun_st:
+                       overrun_st_048_func_001
+   overrun_st.c:690:1: Definition of overrun_st_048_func_001
+overrun_st.c:692:6: Function exported but not used outside overrun_st:
+                       overrun_st_048
+   overrun_st.c:697:1: Definition of overrun_st_048
+overrun_st.c:703:6: Function exported but not used outside overrun_st:
+                       overrun_st_049
+   overrun_st.c:708:1: Definition of overrun_st_049
+overrun_st.c:714:6: Function exported but not used outside overrun_st:
+                       overrun_st_050
+   overrun_st.c:725:1: Definition of overrun_st_050
+overrun_st.c:731:6: Function exported but not used outside overrun_st:
+                       overrun_st_051
+   overrun_st.c:740:1: Definition of overrun_st_051
+overrun_st.c:746:6: Function exported but not used outside overrun_st:
+                       overrun_st_052
+   overrun_st.c:750:1: Definition of overrun_st_052
+overrun_st.c:756:6: Function exported but not used outside overrun_st:
+                       overrun_st_053
+   overrun_st.c:762:1: Definition of overrun_st_053
+overrun_st.c:768:5: Variable exported but not used outside overrun_st:
+                       overrun_st_054_buf_gbl
+overrun_st.c:769:6: Function exported but not used outside overrun_st:
+                       overrun_st_054
+   overrun_st.c:774:1: Definition of overrun_st_054
+

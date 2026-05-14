@@ -1,0 +1,399 @@
+CBMC version 5.11 (cbmc-5.11) 64-bit x86_64 linux
+Parsing uninit_memory_access.c
+Converting
+Type-checking uninit_memory_access
+Generating GOTO Program
+Adding CPROVER library (x86_64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 8 object bits, 56 offset bits (default)
+Starting Bounded Model Checking
+size of program expression: 98 steps
+simple slicing removed 24 assignments
+Generated 25 VCC(s), 3 remaining after simplification
+Passing problem to propositional reduction
+converting SSA
+Running propositional reduction
+Post-processing
+Solving with MiniSAT 2.2.1 with simplifier
+559 variables, 5 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime decision procedure: 0.00083984s
+
+** Results:
+uninit_memory_access.c function uninit_memory_access_001
+[uninit_memory_access_001.pointer_dereference.2] line 26 dereference failure: pointer outside object bounds in *ret: SUCCESS
+[uninit_memory_access_001.pointer_dereference.1] line 26 dereference failure: dead object in *ret: SUCCESS
+
+uninit_memory_access.c function uninit_memory_access_002
+[uninit_memory_access_002.pointer_dereference.1] line 38 dereference failure: pointer NULL in a[(signed long int)1]: SUCCESS
+[uninit_memory_access_002.pointer_dereference.2] line 38 dereference failure: pointer invalid in a[(signed long int)1]: SUCCESS
+[uninit_memory_access_002.pointer_dereference.3] line 38 dereference failure: deallocated dynamic object in a[(signed long int)1]: SUCCESS
+[uninit_memory_access_002.pointer_dereference.4] line 38 dereference failure: dead object in a[(signed long int)1]: SUCCESS
+[uninit_memory_access_002.pointer_dereference.5] line 38 dereference failure: pointer outside dynamic object bounds in a[(signed long int)1]: SUCCESS
+[uninit_memory_access_002.pointer_dereference.6] line 38 dereference failure: pointer outside object bounds in a[(signed long int)1]: SUCCESS
+[uninit_memory_access_002.pointer_dereference.7] line 38 dereference failure: invalid integer address in a[(signed long int)1]: SUCCESS
+[uninit_memory_access_002.pointer_dereference.10] line 39 dereference failure: deallocated dynamic object in a[(signed long int)1]: SUCCESS
+[uninit_memory_access_002.pointer_dereference.14] line 39 dereference failure: invalid integer address in a[(signed long int)1]: SUCCESS
+[uninit_memory_access_002.pointer_dereference.13] line 39 dereference failure: pointer outside object bounds in a[(signed long int)1]: SUCCESS
+[uninit_memory_access_002.pointer_dereference.12] line 39 dereference failure: pointer outside dynamic object bounds in a[(signed long int)1]: SUCCESS
+[uninit_memory_access_002.pointer_dereference.11] line 39 dereference failure: dead object in a[(signed long int)1]: SUCCESS
+[uninit_memory_access_002.pointer_dereference.9] line 39 dereference failure: pointer invalid in a[(signed long int)1]: SUCCESS
+[uninit_memory_access_002.pointer_dereference.8] line 39 dereference failure: pointer NULL in a[(signed long int)1]: SUCCESS
+[uninit_memory_access_002.precondition_instance.1] line 40 free argument must be dynamic object: SUCCESS
+[uninit_memory_access_002.precondition_instance.2] line 40 free argument has offset zero: SUCCESS
+[uninit_memory_access_002.precondition_instance.3] line 40 double free: SUCCESS
+[uninit_memory_access_002.precondition_instance.4] line 40 free called for new[] object: SUCCESS
+
+uninit_memory_access.c function uninit_memory_access_003
+[uninit_memory_access_003.precondition_instance.2] line 56 free argument has offset zero: SUCCESS
+[uninit_memory_access_003.precondition_instance.4] line 56 free called for new[] object: SUCCESS
+[uninit_memory_access_003.precondition_instance.3] line 56 double free: SUCCESS
+[uninit_memory_access_003.precondition_instance.1] line 56 free argument must be dynamic object: SUCCESS
+
+uninit_memory_access.c function uninit_memory_access_004
+[uninit_memory_access_004.pointer_dereference.2] line 71 dereference failure: pointer invalid in *p1: SUCCESS
+[uninit_memory_access_004.pointer_dereference.3] line 71 dereference failure: deallocated dynamic object in *p1: SUCCESS
+[uninit_memory_access_004.pointer_dereference.4] line 71 dereference failure: dead object in *p1: SUCCESS
+[uninit_memory_access_004.pointer_dereference.5] line 71 dereference failure: pointer outside dynamic object bounds in *p1: SUCCESS
+[uninit_memory_access_004.pointer_dereference.6] line 71 dereference failure: pointer outside object bounds in *p1: SUCCESS
+[uninit_memory_access_004.pointer_dereference.7] line 71 dereference failure: invalid integer address in *p1: SUCCESS
+[uninit_memory_access_004.pointer_dereference.1] line 71 dereference failure: pointer NULL in *p1: SUCCESS
+[uninit_memory_access_004.pointer_dereference.9] line 75 dereference failure: pointer outside object bounds in *ptr: SUCCESS
+[uninit_memory_access_004.pointer_dereference.16] line 75 dereference failure: invalid integer address in *(*ptr): SUCCESS
+[uninit_memory_access_004.pointer_dereference.15] line 75 dereference failure: pointer outside object bounds in *(*ptr): SUCCESS
+[uninit_memory_access_004.pointer_dereference.14] line 75 dereference failure: pointer outside dynamic object bounds in *(*ptr): SUCCESS
+[uninit_memory_access_004.pointer_dereference.13] line 75 dereference failure: dead object in *(*ptr): SUCCESS
+[uninit_memory_access_004.pointer_dereference.12] line 75 dereference failure: deallocated dynamic object in *(*ptr): SUCCESS
+[uninit_memory_access_004.pointer_dereference.11] line 75 dereference failure: pointer invalid in *(*ptr): SUCCESS
+[uninit_memory_access_004.pointer_dereference.10] line 75 dereference failure: pointer NULL in *(*ptr): SUCCESS
+[uninit_memory_access_004.pointer_dereference.8] line 75 dereference failure: dead object in *ptr: SUCCESS
+[uninit_memory_access_004.precondition_instance.4] line 76 free called for new[] object: SUCCESS
+[uninit_memory_access_004.precondition_instance.2] line 76 free argument has offset zero: SUCCESS
+[uninit_memory_access_004.precondition_instance.3] line 76 double free: SUCCESS
+[uninit_memory_access_004.precondition_instance.1] line 76 free argument must be dynamic object: SUCCESS
+
+uninit_memory_access.c function uninit_memory_access_005
+[uninit_memory_access_005.array_bounds.1] line 95 array `arr1' lower bound in arr1[(signed long int)i]: SUCCESS
+[uninit_memory_access_005.array_bounds.2] line 95 array `arr1' upper bound in arr1[(signed long int)i]: SUCCESS
+[uninit_memory_access_005.array_bounds.3] line 95 array `arr1'[] lower bound in arr1[(signed long int)i][(signed long int)j]: SUCCESS
+[uninit_memory_access_005.array_bounds.4] line 95 array `arr1'[] upper bound in arr1[(signed long int)i][(signed long int)j]: SUCCESS
+[uninit_memory_access_005.array_bounds.5] line 95 array `arr1'[][] lower bound in arr1[(signed long int)i][(signed long int)j][(signed long int)k]: SUCCESS
+[uninit_memory_access_005.array_bounds.6] line 95 array `arr1'[][] upper bound in arr1[(signed long int)i][(signed long int)j][(signed long int)k]: SUCCESS
+
+uninit_memory_access.c function uninit_memory_access_006_func_001
+[uninit_memory_access_006_func_001.pointer_dereference.2] line 115 dereference failure: pointer invalid in *src: SUCCESS
+[uninit_memory_access_006_func_001.pointer_dereference.7] line 115 dereference failure: invalid integer address in *src: SUCCESS
+[uninit_memory_access_006_func_001.pointer_dereference.6] line 115 dereference failure: pointer outside object bounds in *src: SUCCESS
+[uninit_memory_access_006_func_001.pointer_dereference.5] line 115 dereference failure: pointer outside dynamic object bounds in *src: SUCCESS
+[uninit_memory_access_006_func_001.pointer_dereference.4] line 115 dereference failure: dead object in *src: SUCCESS
+[uninit_memory_access_006_func_001.pointer_dereference.3] line 115 dereference failure: deallocated dynamic object in *src: SUCCESS
+[uninit_memory_access_006_func_001.pointer_dereference.1] line 115 dereference failure: pointer NULL in *src: SUCCESS
+[uninit_memory_access_006_func_001.pointer_dereference.12] line 117 dereference failure: pointer outside dynamic object bounds in *dst: SUCCESS
+[uninit_memory_access_006_func_001.pointer_dereference.14] line 117 dereference failure: invalid integer address in *dst: SUCCESS
+[uninit_memory_access_006_func_001.pointer_dereference.13] line 117 dereference failure: pointer outside object bounds in *dst: SUCCESS
+[uninit_memory_access_006_func_001.pointer_dereference.11] line 117 dereference failure: dead object in *dst: SUCCESS
+[uninit_memory_access_006_func_001.pointer_dereference.8] line 117 dereference failure: pointer NULL in *dst: SUCCESS
+[uninit_memory_access_006_func_001.pointer_dereference.9] line 117 dereference failure: pointer invalid in *dst: SUCCESS
+[uninit_memory_access_006_func_001.pointer_dereference.10] line 117 dereference failure: deallocated dynamic object in *dst: SUCCESS
+[uninit_memory_access_006_func_001.pointer_dereference.15] line 121 dereference failure: pointer NULL in *dst: SUCCESS
+[uninit_memory_access_006_func_001.pointer_dereference.16] line 121 dereference failure: pointer invalid in *dst: SUCCESS
+[uninit_memory_access_006_func_001.pointer_dereference.17] line 121 dereference failure: deallocated dynamic object in *dst: SUCCESS
+[uninit_memory_access_006_func_001.pointer_dereference.18] line 121 dereference failure: dead object in *dst: SUCCESS
+[uninit_memory_access_006_func_001.pointer_dereference.19] line 121 dereference failure: pointer outside dynamic object bounds in *dst: SUCCESS
+[uninit_memory_access_006_func_001.pointer_dereference.20] line 121 dereference failure: pointer outside object bounds in *dst: SUCCESS
+[uninit_memory_access_006_func_001.pointer_dereference.21] line 121 dereference failure: invalid integer address in *dst: SUCCESS
+
+uninit_memory_access.c function uninit_memory_access_007_func_001
+[uninit_memory_access_007_func_001.pointer_dereference.1] line 148 dereference failure: pointer NULL in *((signed int *)(char *)((char *)st + (signed long int)40ul)): SUCCESS
+[uninit_memory_access_007_func_001.pointer_dereference.2] line 148 dereference failure: pointer invalid in *((signed int *)(char *)((char *)st + (signed long int)40ul)): SUCCESS
+[uninit_memory_access_007_func_001.pointer_dereference.3] line 148 dereference failure: deallocated dynamic object in *((signed int *)(char *)((char *)st + (signed long int)40ul)): SUCCESS
+[uninit_memory_access_007_func_001.pointer_dereference.4] line 148 dereference failure: dead object in *((signed int *)(char *)((char *)st + (signed long int)40ul)): SUCCESS
+[uninit_memory_access_007_func_001.pointer_dereference.5] line 148 dereference failure: pointer outside dynamic object bounds in *((signed int *)(char *)((char *)st + (signed long int)40ul)): SUCCESS
+[uninit_memory_access_007_func_001.pointer_dereference.6] line 148 dereference failure: pointer outside object bounds in *((signed int *)(char *)((char *)st + (signed long int)40ul)): SUCCESS
+[uninit_memory_access_007_func_001.pointer_dereference.7] line 148 dereference failure: invalid integer address in *((signed int *)(char *)((char *)st + (signed long int)40ul)): SUCCESS
+
+uninit_memory_access.c function uninit_memory_access_007_func_002
+[uninit_memory_access_007_func_002.pointer_dereference.7] line 156 dereference failure: invalid integer address in *((signed int (*)[10l])(char *)((char *)st + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_007_func_002.pointer_dereference.6] line 156 dereference failure: pointer outside object bounds in *((signed int (*)[10l])(char *)((char *)st + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_007_func_002.array_bounds.2] line 156 array.arr dynamic object upper bound in st->arr[(signed long int)i]: SUCCESS
+[uninit_memory_access_007_func_002.array_bounds.3] line 156 array.arr upper bound in st->arr[(signed long int)i]: SUCCESS
+[uninit_memory_access_007_func_002.array_bounds.1] line 156 array.arr lower bound in st->arr[(signed long int)i]: SUCCESS
+[uninit_memory_access_007_func_002.pointer_dereference.4] line 156 dereference failure: dead object in *((signed int (*)[10l])(char *)((char *)st + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_007_func_002.pointer_dereference.1] line 156 dereference failure: pointer NULL in *((signed int (*)[10l])(char *)((char *)st + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_007_func_002.pointer_dereference.3] line 156 dereference failure: deallocated dynamic object in *((signed int (*)[10l])(char *)((char *)st + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_007_func_002.pointer_dereference.2] line 156 dereference failure: pointer invalid in *((signed int (*)[10l])(char *)((char *)st + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_007_func_002.pointer_dereference.5] line 156 dereference failure: pointer outside dynamic object bounds in *((signed int (*)[10l])(char *)((char *)st + (signed long int)0ul)): SUCCESS
+
+uninit_memory_access.c function uninit_memory_access_007_func_003
+[uninit_memory_access_007_func_003.pointer_dereference.7] line 162 dereference failure: invalid integer address in *((signed int *)(char *)((char *)st + (signed long int)44ul)): SUCCESS
+[uninit_memory_access_007_func_003.pointer_dereference.6] line 162 dereference failure: pointer outside object bounds in *((signed int *)(char *)((char *)st + (signed long int)44ul)): SUCCESS
+[uninit_memory_access_007_func_003.pointer_dereference.5] line 162 dereference failure: pointer outside dynamic object bounds in *((signed int *)(char *)((char *)st + (signed long int)44ul)): SUCCESS
+[uninit_memory_access_007_func_003.pointer_dereference.4] line 162 dereference failure: dead object in *((signed int *)(char *)((char *)st + (signed long int)44ul)): SUCCESS
+[uninit_memory_access_007_func_003.pointer_dereference.3] line 162 dereference failure: deallocated dynamic object in *((signed int *)(char *)((char *)st + (signed long int)44ul)): SUCCESS
+[uninit_memory_access_007_func_003.pointer_dereference.2] line 162 dereference failure: pointer invalid in *((signed int *)(char *)((char *)st + (signed long int)44ul)): SUCCESS
+[uninit_memory_access_007_func_003.pointer_dereference.1] line 162 dereference failure: pointer NULL in *((signed int *)(char *)((char *)st + (signed long int)44ul)): SUCCESS
+[uninit_memory_access_007_func_003.pointer_dereference.8] line 163 dereference failure: pointer NULL in *((signed int *)(char *)((char *)st + (signed long int)48ul)): SUCCESS
+[uninit_memory_access_007_func_003.pointer_dereference.9] line 163 dereference failure: pointer invalid in *((signed int *)(char *)((char *)st + (signed long int)48ul)): SUCCESS
+[uninit_memory_access_007_func_003.pointer_dereference.10] line 163 dereference failure: deallocated dynamic object in *((signed int *)(char *)((char *)st + (signed long int)48ul)): SUCCESS
+[uninit_memory_access_007_func_003.pointer_dereference.11] line 163 dereference failure: dead object in *((signed int *)(char *)((char *)st + (signed long int)48ul)): SUCCESS
+[uninit_memory_access_007_func_003.pointer_dereference.12] line 163 dereference failure: pointer outside dynamic object bounds in *((signed int *)(char *)((char *)st + (signed long int)48ul)): SUCCESS
+[uninit_memory_access_007_func_003.pointer_dereference.13] line 163 dereference failure: pointer outside object bounds in *((signed int *)(char *)((char *)st + (signed long int)48ul)): SUCCESS
+[uninit_memory_access_007_func_003.pointer_dereference.14] line 163 dereference failure: invalid integer address in *((signed int *)(char *)((char *)st + (signed long int)48ul)): SUCCESS
+
+uninit_memory_access.c function uninit_memory_access_008_func_001
+[uninit_memory_access_008_func_001.pointer_dereference.6] line 197 dereference failure: pointer outside object bounds in *((signed int * : 7)(char *)((char *)ret + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_008_func_001.pointer_dereference.7] line 197 dereference failure: invalid integer address in *((signed int * : 7)(char *)((char *)ret + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_008_func_001.pointer_dereference.5] line 197 dereference failure: pointer outside dynamic object bounds in *((signed int * : 7)(char *)((char *)ret + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_008_func_001.pointer_dereference.3] line 197 dereference failure: deallocated dynamic object in *((signed int * : 7)(char *)((char *)ret + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_008_func_001.pointer_dereference.1] line 197 dereference failure: pointer NULL in *((signed int * : 7)(char *)((char *)ret + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_008_func_001.pointer_dereference.2] line 197 dereference failure: pointer invalid in *((signed int * : 7)(char *)((char *)ret + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_008_func_001.pointer_dereference.4] line 197 dereference failure: dead object in *((signed int * : 7)(char *)((char *)ret + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_008_func_001.pointer_dereference.8] line 198 dereference failure: pointer NULL in *((signed int * : 7)(char *)((char *)ret + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_008_func_001.pointer_dereference.9] line 198 dereference failure: pointer invalid in *((signed int * : 7)(char *)((char *)ret + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_008_func_001.pointer_dereference.10] line 198 dereference failure: deallocated dynamic object in *((signed int * : 7)(char *)((char *)ret + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_008_func_001.pointer_dereference.11] line 198 dereference failure: dead object in *((signed int * : 7)(char *)((char *)ret + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_008_func_001.pointer_dereference.12] line 198 dereference failure: pointer outside dynamic object bounds in *((signed int * : 7)(char *)((char *)ret + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_008_func_001.pointer_dereference.13] line 198 dereference failure: pointer outside object bounds in *((signed int * : 7)(char *)((char *)ret + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_008_func_001.pointer_dereference.14] line 198 dereference failure: invalid integer address in *((signed int * : 7)(char *)((char *)ret + (signed long int)0ul)): SUCCESS
+
+uninit_memory_access.c function uninit_memory_access_008
+[uninit_memory_access_008.pointer_dereference.3] line 209 dereference failure: deallocated dynamic object in *((signed int * : 7)(char *)((char *)s + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_008.pointer_dereference.7] line 209 dereference failure: invalid integer address in *((signed int * : 7)(char *)((char *)s + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_008.pointer_dereference.6] line 209 dereference failure: pointer outside object bounds in *((signed int * : 7)(char *)((char *)s + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_008.pointer_dereference.5] line 209 dereference failure: pointer outside dynamic object bounds in *((signed int * : 7)(char *)((char *)s + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_008.pointer_dereference.4] line 209 dereference failure: dead object in *((signed int * : 7)(char *)((char *)s + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_008.pointer_dereference.2] line 209 dereference failure: pointer invalid in *((signed int * : 7)(char *)((char *)s + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_008.pointer_dereference.1] line 209 dereference failure: pointer NULL in *((signed int * : 7)(char *)((char *)s + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_008.precondition_instance.1] line 210 free argument must be dynamic object: SUCCESS
+[uninit_memory_access_008.precondition_instance.2] line 210 free argument has offset zero: SUCCESS
+[uninit_memory_access_008.precondition_instance.3] line 210 double free: SUCCESS
+[uninit_memory_access_008.precondition_instance.4] line 210 free called for new[] object: SUCCESS
+
+uninit_memory_access.c function uninit_memory_access_009_func_002
+[uninit_memory_access_009_func_002.pointer_dereference.1] line 235 dereference failure: pointer NULL in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009_func_002.pointer_dereference.7] line 235 dereference failure: invalid integer address in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009_func_002.pointer_dereference.6] line 235 dereference failure: pointer outside object bounds in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009_func_002.pointer_dereference.5] line 235 dereference failure: pointer outside dynamic object bounds in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009_func_002.pointer_dereference.3] line 235 dereference failure: deallocated dynamic object in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009_func_002.pointer_dereference.2] line 235 dereference failure: pointer invalid in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009_func_002.pointer_dereference.4] line 235 dereference failure: dead object in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009_func_002.pointer_dereference.17] line 241 dereference failure: deallocated dynamic object in uninit_memory_access_009_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[uninit_memory_access_009_func_002.pointer_dereference.21] line 241 dereference failure: invalid integer address in uninit_memory_access_009_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[uninit_memory_access_009_func_002.pointer_dereference.20] line 241 dereference failure: pointer outside object bounds in uninit_memory_access_009_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[uninit_memory_access_009_func_002.pointer_dereference.19] line 241 dereference failure: pointer outside dynamic object bounds in uninit_memory_access_009_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[uninit_memory_access_009_func_002.pointer_dereference.18] line 241 dereference failure: dead object in uninit_memory_access_009_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[uninit_memory_access_009_func_002.pointer_dereference.16] line 241 dereference failure: pointer invalid in uninit_memory_access_009_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[uninit_memory_access_009_func_002.pointer_dereference.15] line 241 dereference failure: pointer NULL in uninit_memory_access_009_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[uninit_memory_access_009_func_002.pointer_dereference.14] line 241 dereference failure: invalid integer address in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009_func_002.pointer_dereference.13] line 241 dereference failure: pointer outside object bounds in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009_func_002.pointer_dereference.12] line 241 dereference failure: pointer outside dynamic object bounds in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009_func_002.pointer_dereference.11] line 241 dereference failure: dead object in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009_func_002.pointer_dereference.10] line 241 dereference failure: deallocated dynamic object in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009_func_002.pointer_dereference.9] line 241 dereference failure: pointer invalid in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009_func_002.pointer_dereference.8] line 241 dereference failure: pointer NULL in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+
+uninit_memory_access.c function uninit_memory_access_009
+[uninit_memory_access_009.pointer_dereference.4] line 260 dereference failure: dead object in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.14] line 260 dereference failure: invalid integer address in uninit_memory_access_009_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.13] line 260 dereference failure: pointer outside object bounds in uninit_memory_access_009_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.12] line 260 dereference failure: pointer outside dynamic object bounds in uninit_memory_access_009_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.11] line 260 dereference failure: dead object in uninit_memory_access_009_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.10] line 260 dereference failure: deallocated dynamic object in uninit_memory_access_009_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.9] line 260 dereference failure: pointer invalid in uninit_memory_access_009_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.8] line 260 dereference failure: pointer NULL in uninit_memory_access_009_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.7] line 260 dereference failure: invalid integer address in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.6] line 260 dereference failure: pointer outside object bounds in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.5] line 260 dereference failure: pointer outside dynamic object bounds in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.3] line 260 dereference failure: deallocated dynamic object in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.2] line 260 dereference failure: pointer invalid in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.1] line 260 dereference failure: pointer NULL in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.precondition_instance.4] line 262 free called for new[] object: SUCCESS
+[uninit_memory_access_009.precondition_instance.3] line 262 double free: SUCCESS
+[uninit_memory_access_009.precondition_instance.2] line 262 free argument has offset zero: SUCCESS
+[uninit_memory_access_009.precondition_instance.1] line 262 free argument must be dynamic object: SUCCESS
+[uninit_memory_access_009.pointer_dereference.19] line 262 dereference failure: pointer outside dynamic object bounds in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.28] line 262 dereference failure: invalid integer address in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.27] line 262 dereference failure: pointer outside object bounds in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.26] line 262 dereference failure: pointer outside dynamic object bounds in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.25] line 262 dereference failure: dead object in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.23] line 262 dereference failure: pointer invalid in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.22] line 262 dereference failure: pointer NULL in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.21] line 262 dereference failure: invalid integer address in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.20] line 262 dereference failure: pointer outside object bounds in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.18] line 262 dereference failure: dead object in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.17] line 262 dereference failure: deallocated dynamic object in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.16] line 262 dereference failure: pointer invalid in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.15] line 262 dereference failure: pointer NULL in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.24] line 262 dereference failure: deallocated dynamic object in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.32] line 263 dereference failure: dead object in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.35] line 263 dereference failure: invalid integer address in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.34] line 263 dereference failure: pointer outside object bounds in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.33] line 263 dereference failure: pointer outside dynamic object bounds in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.31] line 263 dereference failure: deallocated dynamic object in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.30] line 263 dereference failure: pointer invalid in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.pointer_dereference.29] line 263 dereference failure: pointer NULL in uninit_memory_access_009_doubleptr_gbl[(signed long int)i]: SUCCESS
+[uninit_memory_access_009.precondition_instance.5] line 265 free argument must be dynamic object: SUCCESS
+[uninit_memory_access_009.precondition_instance.6] line 265 free argument has offset zero: SUCCESS
+[uninit_memory_access_009.precondition_instance.7] line 265 double free: SUCCESS
+[uninit_memory_access_009.precondition_instance.8] line 265 free called for new[] object: SUCCESS
+
+uninit_memory_access.c function uninit_memory_access_010_func_001
+[uninit_memory_access_010_func_001.pointer_dereference.3] line 291 dereference failure: deallocated dynamic object in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.7] line 291 dereference failure: invalid integer address in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.6] line 291 dereference failure: pointer outside object bounds in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.5] line 291 dereference failure: pointer outside dynamic object bounds in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.4] line 291 dereference failure: dead object in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.2] line 291 dereference failure: pointer invalid in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.1] line 291 dereference failure: pointer NULL in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.14] line 295 dereference failure: invalid integer address in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)2ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.13] line 295 dereference failure: pointer outside object bounds in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)2ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.12] line 295 dereference failure: pointer outside dynamic object bounds in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)2ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.11] line 295 dereference failure: dead object in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)2ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.10] line 295 dereference failure: deallocated dynamic object in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)2ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.9] line 295 dereference failure: pointer invalid in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)2ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.8] line 295 dereference failure: pointer NULL in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)2ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.15] line 296 dereference failure: pointer NULL in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.16] line 296 dereference failure: pointer invalid in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.17] line 296 dereference failure: deallocated dynamic object in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.18] line 296 dereference failure: dead object in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.19] line 296 dereference failure: pointer outside dynamic object bounds in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.20] line 296 dereference failure: pointer outside object bounds in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.21] line 296 dereference failure: invalid integer address in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.26] line 300 dereference failure: pointer outside dynamic object bounds in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.27] line 300 dereference failure: pointer outside object bounds in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.28] line 300 dereference failure: invalid integer address in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.22] line 300 dereference failure: pointer NULL in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.24] line 300 dereference failure: deallocated dynamic object in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.25] line 300 dereference failure: dead object in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_010_func_001.pointer_dereference.23] line 300 dereference failure: pointer invalid in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)0ul)): SUCCESS
+
+uninit_memory_access.c function uninit_memory_access_010
+[uninit_memory_access_010.pointer_dereference.1] line 309 dereference failure: pointer NULL in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)2ul)): SUCCESS
+[uninit_memory_access_010.pointer_dereference.2] line 309 dereference failure: pointer invalid in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)2ul)): SUCCESS
+[uninit_memory_access_010.pointer_dereference.3] line 309 dereference failure: deallocated dynamic object in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)2ul)): SUCCESS
+[uninit_memory_access_010.pointer_dereference.4] line 309 dereference failure: dead object in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)2ul)): SUCCESS
+[uninit_memory_access_010.pointer_dereference.5] line 309 dereference failure: pointer outside dynamic object bounds in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)2ul)): SUCCESS
+[uninit_memory_access_010.pointer_dereference.6] line 309 dereference failure: pointer outside object bounds in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)2ul)): SUCCESS
+[uninit_memory_access_010.pointer_dereference.7] line 309 dereference failure: invalid integer address in *((unsigned short int *)(char *)((char *)uninit_memory_access_010_s_001_arr_gbl + (signed long int)2ul)): SUCCESS
+[uninit_memory_access_010.precondition_instance.1] line 310 free argument must be dynamic object: SUCCESS
+[uninit_memory_access_010.precondition_instance.2] line 310 free argument has offset zero: SUCCESS
+[uninit_memory_access_010.precondition_instance.3] line 310 double free: SUCCESS
+[uninit_memory_access_010.precondition_instance.4] line 310 free called for new[] object: SUCCESS
+
+uninit_memory_access.c function uninit_memory_access_012
+[uninit_memory_access_012.pointer_dereference.7] line 349 dereference failure: invalid integer address in *((signed int *)(char *)((char *)s1 + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_012.pointer_dereference.6] line 349 dereference failure: pointer outside object bounds in *((signed int *)(char *)((char *)s1 + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_012.pointer_dereference.5] line 349 dereference failure: pointer outside dynamic object bounds in *((signed int *)(char *)((char *)s1 + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_012.pointer_dereference.3] line 349 dereference failure: deallocated dynamic object in *((signed int *)(char *)((char *)s1 + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_012.pointer_dereference.2] line 349 dereference failure: pointer invalid in *((signed int *)(char *)((char *)s1 + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_012.pointer_dereference.1] line 349 dereference failure: pointer NULL in *((signed int *)(char *)((char *)s1 + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_012.pointer_dereference.4] line 349 dereference failure: dead object in *((signed int *)(char *)((char *)s1 + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_012.pointer_dereference.14] line 350 dereference failure: invalid integer address in *((signed short int *)(char *)((char *)s1 + (signed long int)4ul)): SUCCESS
+[uninit_memory_access_012.pointer_dereference.13] line 350 dereference failure: pointer outside object bounds in *((signed short int *)(char *)((char *)s1 + (signed long int)4ul)): SUCCESS
+[uninit_memory_access_012.pointer_dereference.12] line 350 dereference failure: pointer outside dynamic object bounds in *((signed short int *)(char *)((char *)s1 + (signed long int)4ul)): SUCCESS
+[uninit_memory_access_012.pointer_dereference.11] line 350 dereference failure: dead object in *((signed short int *)(char *)((char *)s1 + (signed long int)4ul)): SUCCESS
+[uninit_memory_access_012.pointer_dereference.10] line 350 dereference failure: deallocated dynamic object in *((signed short int *)(char *)((char *)s1 + (signed long int)4ul)): SUCCESS
+[uninit_memory_access_012.pointer_dereference.9] line 350 dereference failure: pointer invalid in *((signed short int *)(char *)((char *)s1 + (signed long int)4ul)): SUCCESS
+[uninit_memory_access_012.pointer_dereference.8] line 350 dereference failure: pointer NULL in *((signed short int *)(char *)((char *)s1 + (signed long int)4ul)): SUCCESS
+[uninit_memory_access_012.pointer_dereference.15] line 351 dereference failure: pointer NULL in *((signed short int *)(char *)((char *)s1 + (signed long int)6ul)): SUCCESS
+[uninit_memory_access_012.pointer_dereference.16] line 351 dereference failure: pointer invalid in *((signed short int *)(char *)((char *)s1 + (signed long int)6ul)): SUCCESS
+[uninit_memory_access_012.pointer_dereference.17] line 351 dereference failure: deallocated dynamic object in *((signed short int *)(char *)((char *)s1 + (signed long int)6ul)): SUCCESS
+[uninit_memory_access_012.pointer_dereference.18] line 351 dereference failure: dead object in *((signed short int *)(char *)((char *)s1 + (signed long int)6ul)): SUCCESS
+[uninit_memory_access_012.pointer_dereference.19] line 351 dereference failure: pointer outside dynamic object bounds in *((signed short int *)(char *)((char *)s1 + (signed long int)6ul)): SUCCESS
+[uninit_memory_access_012.pointer_dereference.20] line 351 dereference failure: pointer outside object bounds in *((signed short int *)(char *)((char *)s1 + (signed long int)6ul)): SUCCESS
+[uninit_memory_access_012.pointer_dereference.21] line 351 dereference failure: invalid integer address in *((signed short int *)(char *)((char *)s1 + (signed long int)6ul)): SUCCESS
+[uninit_memory_access_012.precondition_instance.1] line 353 free argument must be dynamic object: SUCCESS
+[uninit_memory_access_012.precondition_instance.4] line 353 free called for new[] object: SUCCESS
+[uninit_memory_access_012.precondition_instance.2] line 353 free argument has offset zero: SUCCESS
+[uninit_memory_access_012.precondition_instance.3] line 353 double free: SUCCESS
+
+uninit_memory_access.c function uninit_memory_access_013
+[uninit_memory_access_013.pointer_dereference.1] line 376 dereference failure: pointer NULL in *((signed int *)(char *)((char *)s1 + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.2] line 376 dereference failure: pointer invalid in *((signed int *)(char *)((char *)s1 + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.3] line 376 dereference failure: deallocated dynamic object in *((signed int *)(char *)((char *)s1 + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.4] line 376 dereference failure: dead object in *((signed int *)(char *)((char *)s1 + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.5] line 376 dereference failure: pointer outside dynamic object bounds in *((signed int *)(char *)((char *)s1 + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.6] line 376 dereference failure: pointer outside object bounds in *((signed int *)(char *)((char *)s1 + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.7] line 376 dereference failure: invalid integer address in *((signed int *)(char *)((char *)s1 + (signed long int)0ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.8] line 377 dereference failure: pointer NULL in *((signed int *)(char *)((char *)s1 + (signed long int)20ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.14] line 377 dereference failure: invalid integer address in *((signed int *)(char *)((char *)s1 + (signed long int)20ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.13] line 377 dereference failure: pointer outside object bounds in *((signed int *)(char *)((char *)s1 + (signed long int)20ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.12] line 377 dereference failure: pointer outside dynamic object bounds in *((signed int *)(char *)((char *)s1 + (signed long int)20ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.11] line 377 dereference failure: dead object in *((signed int *)(char *)((char *)s1 + (signed long int)20ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.10] line 377 dereference failure: deallocated dynamic object in *((signed int *)(char *)((char *)s1 + (signed long int)20ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.9] line 377 dereference failure: pointer invalid in *((signed int *)(char *)((char *)s1 + (signed long int)20ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.19] line 378 dereference failure: pointer outside dynamic object bounds in *((bool *)(char *)((char *)s1 + (signed long int)4ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.21] line 378 dereference failure: invalid integer address in *((bool *)(char *)((char *)s1 + (signed long int)4ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.20] line 378 dereference failure: pointer outside object bounds in *((bool *)(char *)((char *)s1 + (signed long int)4ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.18] line 378 dereference failure: dead object in *((bool *)(char *)((char *)s1 + (signed long int)4ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.15] line 378 dereference failure: pointer NULL in *((bool *)(char *)((char *)s1 + (signed long int)4ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.16] line 378 dereference failure: pointer invalid in *((bool *)(char *)((char *)s1 + (signed long int)4ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.17] line 378 dereference failure: deallocated dynamic object in *((bool *)(char *)((char *)s1 + (signed long int)4ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.22] line 381 dereference failure: pointer NULL in *((bool (*)[3l])(char *)((char *)s1 + (signed long int)8ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.23] line 381 dereference failure: pointer invalid in *((bool (*)[3l])(char *)((char *)s1 + (signed long int)8ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.24] line 381 dereference failure: deallocated dynamic object in *((bool (*)[3l])(char *)((char *)s1 + (signed long int)8ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.25] line 381 dereference failure: dead object in *((bool (*)[3l])(char *)((char *)s1 + (signed long int)8ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.26] line 381 dereference failure: pointer outside dynamic object bounds in *((bool (*)[3l])(char *)((char *)s1 + (signed long int)8ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.27] line 381 dereference failure: pointer outside object bounds in *((bool (*)[3l])(char *)((char *)s1 + (signed long int)8ul)): SUCCESS
+[uninit_memory_access_013.pointer_dereference.28] line 381 dereference failure: invalid integer address in *((bool (*)[3l])(char *)((char *)s1 + (signed long int)8ul)): SUCCESS
+[uninit_memory_access_013.array_bounds.1] line 381 array.dummy lower bound in s1->dummy[(signed long int)i]: SUCCESS
+[uninit_memory_access_013.array_bounds.2] line 381 array.dummy dynamic object upper bound in s1->dummy[(signed long int)i]: SUCCESS
+[uninit_memory_access_013.array_bounds.3] line 381 array.dummy upper bound in s1->dummy[(signed long int)i]: SUCCESS
+[uninit_memory_access_013.precondition_instance.1] line 384 free argument must be dynamic object: SUCCESS
+[uninit_memory_access_013.precondition_instance.2] line 384 free argument has offset zero: SUCCESS
+[uninit_memory_access_013.precondition_instance.3] line 384 double free: SUCCESS
+[uninit_memory_access_013.precondition_instance.4] line 384 free called for new[] object: SUCCESS
+
+uninit_memory_access.c function uninit_memory_access_014_func_001
+[uninit_memory_access_014_func_001.pointer_dereference.5] line 408 dereference failure: pointer outside dynamic object bounds in *u: SUCCESS
+[uninit_memory_access_014_func_001.pointer_dereference.6] line 408 dereference failure: pointer outside object bounds in *u: SUCCESS
+[uninit_memory_access_014_func_001.pointer_dereference.7] line 408 dereference failure: invalid integer address in *u: SUCCESS
+[uninit_memory_access_014_func_001.pointer_dereference.3] line 408 dereference failure: deallocated dynamic object in *u: SUCCESS
+[uninit_memory_access_014_func_001.pointer_dereference.2] line 408 dereference failure: pointer invalid in *u: SUCCESS
+[uninit_memory_access_014_func_001.pointer_dereference.1] line 408 dereference failure: pointer NULL in *u: SUCCESS
+[uninit_memory_access_014_func_001.pointer_dereference.4] line 408 dereference failure: dead object in *u: SUCCESS
+[uninit_memory_access_014_func_001.pointer_dereference.8] line 414 dereference failure: pointer NULL in *u: SUCCESS
+[uninit_memory_access_014_func_001.pointer_dereference.9] line 414 dereference failure: pointer invalid in *u: SUCCESS
+[uninit_memory_access_014_func_001.pointer_dereference.10] line 414 dereference failure: deallocated dynamic object in *u: SUCCESS
+[uninit_memory_access_014_func_001.pointer_dereference.11] line 414 dereference failure: dead object in *u: SUCCESS
+[uninit_memory_access_014_func_001.pointer_dereference.12] line 414 dereference failure: pointer outside dynamic object bounds in *u: SUCCESS
+[uninit_memory_access_014_func_001.pointer_dereference.13] line 414 dereference failure: pointer outside object bounds in *u: SUCCESS
+[uninit_memory_access_014_func_001.pointer_dereference.14] line 414 dereference failure: invalid integer address in *u: SUCCESS
+[uninit_memory_access_014_func_001.pointer_dereference.15] line 420 dereference failure: pointer NULL in *u: SUCCESS
+[uninit_memory_access_014_func_001.pointer_dereference.21] line 420 dereference failure: invalid integer address in *u: SUCCESS
+[uninit_memory_access_014_func_001.pointer_dereference.20] line 420 dereference failure: pointer outside object bounds in *u: SUCCESS
+[uninit_memory_access_014_func_001.pointer_dereference.19] line 420 dereference failure: pointer outside dynamic object bounds in *u: SUCCESS
+[uninit_memory_access_014_func_001.pointer_dereference.18] line 420 dereference failure: dead object in *u: SUCCESS
+[uninit_memory_access_014_func_001.pointer_dereference.17] line 420 dereference failure: deallocated dynamic object in *u: SUCCESS
+[uninit_memory_access_014_func_001.pointer_dereference.16] line 420 dereference failure: pointer invalid in *u: SUCCESS
+
+uninit_memory_access.c function uninit_memory_access_014
+[uninit_memory_access_014.pointer_dereference.7] line 435 dereference failure: invalid integer address in *p: SUCCESS
+[uninit_memory_access_014.pointer_dereference.6] line 435 dereference failure: pointer outside object bounds in *p: SUCCESS
+[uninit_memory_access_014.pointer_dereference.3] line 435 dereference failure: deallocated dynamic object in *p: SUCCESS
+[uninit_memory_access_014.pointer_dereference.5] line 435 dereference failure: pointer outside dynamic object bounds in *p: SUCCESS
+[uninit_memory_access_014.pointer_dereference.2] line 435 dereference failure: pointer invalid in *p: SUCCESS
+[uninit_memory_access_014.pointer_dereference.1] line 435 dereference failure: pointer NULL in *p: SUCCESS
+[uninit_memory_access_014.pointer_dereference.4] line 435 dereference failure: dead object in *p: SUCCESS
+[uninit_memory_access_014.precondition_instance.1] line 436 free argument must be dynamic object: SUCCESS
+[uninit_memory_access_014.precondition_instance.2] line 436 free argument has offset zero: SUCCESS
+[uninit_memory_access_014.precondition_instance.3] line 436 double free: SUCCESS
+[uninit_memory_access_014.precondition_instance.4] line 436 free called for new[] object: SUCCESS
+
+uninit_memory_access.c function uninit_memory_access_015_func_001
+[uninit_memory_access_015_func_001.pointer_dereference.2] line 460 dereference failure: deallocated dynamic object in p[(signed long int)i][(signed long int)j]: SUCCESS
+[uninit_memory_access_015_func_001.pointer_dereference.6] line 460 dereference failure: invalid integer address in p[(signed long int)i][(signed long int)j]: SUCCESS
+[uninit_memory_access_015_func_001.pointer_dereference.5] line 460 dereference failure: pointer outside object bounds in p[(signed long int)i][(signed long int)j]: SUCCESS
+[uninit_memory_access_015_func_001.pointer_dereference.4] line 460 dereference failure: pointer outside dynamic object bounds in p[(signed long int)i][(signed long int)j]: SUCCESS
+[uninit_memory_access_015_func_001.pointer_dereference.3] line 460 dereference failure: dead object in p[(signed long int)i][(signed long int)j]: SUCCESS
+[uninit_memory_access_015_func_001.pointer_dereference.1] line 460 dereference failure: pointer NULL in p[(signed long int)i][(signed long int)j]: SUCCESS
+
+uninit_memory_access.c function uninit_memory_access_015
+[uninit_memory_access_015.precondition_instance.1] line 470 free argument must be dynamic object: SUCCESS
+[uninit_memory_access_015.precondition_instance.2] line 470 free argument has offset zero: SUCCESS
+[uninit_memory_access_015.precondition_instance.3] line 470 double free: SUCCESS
+[uninit_memory_access_015.precondition_instance.4] line 470 free called for new[] object: SUCCESS
+
+** 0 of 332 failed (1 iteration)
+VERIFICATION SUCCESSFUL

@@ -1,0 +1,19 @@
+AddressSanitizer:DEADLYSIGNAL
+=================================================================
+==12694==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000000 (pc 0x00000052eddb bp 0x7f723ebfeeb0 sp 0x7f723ebfed60 T1)
+==12694==The signal is caused by a WRITE memory access.
+==12694==Hint: address points to the zero page.
+    #0 0x52edda in st_cross_thread_access_001_tsk_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_cross_thread_access.c
+    #1 0x7f7242a806da in start_thread (/lib/x86_64-linux-gnu/libpthread.so.0+0x76da)
+    #2 0x7f724218588e in clone (/lib/x86_64-linux-gnu/libc.so.6+0x12188e)
+
+AddressSanitizer can not provide additional info.
+SUMMARY: AddressSanitizer: SEGV /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_cross_thread_access.c in st_cross_thread_access_001_tsk_001
+Thread T1 created by T0 here:
+    #0 0x4aecdd in __interceptor_pthread_create /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_interceptors.cc:210:3
+    #1 0x52f1cd in st_cross_thread_access_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_cross_thread_access.c:80:2
+    #2 0x530f14 in st_cross_thread_access_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_cross_thread_access.c:540:3
+    #3 0x4f9acd in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:266:3
+    #4 0x7f7242085b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+
+==12694==ABORTING

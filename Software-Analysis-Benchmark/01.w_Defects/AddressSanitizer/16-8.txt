@@ -1,0 +1,17 @@
+AddressSanitizer:DEADLYSIGNAL
+=================================================================
+==13487==ERROR: AddressSanitizer: SEGV on unknown address 0x000000577670 (pc 0x00000041c094 bp 0x000000000000 sp 0x7ffed3d254f0 T0)
+==13487==The signal is caused by a WRITE memory access.
+    #0 0x41c093 in atomic_compare_exchange_strong<__sanitizer::atomic_uint8_t> /tmp/final/llvm.src/projects/compiler-rt/lib/asan/../sanitizer_common/sanitizer_atomic_clang.h:81:10
+    #1 0x41c093 in AtomicallySetQuarantineFlagIfAllocated /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_allocator.cc:554
+    #2 0x41c093 in __asan::Allocator::Deallocate(void*, unsigned long, unsigned long, __sanitizer::BufferedStackTrace*, __asan::AllocType) /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_allocator.cc:631
+    #3 0x4c646b in __interceptor_free /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:129:3
+    #4 0x531cb8 in free_nondynamic_allocated_memory_008 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/free_nondynamic_allocated_memory.c:128:2
+    #5 0x5329bf in free_nondynamic_allocated_memory_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/free_nondynamic_allocated_memory.c:316:3
+    #6 0x4f859c in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:116:3
+    #7 0x7f7446c77b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #8 0x41ad39 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ad39)
+
+AddressSanitizer can not provide additional info.
+SUMMARY: AddressSanitizer: SEGV /tmp/final/llvm.src/projects/compiler-rt/lib/asan/../sanitizer_common/sanitizer_atomic_clang.h:81:10 in atomic_compare_exchange_strong<__sanitizer::atomic_uint8_t>
+==13487==ABORTING

@@ -1,0 +1,99 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+zero_division.c: (in function zero_division_008)
+zero_division.c:128:2: Assignment of double to float: ret = dividend / 0.0
+  To allow all numeric types to match, use +relaxtypes.
+zero_division.c: (in function zero_division_016_func_001)
+zero_division.c:235:3: Dereference of possibly null pointer
+    zero_division_016_gbl_divisor: *zero_division_016_gbl_divisor
+  A possibly null pointer is dereferenced.  Value is either the result of a
+  function which may return null (in which case, code should check it is not
+  null), or a global, parameter or structure field declared with the null
+  qualifier. (Use -nullderef to inhibit warning)
+   zero_division.c:234:34: Storage zero_division_016_gbl_divisor may become
+   null
+zero_division.c:18:6: Function exported but not used outside zero_division:
+                         zero_division_001
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   zero_division.c:23:1: Definition of zero_division_001
+zero_division.c:29:6: Function exported but not used outside zero_division:
+                         zero_division_002
+   zero_division.c:35:1: Definition of zero_division_002
+zero_division.c:42:6: Function exported but not used outside zero_division:
+                         zero_division_003
+   zero_division.c:47:1: Definition of zero_division_003
+zero_division.c:54:5: Variable exported but not used outside zero_division:
+                         zero_division_004_dividend_gbl
+zero_division.c:56:6: Function exported but not used outside zero_division:
+                         zero_division_004_func_001
+   zero_division.c:59:1: Definition of zero_division_004_func_001
+zero_division.c:60:6: Function exported but not used outside zero_division:
+                         zero_division_004
+   zero_division.c:66:1: Definition of zero_division_004
+zero_division.c:72:6: Function exported but not used outside zero_division:
+                         zero_division_005
+   zero_division.c:78:1: Definition of zero_division_005
+zero_division.c:84:5: Variable exported but not used outside zero_division:
+                         zero_division_006_gbl_divisor
+zero_division.c:85:6: Function exported but not used outside zero_division:
+                         zero_division_006
+   zero_division.c:93:1: Definition of zero_division_006
+zero_division.c:105:25: Variable exported but not used outside zero_division:
+                           zero_division_007_s_gbl
+zero_division.c:107:6: Function exported but not used outside zero_division:
+                          zero_division_007_func_001
+   zero_division.c:110:1: Definition of zero_division_007_func_001
+zero_division.c:112:6: Function exported but not used outside zero_division:
+                          zero_division_007
+   zero_division.c:118:1: Definition of zero_division_007
+zero_division.c:124:6: Function exported but not used outside zero_division:
+                          zero_division_008
+   zero_division.c:129:1: Definition of zero_division_008
+zero_division.c:135:6: Function exported but not used outside zero_division:
+                          zero_division_009
+   zero_division.c:141:1: Definition of zero_division_009
+zero_division.c:147:6: Function exported but not used outside zero_division:
+                          zero_division_010
+   zero_division.c:154:1: Definition of zero_division_010
+zero_division.c:160:6: Function exported but not used outside zero_division:
+                          zero_division_011
+   zero_division.c:166:1: Definition of zero_division_011
+zero_division.c:172:6: Function exported but not used outside zero_division:
+                          zero_division_012
+   zero_division.c:179:1: Definition of zero_division_012
+zero_division.c:185:5: Function exported but not used outside zero_division:
+                          zero_division_013_func_001
+   zero_division.c:188:1: Definition of zero_division_013_func_001
+zero_division.c:190:6: Function exported but not used outside zero_division:
+                          zero_division_013
+   zero_division.c:195:1: Definition of zero_division_013
+zero_division.c:201:6: Function exported but not used outside zero_division:
+                          zero_division_014_func_001
+   zero_division.c:206:1: Definition of zero_division_014_func_001
+zero_division.c:208:6: Function exported but not used outside zero_division:
+                          zero_division_014
+   zero_division.c:211:1: Definition of zero_division_014
+zero_division.c:217:6: Function exported but not used outside zero_division:
+                          zero_division_015
+   zero_division.c:225:1: Definition of zero_division_015
+zero_division.c:231:6: Variable exported but not used outside zero_division:
+                          zero_division_016_gbl_divisor
+zero_division.c:232:6: Function exported but not used outside zero_division:
+                          zero_division_016_func_001
+   zero_division.c:236:1: Definition of zero_division_016_func_001
+zero_division.c:237:6: Function exported but not used outside zero_division:
+                          zero_division_016_func_002
+   zero_division.c:240:1: Definition of zero_division_016_func_002
+zero_division.c:241:6: Function exported but not used outside zero_division:
+                          zero_division_016
+   zero_division.c:252:1: Definition of zero_division_016
+

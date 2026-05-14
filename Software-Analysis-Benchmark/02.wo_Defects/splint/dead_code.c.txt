@@ -1,0 +1,98 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+dead_code.c: (in function dead_code_001)
+dead_code.c:19:6: Test expression for if not boolean, type int: 1
+  Test expression type is not boolean or int. (Use -predboolint to inhibit
+  warning)
+dead_code.c: (in function dead_code_002)
+dead_code.c:36:6: Test expression for if not boolean, type int: flag
+dead_code.c: (in function dead_code_003)
+dead_code.c:57:6: Test expression for if not boolean, type int:
+                     dead_code_003_func_001()
+dead_code.c: (in function dead_code_004_func_001)
+dead_code.c:73:6: Test expression for if not boolean, type int: flag
+dead_code.c: (in function dead_code_008)
+dead_code.c:146:9: Test expression for while not boolean, type int: 1
+dead_code.c: (in function dead_code_009)
+dead_code.c:164:9: Test expression for while not boolean, type int: flag
+dead_code.c:164:9: Suspected infinite loop.  No value used in loop test (flag)
+                      is modified by test or loop body.
+  This appears to be an infinite loop. Nothing in the body of the loop or the
+  loop test modifies the value of the loop test. Perhaps the specification of a
+  function called in the loop body is missing a modification. (Use -infloops to
+  inhibit warning)
+dead_code.c: (in function dead_code_010)
+dead_code.c:186:9: Test expression for while not boolean, type int:
+                      dead_code_010_func_001()
+dead_code.c: (in function dead_code_011_func_001)
+dead_code.c:203:9: Test expression for while not boolean, type int: flag
+dead_code.c:203:9: Suspected infinite loop.  No value used in loop test (flag)
+                      is modified by test or loop body.
+dead_code.c: (in function dead_code_012)
+dead_code.c:226:9: Suspected infinite loop.  No value used in loop test (flag)
+                      is modified by test or loop body.
+dead_code.c: (in function dead_code_013)
+dead_code.c:244:9: Suspected infinite loop.  No value used in loop test (flag)
+                      is modified by test or loop body.
+dead_code.c:15:6: Function exported but not used outside dead_code:
+                     dead_code_001
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   dead_code.c:25:1: Definition of dead_code_001
+dead_code.c:31:6: Function exported but not used outside dead_code:
+                     dead_code_002
+   dead_code.c:42:1: Definition of dead_code_002
+dead_code.c:48:5: Function exported but not used outside dead_code:
+                     dead_code_003_func_001
+   dead_code.c:51:1: Definition of dead_code_003_func_001
+dead_code.c:53:6: Function exported but not used outside dead_code:
+                     dead_code_003
+   dead_code.c:63:1: Definition of dead_code_003
+dead_code.c:69:6: Function exported but not used outside dead_code:
+                     dead_code_004_func_001
+   dead_code.c:79:1: Definition of dead_code_004_func_001
+dead_code.c:81:6: Function exported but not used outside dead_code:
+                     dead_code_004
+   dead_code.c:84:1: Definition of dead_code_004
+dead_code.c:90:6: Function exported but not used outside dead_code:
+                     dead_code_005
+   dead_code.c:101:1: Definition of dead_code_005
+dead_code.c:107:6: Function exported but not used outside dead_code:
+                      dead_code_006
+   dead_code.c:118:1: Definition of dead_code_006
+dead_code.c:124:6: Function exported but not used outside dead_code:
+                      dead_code_007
+   dead_code.c:136:1: Definition of dead_code_007
+dead_code.c:142:6: Function exported but not used outside dead_code:
+                      dead_code_008
+   dead_code.c:153:1: Definition of dead_code_008
+dead_code.c:159:6: Function exported but not used outside dead_code:
+                      dead_code_009
+   dead_code.c:171:1: Definition of dead_code_009
+dead_code.c:177:5: Function exported but not used outside dead_code:
+                      dead_code_010_func_001
+   dead_code.c:180:1: Definition of dead_code_010_func_001
+dead_code.c:182:6: Function exported but not used outside dead_code:
+                      dead_code_010
+   dead_code.c:193:1: Definition of dead_code_010
+dead_code.c:199:6: Function exported but not used outside dead_code:
+                      dead_code_011_func_001
+   dead_code.c:210:1: Definition of dead_code_011_func_001
+dead_code.c:212:6: Function exported but not used outside dead_code:
+                      dead_code_011
+   dead_code.c:215:1: Definition of dead_code_011
+dead_code.c:221:6: Function exported but not used outside dead_code:
+                      dead_code_012
+   dead_code.c:233:1: Definition of dead_code_012
+dead_code.c:239:6: Function exported but not used outside dead_code:
+                      dead_code_013
+   dead_code.c:251:1: Definition of dead_code_013
+

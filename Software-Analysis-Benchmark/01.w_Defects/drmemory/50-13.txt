@@ -1,0 +1,30 @@
+~~Dr.M~~ Dr. Memory version 2.1.0
+~~Dr.M~~ 
+~~Dr.M~~ Error #1: UNINITIALIZED READ: reading register edx
+~~Dr.M~~ # 0 wrong_arguments_func_pointer_013_func_001               [wrong_arguments_func_pointer.c:371]
+~~Dr.M~~ # 1 wrong_arguments_func_pointer_013                        [wrong_arguments_func_pointer.c:380]
+~~Dr.M~~ # 2 wrong_arguments_func_pointer_main                       [wrong_arguments_func_pointer.c:671]
+~~Dr.M~~ # 3 _start                                                  [/usr/include/bits/stdio2.h:104]
+~~Dr.M~~ 
+~~Dr.M~~ Error #2: UNADDRESSABLE ACCESS: writing 4 byte(s)
+~~Dr.M~~ # 0 wrong_arguments_func_pointer_013_func_001               [wrong_arguments_func_pointer.c:371]
+~~Dr.M~~ # 1 wrong_arguments_func_pointer_013                        [wrong_arguments_func_pointer.c:380]
+~~Dr.M~~ # 2 wrong_arguments_func_pointer_main                       [wrong_arguments_func_pointer.c:671]
+~~Dr.M~~ # 3 _start                                                  [/usr/include/bits/stdio2.h:104]
+~~Dr.M~~ 
+~~Dr.M~~ Error #3: LEAK 1 bytes 
+~~Dr.M~~ # 0 replace_malloc                                          [/drmemory_package/common/alloc_replace.c:2577]
+~~Dr.M~~ # 1 wrong_arguments_func_pointer_013_func_001               [wrong_arguments_func_pointer.c:370]
+~~Dr.M~~ # 2 wrong_arguments_func_pointer_013                        [wrong_arguments_func_pointer.c:380]
+~~Dr.M~~ # 3 wrong_arguments_func_pointer_main                       [wrong_arguments_func_pointer.c:671]
+~~Dr.M~~ # 4 _start                                                  [/usr/include/bits/stdio2.h:104]
+~~Dr.M~~ 
+~~Dr.M~~ ERRORS FOUND:
+~~Dr.M~~       1 unique,     1 total unaddressable access(es)
+~~Dr.M~~       1 unique,     1 total uninitialized access(es)
+~~Dr.M~~       0 unique,     0 total invalid heap argument(s)
+~~Dr.M~~       0 unique,     0 total warning(s)
+~~Dr.M~~       1 unique,     1 total,      1 byte(s) of leak(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of possible leak(s)
+~~Dr.M~~ Details: /home/ynong/Download/DrMemory-Linux-2.1.0-1/drmemory/logs/DrMemory-01_w_Defects.53269.000/results.txt
+Segmentation fault (core dumped)

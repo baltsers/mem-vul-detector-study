@@ -1,0 +1,12 @@
+MemorySanitizer:DEADLYSIGNAL
+==44121==ERROR: MemorySanitizer: SEGV on unknown address 0x00006b8b4567 (pc 0x00000049ec47 bp 0x7fff45021b70 sp 0x7fff45021b40 T44121)
+==44121==The signal is caused by a WRITE memory access.
+    #0 0x49ec46 in null_pointer_006 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/null_pointer.c:105:5
+    #1 0x49ec46 in null_pointer_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/null_pointer.c:383
+    #2 0x49520f in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:206:3
+    #3 0x7f3ef2f43b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #4 0x41b549 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41b549)
+
+MemorySanitizer can not provide additional info.
+SUMMARY: MemorySanitizer: SEGV /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/null_pointer.c:105:5 in null_pointer_006
+==44121==ABORTING

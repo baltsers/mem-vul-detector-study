@@ -1,0 +1,196 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+pow_related_errors.c: (in function pow_related_errors_001)
+pow_related_errors.c:26:13: Variable num initialized to type int, expects
+                               double: 10 ^ 2
+  To allow all numeric types to match, use +relaxtypes.
+pow_related_errors.c:27:18: Variable exponent initialized to type int, expects
+                               double: 10 ^ 2
+pow_related_errors.c: (in function pow_related_errors_003)
+pow_related_errors.c:56:28: Initial value of arr[3] is type int, expects
+                               double: 10 ^ 3
+pow_related_errors.c:61:10: Operands of < have incompatible types (int,
+    arbitrary unsigned integral type): i < (sizeof((arr)) / sizeof(double))
+  To allow arbitrary integral types to match any integral type, use
+  +matchanyintegral.
+pow_related_errors.c:65:17: Variable ans used before definition
+  An rvalue is used that may not be initialized to a value on some execution
+  path. (Use -usedef to inhibit warning)
+pow_related_errors.c: (in function pow_related_errors_004)
+pow_related_errors.c:75:28: Initial value of arr[3] is type int, expects
+                               double: 10 ^ 3
+pow_related_errors.c:82:10: Operands of < have incompatible types (int,
+    arbitrary unsigned integral type): i < (sizeof((arr)) / sizeof(double))
+pow_related_errors.c:87:17: Variable ans used before definition
+pow_related_errors.c: (in function pow_related_errors_005)
+pow_related_errors.c:97:28: Initial value of arr[3] is type int, expects
+                               double: 10 ^ 3
+pow_related_errors.c:103:10: Operands of < have incompatible types (int,
+    arbitrary unsigned integral type): i < (sizeof((arr)) / sizeof(double))
+pow_related_errors.c:108:17: Variable ans used before definition
+pow_related_errors.c: (in function pow_related_errors_006_func_001)
+pow_related_errors.c:119:9: Return value type int does not match declared type
+                               double: 10 ^ 3
+pow_related_errors.c: (in function pow_related_errors_007)
+pow_related_errors.c:149:8: Arrow access from possibly null pointer newarr:
+                               newarr->arr
+  A possibly null pointer is dereferenced.  Value is either the result of a
+  function which may return null (in which case, code should check it is not
+  null), or a global, parameter or structure field declared with the null
+  qualifier. (Use -nullderef to inhibit warning)
+   pow_related_errors.c:147:37: Storage newarr may become null
+pow_related_errors.c:150:12: Arrow access from possibly null pointer
+                                ptr_newarr: ptr_newarr->arr
+   pow_related_errors.c:148:40: Storage ptr_newarr may become null
+pow_related_errors.c: (in function pow_related_errors_015)
+pow_related_errors.c:268:14: Variable base initialized to type int, expects
+                                double: -10 ^ 36
+pow_related_errors.c: (in function pow_related_errors_016)
+pow_related_errors.c:283:14: Variable base initialized to type int, expects
+                                double: 10 ^ 3
+pow_related_errors.c: (in function pow_related_errors_017)
+pow_related_errors.c:298:14: Variable base initialized to type int, expects
+                                double: 10 ^ 3
+pow_related_errors.c:299:18: Variable exponent initialized to type int, expects
+                                double: -10 ^ 3
+pow_related_errors.c: (in function pow_related_errors_018)
+pow_related_errors.c:313:14: Variable base initialized to type int, expects
+                                double: -10 ^ 3
+pow_related_errors.c:314:18: Variable exponent initialized to type int, expects
+                                double: -10 ^ 3
+pow_related_errors.c: (in function pow_related_errors_019)
+pow_related_errors.c:329:18: Variable exponent initialized to type int, expects
+                                double: -10 ^ 3
+pow_related_errors.c: (in function pow_related_errors_020)
+pow_related_errors.c:344:18: Variable exponent initialized to type int, expects
+                                double: -10 ^ 3
+pow_related_errors.c: (in function pow_related_errors_021)
+pow_related_errors.c:359:18: Variable exponent initialized to type int, expects
+                                double: -10 ^ 3
+pow_related_errors.c: (in function pow_related_errors_022)
+pow_related_errors.c:374:18: Variable exponent initialized to type int, expects
+                                double: -10 ^ 3
+pow_related_errors.c: (in function pow_related_errors_023)
+pow_related_errors.c:389:18: Variable exponent initialized to type int, expects
+                                double: -10 ^ 3
+pow_related_errors.c: (in function pow_related_errors_024)
+pow_related_errors.c:404:18: Variable exponent initialized to type int, expects
+                                double: -10 ^ 3
+pow_related_errors.c: (in function pow_related_errors_025)
+pow_related_errors.c:418:14: Variable base initialized to type int, expects
+                                double: 10 ^ 3
+pow_related_errors.c: (in function pow_related_errors_026)
+pow_related_errors.c:433:14: Variable base initialized to type int, expects
+                                double: 10 ^ 12
+pow_related_errors.c: (in function pow_related_errors_027)
+pow_related_errors.c:448:14: Variable base initialized to type int, expects
+                                double: -10 ^ 10
+pow_related_errors.c: (in function pow_related_errors_028)
+pow_related_errors.c:463:14: Variable base initialized to type int, expects
+                                double: -10 ^ 2
+pow_related_errors.c: (in function pow_related_errors_029)
+pow_related_errors.c:478:14: Variable base initialized to type int, expects
+                                double: -10 ^ 3
+pow_related_errors.c:479:18: Variable exponent initialized to type int, expects
+                                double: -10 ^ 3
+pow_related_errors.c:23:6: Function exported but not used outside
+                              pow_related_errors: pow_related_errors_001
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   pow_related_errors.c:31:1: Definition of pow_related_errors_001
+pow_related_errors.c:38:6: Function exported but not used outside
+                              pow_related_errors: pow_related_errors_002
+   pow_related_errors.c:46:1: Definition of pow_related_errors_002
+pow_related_errors.c:54:6: Function exported but not used outside
+                              pow_related_errors: pow_related_errors_003
+   pow_related_errors.c:66:1: Definition of pow_related_errors_003
+pow_related_errors.c:73:6: Function exported but not used outside
+                              pow_related_errors: pow_related_errors_004
+   pow_related_errors.c:88:1: Definition of pow_related_errors_004
+pow_related_errors.c:95:6: Function exported but not used outside
+                              pow_related_errors: pow_related_errors_005
+   pow_related_errors.c:110:1: Definition of pow_related_errors_005
+pow_related_errors.c:117:8: Function exported but not used outside
+    pow_related_errors: pow_related_errors_006_func_001
+   pow_related_errors.c:121:1: Definition of pow_related_errors_006_func_001
+pow_related_errors.c:123:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_006
+   pow_related_errors.c:130:1: Definition of pow_related_errors_006
+pow_related_errors.c:142:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_007
+   pow_related_errors.c:156:1: Definition of pow_related_errors_007
+pow_related_errors.c:164:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_008
+   pow_related_errors.c:172:1: Definition of pow_related_errors_008
+pow_related_errors.c:179:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_009
+   pow_related_errors.c:186:1: Definition of pow_related_errors_009
+pow_related_errors.c:193:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_010
+   pow_related_errors.c:200:1: Definition of pow_related_errors_010
+pow_related_errors.c:207:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_011
+   pow_related_errors.c:214:1: Definition of pow_related_errors_011
+pow_related_errors.c:221:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_012
+   pow_related_errors.c:229:1: Definition of pow_related_errors_012
+pow_related_errors.c:236:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_013
+   pow_related_errors.c:244:1: Definition of pow_related_errors_013
+pow_related_errors.c:251:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_014
+   pow_related_errors.c:259:1: Definition of pow_related_errors_014
+pow_related_errors.c:266:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_015
+   pow_related_errors.c:274:1: Definition of pow_related_errors_015
+pow_related_errors.c:281:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_016
+   pow_related_errors.c:289:1: Definition of pow_related_errors_016
+pow_related_errors.c:296:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_017
+   pow_related_errors.c:304:1: Definition of pow_related_errors_017
+pow_related_errors.c:311:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_018
+   pow_related_errors.c:319:1: Definition of pow_related_errors_018
+pow_related_errors.c:326:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_019
+   pow_related_errors.c:334:1: Definition of pow_related_errors_019
+pow_related_errors.c:341:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_020
+   pow_related_errors.c:349:1: Definition of pow_related_errors_020
+pow_related_errors.c:356:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_021
+   pow_related_errors.c:364:1: Definition of pow_related_errors_021
+pow_related_errors.c:371:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_022
+   pow_related_errors.c:379:1: Definition of pow_related_errors_022
+pow_related_errors.c:386:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_023
+   pow_related_errors.c:394:1: Definition of pow_related_errors_023
+pow_related_errors.c:401:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_024
+   pow_related_errors.c:409:1: Definition of pow_related_errors_024
+pow_related_errors.c:416:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_025
+   pow_related_errors.c:424:1: Definition of pow_related_errors_025
+pow_related_errors.c:431:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_026
+   pow_related_errors.c:439:1: Definition of pow_related_errors_026
+pow_related_errors.c:446:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_027
+   pow_related_errors.c:454:1: Definition of pow_related_errors_027
+pow_related_errors.c:461:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_028
+   pow_related_errors.c:469:1: Definition of pow_related_errors_028
+pow_related_errors.c:476:6: Function exported but not used outside
+                               pow_related_errors: pow_related_errors_029
+   pow_related_errors.c:484:1: Definition of pow_related_errors_029
+

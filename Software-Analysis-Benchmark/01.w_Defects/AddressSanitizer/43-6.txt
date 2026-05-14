@@ -1,0 +1,51 @@
+=================================================================
+==13169==ERROR: AddressSanitizer: stack-buffer-underflow on address 0x7ffe25a25c3f at pc 0x00000053cb55 bp 0x7ffe25a25c10 sp 0x7ffe25a25c08
+READ of size 1 at 0x7ffe25a25c3f thread T0
+    #0 0x53cb54 in st_underrun_006_func_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c:193:9
+    #1 0x53cd9b in st_underrun_006 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c:207:2
+    #2 0x53d785 in st_underrun_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c:290:3
+    #3 0x4f9c83 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:278:3
+    #4 0x7f6c876a6b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #5 0x41ad39 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ad39)
+
+Address 0x7ffe25a25c3f is located in stack of thread T0 at offset 31 in frame
+    #0 0x53ca0f in st_underrun_006_func_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c:189
+
+  This frame has 1 object(s):
+    [32, 102) 's.byval' <== Memory access at offset 31 underflows this variable
+HINT: this may be a false positive if your program uses some custom stack unwind mechanism, swapcontext or vfork
+      (longjmp and C++ exceptions *are* supported)
+SUMMARY: AddressSanitizer: stack-buffer-underflow /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c:193:9 in st_underrun_006_func_001
+Shadow bytes around the buggy address:
+  0x100044b3cb30: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x100044b3cb40: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x100044b3cb50: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x100044b3cb60: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x100044b3cb70: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+=>0x100044b3cb80: 00 00 00 00 f1 f1 f1[f1]00 00 00 00 00 00 00 00
+  0x100044b3cb90: 06 f3 f3 f3 f3 f3 f3 f3 00 00 00 00 00 00 00 00
+  0x100044b3cba0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x100044b3cbb0: 00 00 00 00 00 00 00 00 00 00 00 00 f1 f1 f1 f1
+  0x100044b3cbc0: 00 00 00 00 00 00 00 00 06 f3 f3 f3 f3 f3 f3 f3
+  0x100044b3cbd0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+  Shadow gap:              cc
+==13169==ABORTING

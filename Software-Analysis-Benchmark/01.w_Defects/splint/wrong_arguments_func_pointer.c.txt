@@ -1,0 +1,59 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+wrong_arguments_func_pointer.c:16:50:
+    Global wrong_arguments_func_pointer_015_dst1_gbl initialized to null value:
+    wrong_arguments_func_pointer_015_dst1_gbl = NULL
+  A reference with no null annotation is assigned or initialized to NULL.  Use
+  /*@null@*/ to declare the reference as a possibly null pointer. (Use
+  -nullassign to inhibit warning)
+wrong_arguments_func_pointer.c:16:50:
+    Global wrong_arguments_func_pointer_015_dst1_gbl initialized to null value:
+    char ** wrong_arguments_func_pointer_015_dst1_gbl = NULL = NULL
+wrong_arguments_func_pointer.c: (in function wrong_arguments_func_pointer_001_func_001)
+wrong_arguments_func_pointer.c:40:51: Parameter a not used
+  A function parameter is not used in the body of the function. If the argument
+  is needed for type compatibility or future plans, use /*@unused@*/ in the
+  argument declaration. (Use -paramuse to inhibit warning)
+wrong_arguments_func_pointer.c: (in function wrong_arguments_func_pointer_002_func_001)
+wrong_arguments_func_pointer.c:61:51: Parameter a not used
+wrong_arguments_func_pointer.c: (in function wrong_arguments_func_pointer_009_func_001)
+wrong_arguments_func_pointer.c:212:12:
+    Parameter 1 (str1) to function strcat is declared unique but may be aliased
+    externally by parameter 2 (str2)
+  A unique or only parameter may be aliased by some other parameter or visible
+  global. (Use -mayaliasunique to inhibit warning)
+wrong_arguments_func_pointer.c:213:12:
+    Parameter 1 (str3) to function strcpy is declared unique but may be aliased
+    externally by parameter 2 (str1)
+wrong_arguments_func_pointer.c: (in function wrong_arguments_func_pointer_009)
+wrong_arguments_func_pointer.c:224:25:
+    Possibly null storage str3 passed as non-null param: func (..., str3)
+  A possibly null pointer is passed as a parameter corresponding to a formal
+  parameter with no /*@null@*/ annotation.  If NULL may be used for this
+  parameter, add a /*@null@*/ annotation to the function parameter declaration.
+  (Use -nullpass to inhibit warning)
+   wrong_arguments_func_pointer.c:220:14: Storage str3 may become null
+wrong_arguments_func_pointer.c:224:25:
+    Passed storage str3 not completely defined (*str3 is undefined):
+    func (..., str3)
+  Storage derivable from a parameter, return value or global is not defined.
+  Use /*@out@*/ to denote passed or returned storage which need not be defined.
+  (Use -compdef to inhibit warning)
+   wrong_arguments_func_pointer.c:220:45: Storage *str3 allocated
+wrong_arguments_func_pointer.c:226:2:
+    Fresh storage str3 not released before return
+  A memory leak has been detected. Storage allocated locally is not released
+  before the last reference to it is lost. (Use -mustfreefresh to inhibit
+  warning)
+   wrong_arguments_func_pointer.c:220:45: Fresh storage str3 created
+wrong_arguments_func_pointer.c: (in function wrong_arguments_func_pointer_010)
+wrong_arguments_func_pointer.c:250:7:
+    Passed storage st contains 2 undefined fields: a, b

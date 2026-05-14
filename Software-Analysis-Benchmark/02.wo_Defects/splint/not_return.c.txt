@@ -1,0 +1,49 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+not_return.c: (in function not_return_002)
+not_return.c:60:32: Argument 1 modifies internal state, used by argument 2
+    (order of evaluation of actual parameters is undefined):
+    not_return_002_func_001(rand(), rand())
+  Code has unspecified behavior. Order of evaluation of function parameters or
+  subexpressions is not defined, so if a value is used and modified in
+  different places not separated by a sequence point constraining evaluation
+  order, then the result of the expression is unspecified. (Use -evalorder to
+  inhibit warning)
+not_return.c:60:40: Argument 2 modifies internal state, used by argument 1
+    (order of evaluation of actual parameters is undefined):
+    not_return_002_func_001(rand(), rand())
+not_return.c:18:5: Function exported but not used outside not_return:
+                      not_return_001_func_001
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   not_return.c:28:1: Definition of not_return_001_func_001
+not_return.c:30:6: Function exported but not used outside not_return:
+                      not_return_001
+   not_return.c:35:1: Definition of not_return_001
+not_return.c:41:5: Function exported but not used outside not_return:
+                      not_return_002_func_001
+   not_return.c:55:1: Definition of not_return_002_func_001
+not_return.c:57:6: Function exported but not used outside not_return:
+                      not_return_002
+   not_return.c:62:1: Definition of not_return_002
+not_return.c:68:5: Function exported but not used outside not_return:
+                      not_return_003_func_001
+   not_return.c:81:1: Definition of not_return_003_func_001
+not_return.c:83:6: Function exported but not used outside not_return:
+                      not_return_003
+   not_return.c:88:1: Definition of not_return_003
+not_return.c:94:5: Function exported but not used outside not_return:
+                      not_return_004_func_001
+   not_return.c:105:1: Definition of not_return_004_func_001
+not_return.c:107:6: Function exported but not used outside not_return:
+                       not_return_004
+   not_return.c:112:1: Definition of not_return_004
+

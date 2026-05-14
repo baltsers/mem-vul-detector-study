@@ -1,0 +1,24 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+main.c: (in function main)
+main.c:24:21: Function floor expects arg 1 to be double gets int:
+                 (int)vflag_copy % 1000
+  To allow all numeric types to match, use +relaxtypes.
+main.c:17:14: Parameter argc not used
+  A function parameter is not used in the body of the function. If the argument
+  is needed for type compatibility or future plans, use /*@unused@*/ in the
+  argument declaration. (Use -paramuse to inhibit warning)
+main.c:9:14: Variable exported but not used outside main: vflag
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+main.c:10:14: Variable exported but not used outside main: vflag_copy
+main.c:11:14: Variable exported but not used outside main: vflag_file
+

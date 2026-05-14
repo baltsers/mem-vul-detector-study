@@ -1,0 +1,13 @@
+==18614==WARNING: MemorySanitizer: use-of-uninitialized-value
+    #0 0x53034f in st_underrun_004_func_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c:130:3
+    #1 0x530465 in st_underrun_004 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c:137:7
+    #2 0x531e82 in st_underrun_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c:280:3
+    #3 0x49b6e3 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:278:3
+    #4 0x7f55ac372b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #5 0x41b6a9 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41b6a9)
+
+  Uninitialized value was created by an allocation of 's2' in the stack frame of function 'st_underrun_004'
+    #0 0x530380 in st_underrun_004 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c:135
+
+SUMMARY: MemorySanitizer: use-of-uninitialized-value /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c:130:3 in st_underrun_004_func_001
+Exiting

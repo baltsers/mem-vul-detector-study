@@ -1,0 +1,35 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+invalid_extern.c: (in function invalid_extern_005)
+invalid_extern.c:51:2: Assignment of double to char:
+                          invalid_extern_001_glb_var5 = 1.0
+  Types are incompatible. (Use -type to inhibit warning)
+invalid_extern.c:29:6: Function exported but not used outside invalid_extern:
+                          invalid_extern_001
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   invalid_extern.c:32:1: Definition of invalid_extern_001
+invalid_extern.c:34:6: Function exported but not used outside invalid_extern:
+                          invalid_extern_002
+   invalid_extern.c:37:1: Definition of invalid_extern_002
+invalid_extern.c:39:6: Function exported but not used outside invalid_extern:
+                          invalid_extern_003
+   invalid_extern.c:42:1: Definition of invalid_extern_003
+invalid_extern.c:44:6: Function exported but not used outside invalid_extern:
+                          invalid_extern_004
+   invalid_extern.c:47:1: Definition of invalid_extern_004
+invalid_extern.c:49:6: Function exported but not used outside invalid_extern:
+                          invalid_extern_005
+   invalid_extern.c:52:1: Definition of invalid_extern_005
+invalid_extern.c:54:6: Function exported but not used outside invalid_extern:
+                          invalid_extern_006
+   invalid_extern.c:57:1: Definition of invalid_extern_006
+

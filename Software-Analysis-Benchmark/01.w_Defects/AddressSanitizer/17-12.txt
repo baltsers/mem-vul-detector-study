@@ -1,0 +1,14 @@
+AddressSanitizer:DEADLYSIGNAL
+=================================================================
+==13602==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000008 (pc 0x000000536f5b bp 0x7fffda96d910 sp 0x7fffda96d8e0 T0)
+==13602==The signal is caused by a READ memory access.
+==13602==Hint: address points to the zero page.
+    #0 0x536f5a in free_null_pointer_012 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/free_null_pointer.c
+    #1 0x538053 in free_null_pointer_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/free_null_pointer.c:627:3
+    #2 0x4f866b in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:122:3
+    #3 0x7fb62a8b8b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #4 0x41ad39 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ad39)
+
+AddressSanitizer can not provide additional info.
+SUMMARY: AddressSanitizer: SEGV /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/free_null_pointer.c in free_null_pointer_012
+==13602==ABORTING

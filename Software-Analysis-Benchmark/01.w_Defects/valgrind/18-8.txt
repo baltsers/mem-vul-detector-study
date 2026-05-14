@@ -1,0 +1,32 @@
+==35962== Memcheck, a memory error detector
+==35962== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==35962== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==35962== Command: ./01_w_Defects 18008
+==35962== 
+==35962== Invalid read of size 8
+==35962==    at 0x116B39: func_pointer_008 (func_pointer.c:309)
+==35962==    by 0x1170A6: func_pointer_main (func_pointer.c:654)
+==35962==    by 0x109A38: main (main.c:128)
+==35962==  Address 0x3 is not stack'd, malloc'd or (recently) free'd
+==35962== 
+==35962== 
+==35962== Process terminating with default action of signal 11 (SIGSEGV)
+==35962==  Access not within mapped region at address 0x3
+==35962==    at 0x116B39: func_pointer_008 (func_pointer.c:309)
+==35962==    by 0x1170A6: func_pointer_main (func_pointer.c:654)
+==35962==    by 0x109A38: main (main.c:128)
+==35962==  If you believe this happened as a result of a stack
+==35962==  overflow in your program's main thread (unlikely but
+==35962==  possible), you can try to increase the size of the
+==35962==  main thread stack using the --main-stacksize= flag.
+==35962==  The main thread stack size used in this run was 8388608.
+==35962== 
+==35962== HEAP SUMMARY:
+==35962==     in use at exit: 0 bytes in 0 blocks
+==35962==   total heap usage: 1 allocs, 1 frees, 1,024 bytes allocated
+==35962== 
+==35962== All heap blocks were freed -- no leaks are possible
+==35962== 
+==35962== For counts of detected and suppressed errors, rerun with: -v
+==35962== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)
+Segmentation fault (core dumped)

@@ -1,0 +1,33 @@
+==35945== Memcheck, a memory error detector
+==35945== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==35945== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==35945== Command: ./01_w_Defects 18004
+==35945== 
+==35945== 
+==35945== HEAP SUMMARY:
+==35945==     in use at exit: 31 bytes in 2 blocks
+==35945==   total heap usage: 3 allocs, 1 frees, 1,055 bytes allocated
+==35945== 
+==35945== 14 bytes in 1 blocks are definitely lost in loss record 1 of 2
+==35945==    at 0x4C2FB0F: malloc (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==35945==    by 0x116750: func_pointer_004_func_001 (func_pointer.c:98)
+==35945==    by 0x11685D: func_pointer_004 (func_pointer.c:123)
+==35945==    by 0x1170D6: func_pointer_main (func_pointer.c:634)
+==35945==    by 0x109A38: main (main.c:128)
+==35945== 
+==35945== 17 bytes in 1 blocks are definitely lost in loss record 2 of 2
+==35945==    at 0x4C2FB0F: malloc (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==35945==    by 0x116750: func_pointer_004_func_001 (func_pointer.c:98)
+==35945==    by 0x116854: func_pointer_004 (func_pointer.c:123)
+==35945==    by 0x1170D6: func_pointer_main (func_pointer.c:634)
+==35945==    by 0x109A38: main (main.c:128)
+==35945== 
+==35945== LEAK SUMMARY:
+==35945==    definitely lost: 31 bytes in 2 blocks
+==35945==    indirectly lost: 0 bytes in 0 blocks
+==35945==      possibly lost: 0 bytes in 0 blocks
+==35945==    still reachable: 0 bytes in 0 blocks
+==35945==         suppressed: 0 bytes in 0 blocks
+==35945== 
+==35945== For counts of detected and suppressed errors, rerun with: -v
+==35945== ERROR SUMMARY: 2 errors from 2 contexts (suppressed: 0 from 0)

@@ -1,0 +1,15 @@
+MemorySanitizer:DEADLYSIGNAL
+==44172==ERROR: MemorySanitizer: SEGV on unknown address 0x000000000000 (pc 0x7f044efdb47f bp 0x7ffcb1e96470 sp 0x7ffcb1e95c28 T44172)
+==44172==The signal is caused by a WRITE memory access.
+==44172==Hint: address points to the zero page.
+    #0 0x7f044efdb47e in memcpy (/lib/x86_64-linux-gnu/libc.so.6+0xbb47e)
+    #1 0x4210be in __msan_memcpy /tmp/final/llvm.src/projects/compiler-rt/lib/msan/msan_interceptors.cc:1549:15
+    #2 0x49eefa in null_pointer_015 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/null_pointer.c:238:2
+    #3 0x49eefa in null_pointer_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/null_pointer.c:428
+    #4 0x49520f in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:206:3
+    #5 0x7f044ef41b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #6 0x41b549 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41b549)
+
+MemorySanitizer can not provide additional info.
+SUMMARY: MemorySanitizer: SEGV (/lib/x86_64-linux-gnu/libc.so.6+0xbb47e) in memcpy
+==44172==ABORTING

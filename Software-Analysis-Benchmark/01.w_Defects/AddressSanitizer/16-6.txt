@@ -1,0 +1,20 @@
+=================================================================
+==13481==ERROR: AddressSanitizer: attempting free on address which was not malloc()-ed: 0x7ffc5391fba0 in thread T0
+    #0 0x4c6382 in __interceptor_free /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:124:3
+    #1 0x531be8 in free_nondynamic_allocated_memory_006 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/free_nondynamic_allocated_memory.c:103:2
+    #2 0x532825 in free_nondynamic_allocated_memory_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/free_nondynamic_allocated_memory.c:306:3
+    #3 0x4f859c in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:116:3
+    #4 0x7fe94416bb96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #5 0x41ad39 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ad39)
+
+Address 0x7ffc5391fba0 is located in stack of thread T0 at offset 64 in frame
+    #0 0x5319ff in free_nondynamic_allocated_memory_006 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/free_nondynamic_allocated_memory.c:95
+
+  This frame has 3 object(s):
+    [32, 36) 'b' (line 96)
+    [48, 52) 'c' (line 96)
+    [64, 72) 'd' (line 96) <== Memory access at offset 64 is inside this variable
+HINT: this may be a false positive if your program uses some custom stack unwind mechanism, swapcontext or vfork
+      (longjmp and C++ exceptions *are* supported)
+SUMMARY: AddressSanitizer: bad-free /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:124:3 in __interceptor_free
+==13481==ABORTING

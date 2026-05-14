@@ -1,0 +1,14 @@
+==38987== Memcheck, a memory error detector
+==38987== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==38987== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==38987== Command: ./01_w_Defects 31043
+==38987== 
+==38987== 
+==38987== HEAP SUMMARY:
+==38987==     in use at exit: 0 bytes in 0 blocks
+==38987==   total heap usage: 1 allocs, 1 frees, 1,024 bytes allocated
+==38987== 
+==38987== All heap blocks were freed -- no leaks are possible
+==38987== 
+==38987== For counts of detected and suppressed errors, rerun with: -v
+==38987== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

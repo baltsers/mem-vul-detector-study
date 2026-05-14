@@ -1,0 +1,128 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+double_free.c: (in function double_free_002)
+double_free.c:36:3: Index of possibly null pointer ptr: ptr
+  A possibly null pointer is dereferenced.  Value is either the result of a
+  function which may return null (in which case, code should check it is not
+  null), or a global, parameter or structure field declared with the null
+  qualifier. (Use -nullderef to inhibit warning)
+   double_free.c:31:13: Storage ptr may become null
+double_free.c:38:3: Variable ptr is released in true branch, but live in
+                       continuation.
+  The state of a variable is different depending on which branch is taken. This
+  means no annotation can sensibly be applied to the storage. (Use -branchstate
+  to inhibit warning)
+   double_free.c:38:3: in true branch:
+   double_free.c:38:8: Storage ptr released
+   double_free.c:38:3: in continuation:
+   double_free.c:36:3: Storage ptr defined
+double_free.c: (in function double_free_006)
+double_free.c:101:2: Variable ptr is released in true branch, but live in
+                        continuation.
+   double_free.c:101:2: in true branch:
+   double_free.c:101:7: Storage ptr released
+   double_free.c:101:2: in continuation:
+   double_free.c:99:42: Storage ptr allocated
+double_free.c: (in function double_free_007)
+double_free.c:117:2: Variable ptr is released in true branch, but live in
+                        continuation.
+   double_free.c:117:2: in true branch:
+   double_free.c:117:7: Storage ptr released
+   double_free.c:117:2: in continuation:
+   double_free.c:113:42: Storage ptr allocated
+double_free.c: (in function double_free_function_008)
+double_free.c:129:8: Unqualified storage double_free_function_008_gbl_ptr
+    passed as only param: free (double_free_function_008_gbl_ptr)
+  Unqualified storage is transferred in an inconsistent way. (Use
+  -unqualifiedtrans to inhibit warning)
+double_free.c:130:2: Function returns with global double_free_function_008_gbl_p
+                        tr referencing released storage
+  A global variable does not satisfy its annotations when control is
+  transferred. (Use -globstate to inhibit warning)
+   double_free.c:129:8: Storage double_free_function_008_gbl_ptr released
+double_free.c: (in function double_free_008)
+double_free.c:137:2: Function returns with non-null global double_free_function_
+                        008_gbl_ptr referencing null storage
+   double_free.c:134:36: Storage double_free_function_008_gbl_ptr may become
+   null
+double_free.c: (in function double_free_009)
+double_free.c:154:2: Variable ptr is released in while body, but live if loop
+                        is not taken.
+   double_free.c:154:2: in while body:
+   double_free.c:152:8: Storage ptr released
+   double_free.c:154:2: if loop is not taken:
+   double_free.c:147:42: Storage ptr allocated
+double_free.c: (in function double_free_010)
+double_free.c:169:8: Test expression for while not boolean, type int: flag
+  Test expression type is not boolean or int. (Use -predboolint to inhibit
+  warning)
+double_free.c:173:2: Variable ptr is released in while body, but live if loop
+                        is not taken.
+   double_free.c:173:2: in while body:
+   double_free.c:171:8: Storage ptr released
+   double_free.c:173:2: if loop is not taken:
+   double_free.c:166:42: Storage ptr allocated
+double_free.c: (in function double_free_011)
+double_free.c:190:3: Variable ptr is released in true branch, but live in
+                        continuation.
+   double_free.c:190:3: in true branch:
+   double_free.c:190:8: Storage ptr released
+   double_free.c:190:3: in continuation:
+   double_free.c:184:42: Storage ptr allocated
+double_free.c:193:2: Fresh storage ptr not released before return
+  A memory leak has been detected. Storage allocated locally is not released
+  before the last reference to it is lost. (Use -mustfreefresh to inhibit
+  warning)
+   double_free.c:184:42: Fresh storage ptr created
+double_free.c:17:6: Function exported but not used outside double_free:
+                       double_free_001
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   double_free.c:22:1: Definition of double_free_001
+double_free.c:29:6: Function exported but not used outside double_free:
+                       double_free_002
+   double_free.c:41:1: Definition of double_free_002
+double_free.c:48:6: Function exported but not used outside double_free:
+                       double_free_003
+   double_free.c:60:1: Definition of double_free_003
+double_free.c:67:6: Function exported but not used outside double_free:
+                       double_free_004
+   double_free.c:77:1: Definition of double_free_004
+double_free.c:84:6: Function exported but not used outside double_free:
+                       double_free_005
+   double_free.c:90:1: Definition of double_free_005
+double_free.c:97:6: Function exported but not used outside double_free:
+                       double_free_006
+   double_free.c:104:1: Definition of double_free_006
+double_free.c:111:6: Function exported but not used outside double_free:
+                        double_free_007
+   double_free.c:120:1: Definition of double_free_007
+double_free.c:126:7: Variable exported but not used outside double_free:
+                        double_free_function_008_gbl_ptr
+double_free.c:127:6: Function exported but not used outside double_free:
+                        double_free_function_008
+   double_free.c:130:1: Definition of double_free_function_008
+double_free.c:132:6: Function exported but not used outside double_free:
+                        double_free_008
+   double_free.c:137:1: Definition of double_free_008
+double_free.c:145:6: Function exported but not used outside double_free:
+                        double_free_009
+   double_free.c:156:1: Definition of double_free_009
+double_free.c:164:6: Function exported but not used outside double_free:
+                        double_free_010
+   double_free.c:174:1: Definition of double_free_010
+double_free.c:182:6: Function exported but not used outside double_free:
+                        double_free_011
+   double_free.c:193:1: Definition of double_free_011
+double_free.c:201:6: Function exported but not used outside double_free:
+                        double_free_012
+   double_free.c:210:1: Definition of double_free_012
+

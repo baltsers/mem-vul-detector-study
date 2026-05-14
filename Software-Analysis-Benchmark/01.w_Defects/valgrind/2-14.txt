@@ -1,0 +1,24 @@
+==71752== Memcheck, a memory error detector
+==71752== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==71752== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==71752== Command: ./01_w_Defects 2014
+==71752== 
+==71752== Invalid write of size 4
+==71752==    at 0x40245C: dynamic_buffer_overrun_014 (buffer_overrun_dynamic.c:263)
+==71752==    by 0x402D96: dynamic_buffer_overrun_main (buffer_overrun_dynamic.c:686)
+==71752==    by 0x4017D1: main (main.c:32)
+==71752==  Address 0x57ea49c is 8 bytes after a block of size 20 alloc'd
+==71752==    at 0x4C31B25: calloc (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==71752==    by 0x402435: dynamic_buffer_overrun_014 (buffer_overrun_dynamic.c:259)
+==71752==    by 0x402D96: dynamic_buffer_overrun_main (buffer_overrun_dynamic.c:686)
+==71752==    by 0x4017D1: main (main.c:32)
+==71752== 
+==71752== 
+==71752== HEAP SUMMARY:
+==71752==     in use at exit: 0 bytes in 0 blocks
+==71752==   total heap usage: 2 allocs, 2 frees, 1,044 bytes allocated
+==71752== 
+==71752== All heap blocks were freed -- no leaks are possible
+==71752== 
+==71752== For counts of detected and suppressed errors, rerun with: -v
+==71752== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)

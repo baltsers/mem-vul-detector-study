@@ -1,0 +1,24 @@
+==37042== Memcheck, a memory error detector
+==37042== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==37042== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==37042== Command: ./02_wo_Defects 18015
+==37042== 
+==37042== 
+==37042== HEAP SUMMARY:
+==37042==     in use at exit: 52 bytes in 1 blocks
+==37042==   total heap usage: 2 allocs, 1 frees, 1,076 bytes allocated
+==37042== 
+==37042== 52 bytes in 1 blocks are definitely lost in loss record 1 of 1
+==37042==    at 0x4C31B25: calloc (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==37042==    by 0x116EF2: func_pointer_015 (func_pointer.c:625)
+==37042==    by 0x10994E: main (main.c:131)
+==37042== 
+==37042== LEAK SUMMARY:
+==37042==    definitely lost: 52 bytes in 1 blocks
+==37042==    indirectly lost: 0 bytes in 0 blocks
+==37042==      possibly lost: 0 bytes in 0 blocks
+==37042==    still reachable: 0 bytes in 0 blocks
+==37042==         suppressed: 0 bytes in 0 blocks
+==37042== 
+==37042== For counts of detected and suppressed errors, rerun with: -v
+==37042== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)

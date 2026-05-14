@@ -1,0 +1,24 @@
+==72243== Memcheck, a memory error detector
+==72243== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==72243== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==72243== Command: ./01_w_Defects 3028
+==72243== 
+==72243== Invalid write of size 4
+==72243==    at 0x404F1B: dynamic_buffer_underrun_028 (buffer_underrun_dynamic.c:518)
+==72243==    by 0x405990: dynamic_buffer_underrun_main (buffer_underrun_dynamic.c:929)
+==72243==    by 0x4017F3: main (main.c:38)
+==72243==  Address 0x57ea4d0 is 16 bytes before a block of size 12 alloc'd
+==72243==    at 0x4C31B25: calloc (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==72243==    by 0x404ECD: dynamic_buffer_underrun_028 (buffer_underrun_dynamic.c:511)
+==72243==    by 0x405990: dynamic_buffer_underrun_main (buffer_underrun_dynamic.c:929)
+==72243==    by 0x4017F3: main (main.c:38)
+==72243== 
+==72243== 
+==72243== HEAP SUMMARY:
+==72243==     in use at exit: 0 bytes in 0 blocks
+==72243==   total heap usage: 3 allocs, 3 frees, 1,056 bytes allocated
+==72243== 
+==72243== All heap blocks were freed -- no leaks are possible
+==72243== 
+==72243== For counts of detected and suppressed errors, rerun with: -v
+==72243== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)

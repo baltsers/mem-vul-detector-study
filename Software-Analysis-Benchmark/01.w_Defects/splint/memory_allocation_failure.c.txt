@@ -1,0 +1,191 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+memory_allocation_failure.c: (in function memory_allocation_failure_001)
+memory_allocation_failure.c:47:2: Fresh storage buf not released before return
+  A memory leak has been detected. Storage allocated locally is not released
+  before the last reference to it is lost. (Use -mustfreefresh to inhibit
+  warning)
+   memory_allocation_failure.c:41:3: Fresh storage buf created
+memory_allocation_failure.c: (in function memory_allocation_failure_003)
+memory_allocation_failure.c:81:6: Value *ptr used before definition
+  An rvalue is used that may not be initialized to a value on some execution
+  path. (Use -usedef to inhibit warning)
+memory_allocation_failure.c:81:5: Value *ptr used before definition
+memory_allocation_failure.c:83:8: Index of possibly null pointer ptr: ptr
+  A possibly null pointer is dereferenced.  Value is either the result of a
+  function which may return null (in which case, code should check it is not
+  null), or a global, parameter or structure field declared with the null
+  qualifier. (Use -nullderef to inhibit warning)
+   memory_allocation_failure.c:71:23: Storage ptr may become null
+memory_allocation_failure.c:83:8: Unallocated storage ptr[] passed as out
+                                     parameter: ptr[i]
+memory_allocation_failure.c: (in function memory_allocation_failure_004_func_001)
+memory_allocation_failure.c:96:5: Assignment of unsigned int to int:
+                                     ret = UINT_MAX
+  To ignore signs in type comparisons use +ignoresigns
+memory_allocation_failure.c: (in function memory_allocation_failure_005_func_001)
+memory_allocation_failure.c:122:25: Function calloc expects arg 1 to be size_t
+    gets unsigned int: memory_allocation_failure_005_gbl * memory_allocation_fai
+    lure_005_gbl
+  To allow arbitrary integral types to match any integral type, use
+  +matchanyintegral.
+memory_allocation_failure.c:125:13: Function returns with non-null global vptr
+                                       referencing null storage
+  A global variable does not satisfy its annotations when control is
+  transferred. (Use -globstate to inhibit warning)
+   memory_allocation_failure.c:122:11: Storage vptr may become null
+memory_allocation_failure.c:132:13: Function returns with non-null global vptr
+                                       referencing null storage
+   memory_allocation_failure.c:129:11: Storage vptr may become null
+memory_allocation_failure.c:139:13: Function returns with non-null global vptr
+                                       referencing null storage
+   memory_allocation_failure.c:136:11: Storage vptr may become null
+memory_allocation_failure.c: (in function memory_allocation_failure_005)
+memory_allocation_failure.c:152:8: Unqualified storage vptr passed as only
+                                      param: free (vptr)
+  Unqualified storage is transferred in an inconsistent way. (Use
+  -unqualifiedtrans to inhibit warning)
+   memory_allocation_failure.c:136:4: Storage vptr created
+memory_allocation_failure.c:153:2: Function returns with global vptr
+                                      referencing released storage
+   memory_allocation_failure.c:152:8: Storage vptr released
+memory_allocation_failure.c:153:2: Function returns with non-null global vptr
+                                      referencing null storage
+   memory_allocation_failure.c:136:11: Storage vptr may become null
+memory_allocation_failure.c: (in function memory_allocation_failure_006_func_002)
+memory_allocation_failure.c:181:7: Index of possibly null pointer
+    memory_allocation_failure_006_gbl_doubleptr:
+    memory_allocation_failure_006_gbl_doubleptr
+   memory_allocation_failure.c:178:47:
+   Storage memory_allocation_failure_006_gbl_doubleptr may become null
+memory_allocation_failure.c:182:7: Index of possibly null pointer
+    memory_allocation_failure_006_gbl_doubleptr[]:
+    memory_allocation_failure_006_gbl_doubleptr[i]
+   memory_allocation_failure.c:181:54:
+   Storage memory_allocation_failure_006_gbl_doubleptr[] may become null
+memory_allocation_failure.c: (in function memory_allocation_failure_006)
+memory_allocation_failure.c:201:15: Unqualified storage memory_allocation_failur
+    e_006_gbl_doubleptr[i] passed as only param:
+    free (memory_allocation_failure_006_gbl_doubleptr[i])
+memory_allocation_failure.c:205:11: Unqualified storage memory_allocation_failur
+    e_006_gbl_doubleptr passed as only param:
+    free (memory_allocation_failure_006_gbl_doubleptr)
+   memory_allocation_failure.c:178:3:
+   Storage memory_allocation_failure_006_gbl_doubleptr created
+memory_allocation_failure.c:208:2: Function returns with non-null global
+    memory_allocation_failure_006_gbl_doubleptr referencing null storage
+   memory_allocation_failure.c:206:52:
+   Storage memory_allocation_failure_006_gbl_doubleptr becomes null
+memory_allocation_failure.c: (in function memory_allocation_failure_007_func_001)
+memory_allocation_failure.c:219:63: Function malloc expects arg 1 to be size_t
+                                       gets unsigned int: static_var + 1
+memory_allocation_failure.c:221:21: Operands of < have incompatible types (int,
+                                       unsigned int): j < static_var
+memory_allocation_failure.c:226:14: Possibly null storage memory_allocation_fail
+    ure_007_str_gbl returned as non-null: memory_allocation_failure_007_str_gbl
+  Function returns a possibly null pointer, but is not declared using
+  /*@null@*/ annotation of result.  If function may return NULL, add /*@null@*/
+  annotation to the return value declaration. (Use -nullret to inhibit warning)
+   memory_allocation_failure.c:219:47:
+   Storage memory_allocation_failure_007_str_gbl may become null
+memory_allocation_failure.c:226:52: Function returns with global
+    memory_allocation_failure_007_str_gbl referencing released storage
+   memory_allocation_failure.c:226:14:
+   Storage memory_allocation_failure_007_str_gbl released
+memory_allocation_failure.c:228:14: Null storage returned as non-null: NULL
+memory_allocation_failure.c: (in function memory_allocation_failure_008_func_001)
+memory_allocation_failure.c:261:5: Return value (type int) ignored:
+                                      snprintf(buffer,...
+  Result returned by function call is not used. If this is intended, can cast
+  result to (void) to eliminate message. (Use -retvalint to inhibit warning)
+memory_allocation_failure.c:262:10: Null storage buffer returned as non-null:
+                                       buffer
+   memory_allocation_failure.c:253:19: Storage buffer becomes null
+memory_allocation_failure.c: (in function memory_allocation_failure_008)
+memory_allocation_failure.c:267:2: Return value (type char *) ignored:
+                                      memory_allocatio...
+  Result returned by function call is not used. If this is intended, can cast
+  result to (void) to eliminate message. (Use -retvalother to inhibit warning)
+memory_allocation_failure.c: (in function memory_allocation_failure_009_func_001)
+memory_allocation_failure.c:281:27: Function malloc expects arg 1 to be size_t
+    gets unsigned long int: (429496728UL) * sizeof(char)
+  To allow arbitrary integral types to match long unsigned, use
+  +longunsignedintegral.
+memory_allocation_failure.c:283:13: Operands of < have incompatible types (int,
+                                       unsigned int): i < UINT_MAX
+memory_allocation_failure.c:284:2: Fresh storage buf not released before return
+   memory_allocation_failure.c:281:6: Fresh storage buf created
+memory_allocation_failure.c: (in function memory_allocation_failure_009_func_002)
+memory_allocation_failure.c:291:45: Null storage buf passed as non-null param:
+    memory_allocation_failure_009_func_001 (buf)
+  A possibly null pointer is passed as a parameter corresponding to a formal
+  parameter with no /*@null@*/ annotation.  If NULL may be used for this
+  parameter, add a /*@null@*/ annotation to the function parameter declaration.
+  (Use -nullpass to inhibit warning)
+   memory_allocation_failure.c:290:17: Storage buf becomes null
+memory_allocation_failure.c: (in function memory_allocation_failure_010_func_001)
+memory_allocation_failure.c:322:14: Operands of <= have incompatible types
+                                       (int, unsigned int): i <= UINT_MAX
+memory_allocation_failure.c:324:2: Function returns with non-null global
+    memory_allocation_failure_010_arr_gbl referencing null storage
+   memory_allocation_failure.c:320:44:
+   Storage memory_allocation_failure_010_arr_gbl may become null
+memory_allocation_failure.c: (in function memory_allocation_failure_010_func_002)
+memory_allocation_failure.c:326:49: Parameter devno not used
+  A function parameter is not used in the body of the function. If the argument
+  is needed for type compatibility or future plans, use /*@unused@*/ in the
+  argument declaration. (Use -paramuse to inhibit warning)
+memory_allocation_failure.c: (in function memory_allocation_failure_011_func_001)
+memory_allocation_failure.c:379:5: Assignment of unsigned int to int:
+                                      ret = UINT_MAX
+memory_allocation_failure.c: (in function memory_allocation_failure_011_func_002)
+memory_allocation_failure.c:388:38: Arrow access from possibly null pointer
+    memory_allocation_failure_011_gbl_u1:
+    memory_allocation_failure_011_gbl_u1->s1
+   memory_allocation_failure.c:387:41:
+   Storage memory_allocation_failure_011_gbl_u1 may become null
+memory_allocation_failure.c:389:42: Arrow access from possibly null pointer
+    memory_allocation_failure_011_gbl_u1->s1:
+    memory_allocation_failure_011_gbl_u1->s1->a
+   memory_allocation_failure.c:388:45:
+   Storage memory_allocation_failure_011_gbl_u1->s1 may become null
+memory_allocation_failure.c:390:2: Function returns with possibly null storage
+    derivable from global memory_allocation_failure_011_gbl_u1->s1->a
+  A possibly null pointer is reachable from a parameter or global variable that
+  is not declared using a /*@null@*/ annotation. (Use -nullstate to inhibit
+  warning)
+   memory_allocation_failure.c:389:48:
+   Storage memory_allocation_failure_011_gbl_u1->s1->a may become null
+memory_allocation_failure.c:390:2: Global storage *(memory_allocation_failure_01
+    1_gbl_u1->s1) contains 1 undefined field when call returns: b
+  Storage derivable from a parameter, return value or global is not defined.
+  Use /*@out@*/ to denote passed or returned storage which need not be defined.
+  (Use -compdef to inhibit warning)
+memory_allocation_failure.c: (in function memory_allocation_failure_011)
+memory_allocation_failure.c:403:7: Unqualified storage memory_allocation_failure
+    _011_gbl_u1 passed as only param: free (memory_allocation_failure_011_gbl_u1
+    )
+   memory_allocation_failure.c:387:2:
+   Storage memory_allocation_failure_011_gbl_u1 created
+memory_allocation_failure.c:405:2: Function returns with global
+    memory_allocation_failure_011_gbl_u1 referencing released storage
+   memory_allocation_failure.c:403:7:
+   Storage memory_allocation_failure_011_gbl_u1 released
+memory_allocation_failure.c:405:2: Function returns with non-null global
+    memory_allocation_failure_011_gbl_u1 referencing null storage
+   memory_allocation_failure.c:387:41:
+   Storage memory_allocation_failure_011_gbl_u1 may become null
+memory_allocation_failure.c: (in function memory_allocation_failure_012_func_001)
+memory_allocation_failure.c:416:5: Assignment of unsigned int to int:
+                                      ret = UINT_MAX
+memory_allocation_failure.c: (in function memory_allocation_failure_012_func_002)
+memory_allocation_failure.c:425:59: Function calloc expects arg 1 to be size_t
+    gets int: memory_allocation_failure_012_func_001(0)

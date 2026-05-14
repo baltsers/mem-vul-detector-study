@@ -1,0 +1,22 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+ptr_subtraction.c: (in function ptr_subtraction_001)
+ptr_subtraction.c:23:9: Assignment of intptr_t to int: sink = offset
+  Types are incompatible. (Use -type to inhibit warning)
+ptr_subtraction.c:17:6: Function exported but not used outside ptr_subtraction:
+                           ptr_subtraction_001
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   ptr_subtraction.c:24:1: Definition of ptr_subtraction_001
+ptr_subtraction.c:30:6: Function exported but not used outside ptr_subtraction:
+                           ptr_subtraction_002
+   ptr_subtraction.c:36:1: Definition of ptr_subtraction_002
+

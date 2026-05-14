@@ -1,0 +1,26 @@
+=================================================================
+==13394==ERROR: AddressSanitizer: attempting double-free on 0x602000000010 in thread T0:
+    #0 0x4c6382 in __interceptor_free /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:124:3
+    #1 0x527f37 in double_free_003 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/double_free.c:64:2
+    #2 0x52854e in double_free_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/double_free.c:245:6
+    #3 0x4f8260 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:92:3
+    #4 0x7f845098db96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #5 0x41ad39 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ad39)
+
+0x602000000010 is located 0 bytes inside of 10-byte region [0x602000000010,0x60200000001a)
+freed by thread T0 here:
+    #0 0x4c6382 in __interceptor_free /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:124:3
+    #1 0x527f1b in double_free_003 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/double_free.c:61:4
+    #2 0x52854e in double_free_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/double_free.c:245:6
+    #3 0x4f8260 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:92:3
+    #4 0x7f845098db96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+
+previously allocated by thread T0 here:
+    #0 0x4c6703 in malloc /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:146:3
+    #1 0x527ea1 in double_free_003 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/double_free.c:53:21
+    #2 0x52854e in double_free_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/double_free.c:245:6
+    #3 0x4f8260 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:92:3
+    #4 0x7f845098db96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+
+SUMMARY: AddressSanitizer: double-free /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:124:3 in __interceptor_free
+==13394==ABORTING

@@ -1,0 +1,52 @@
+=================================================================
+==71069==ERROR: AddressSanitizer: global-buffer-overflow on address 0x00000078a585 at pc 0x000000440eee bp 0x7f8b601fed60 sp 0x7f8b601fe4d8
+READ of size 6 at 0x00000078a585 thread T1
+    #0 0x440eed in printf_common(void*, char const*, __va_list_tag*) /tmp/final/llvm.src/projects/compiler-rt/lib/asan/../sanitizer_common/sanitizer_common_interceptors_format.inc:548:9
+    #1 0x442cbe in __interceptor_vprintf /tmp/final/llvm.src/projects/compiler-rt/lib/asan/../sanitizer_common/sanitizer_common_interceptors.inc:1612:1
+    #2 0x442cbe in __interceptor_printf /tmp/final/llvm.src/projects/compiler-rt/lib/asan/../sanitizer_common/sanitizer_common_interceptors.inc:1670
+    #3 0x534a62 in unlock_without_lock_006_tsk_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/unlock_without_lock.c:377:4
+    #4 0x7f8b641526da in start_thread (/lib/x86_64-linux-gnu/libpthread.so.0+0x76da)
+    #5 0x7f8b6385788e in clone (/lib/x86_64-linux-gnu/libc.so.6+0x12188e)
+
+0x00000078a585 is located 0 bytes to the right of global variable 'unlock_without_lock_006_glb_buf' defined in 'unlock_without_lock.c:358:6' (0x78a580) of size 5
+SUMMARY: AddressSanitizer: global-buffer-overflow /tmp/final/llvm.src/projects/compiler-rt/lib/asan/../sanitizer_common/sanitizer_common_interceptors_format.inc:548:9 in printf_common(void*, char const*, __va_list_tag*)
+Shadow bytes around the buggy address:
+  0x0000800e9460: 04 f9 f9 f9 f9 f9 f9 f9 04 f9 f9 f9 f9 f9 f9 f9
+  0x0000800e9470: f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9
+  0x0000800e9480: f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9
+  0x0000800e9490: f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9
+  0x0000800e94a0: 04 f9 f9 f9 f9 f9 f9 f9 04 f9 f9 f9 f9 f9 f9 f9
+=>0x0000800e94b0:[05]f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9
+  0x0000800e94c0: f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9
+  0x0000800e94d0: f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9
+  0x0000800e94e0: f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9
+  0x0000800e94f0: f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9
+  0x0000800e9500: f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9 f9
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+  Shadow gap:              cc
+Thread T1 created by T0 here:
+    #0 0x4aec0d in __interceptor_pthread_create /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_interceptors.cc:210:3
+    #1 0x53574d in unlock_without_lock_006 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/unlock_without_lock.c:416:3
+    #2 0x53574d in unlock_without_lock_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/unlock_without_lock.c:601
+    #3 0x4f765e in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:308:3
+    #4 0x7f8b63757b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+
+==71069==ABORTING

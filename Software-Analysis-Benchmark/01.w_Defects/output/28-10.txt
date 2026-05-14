@@ -1,0 +1,48 @@
+==17573== Memcheck, a memory error detector
+==17573== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==17573== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==17573== Command: ./01_w_Defects 28010
+==17573== 
+==17573== 
+==17573== Process terminating with default action of signal 2 (SIGINT)
+==17573==    at 0x4C2FB0F: malloc (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==17573==    by 0x10AE79: memory_allocation_failure_010_func_001.part.2 (memory_allocation_failure.c:320)
+==17573==    by 0x10BA84: memory_allocation_failure_010_func_001 (memory_allocation_failure.c:778)
+==17573==    by 0x10BA84: memory_allocation_failure_010_func_002 (memory_allocation_failure.c:328)
+==17573==    by 0x10BA84: memory_allocation_failure_010 (memory_allocation_failure.c:345)
+==17573==    by 0x10BA84: memory_allocation_failure_main (memory_allocation_failure.c:773)
+==17573==    by 0x109C00: main (main.c:188)
+==17573== 
+==17573== HEAP SUMMARY:
+==17573==     in use at exit: 3,101,665,520 bytes in 38,770,819 blocks
+==17573==   total heap usage: 38,770,820 allocs, 1 frees, 3,101,666,544 bytes allocated
+==17573== 
+==17573== 720 bytes in 9 blocks are possibly lost in loss record 2 of 3
+==17573==    at 0x4C2FB0F: malloc (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==17573==    by 0x10AE79: memory_allocation_failure_010_func_001.part.2 (memory_allocation_failure.c:320)
+==17573==    by 0x10BA84: memory_allocation_failure_010_func_001 (memory_allocation_failure.c:778)
+==17573==    by 0x10BA84: memory_allocation_failure_010_func_002 (memory_allocation_failure.c:328)
+==17573==    by 0x10BA84: memory_allocation_failure_010 (memory_allocation_failure.c:345)
+==17573==    by 0x10BA84: memory_allocation_failure_main (memory_allocation_failure.c:773)
+==17573==    by 0x109C00: main (main.c:188)
+==17573== 
+==17573== 3,101,664,720 bytes in 38,770,809 blocks are definitely lost in loss record 3 of 3
+==17573==    at 0x4C2FB0F: malloc (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==17573==    by 0x10AE79: memory_allocation_failure_010_func_001.part.2 (memory_allocation_failure.c:320)
+==17573==    by 0x10BA84: memory_allocation_failure_010_func_001 (memory_allocation_failure.c:778)
+==17573==    by 0x10BA84: memory_allocation_failure_010_func_002 (memory_allocation_failure.c:328)
+==17573==    by 0x10BA84: memory_allocation_failure_010 (memory_allocation_failure.c:345)
+==17573==    by 0x10BA84: memory_allocation_failure_main (memory_allocation_failure.c:773)
+==17573==    by 0x109C00: main (main.c:188)
+==17573== 
+==17573== LEAK SUMMARY:
+==17573==    definitely lost: 3,101,664,720 bytes in 38,770,809 blocks
+==17573==    indirectly lost: 0 bytes in 0 blocks
+==17573==      possibly lost: 720 bytes in 9 blocks
+==17573==    still reachable: 80 bytes in 1 blocks
+==17573==         suppressed: 0 bytes in 0 blocks
+==17573== Reachable blocks (those to which a pointer was found) are not shown.
+==17573== To see them, rerun with: --leak-check=full --show-leak-kinds=all
+==17573== 
+==17573== For counts of detected and suppressed errors, rerun with: -v
+==17573== ERROR SUMMARY: 2 errors from 2 contexts (suppressed: 0 from 0)

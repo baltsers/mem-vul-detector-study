@@ -1,0 +1,16 @@
+MemorySanitizer:DEADLYSIGNAL
+==46172==ERROR: MemorySanitizer: SEGV on unknown address 0x000000000000 (pc 0x7f126f333646 bp 0x7ffda4439b70 sp 0x7ffda4439318 T46172)
+==46172==The signal is caused by a READ memory access.
+==46172==Hint: address points to the zero page.
+    #0 0x7f126f333645  (/lib/x86_64-linux-gnu/libc.so.6+0xb1645)
+    #1 0x421aa6 in __interceptor_strcpy /tmp/final/llvm.src/projects/compiler-rt/lib/msan/msan_interceptors.cc:289:14
+    #2 0x4d0b34 in wrong_arguments_func_pointer_015_func_002 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/wrong_arguments_func_pointer.c:438:5
+    #3 0x4d0b34 in wrong_arguments_func_pointer_015 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/wrong_arguments_func_pointer.c:456
+    #4 0x4d1af0 in wrong_arguments_func_pointer_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/wrong_arguments_func_pointer.c:681:3
+    #5 0x4959c7 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:320:3
+    #6 0x7f126f2a3b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #7 0x41b549 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41b549)
+
+MemorySanitizer can not provide additional info.
+SUMMARY: MemorySanitizer: SEGV (/lib/x86_64-linux-gnu/libc.so.6+0xb1645) 
+==46172==ABORTING

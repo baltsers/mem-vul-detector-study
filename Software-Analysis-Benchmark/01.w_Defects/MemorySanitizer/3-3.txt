@@ -1,0 +1,12 @@
+MemorySanitizer:DEADLYSIGNAL
+==19391==ERROR: MemorySanitizer: SEGV on unknown address 0x701ffffffffc (pc 0x0000004b2c6c bp 0x7ffc7ea55090 sp 0x7ffc7ea54fb0 T19391)
+==19391==The signal is caused by a READ memory access.
+    #0 0x4b2c6b in dynamic_buffer_underrun_003 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/buffer_underrun_dynamic.c
+    #1 0x4bcfd0 in dynamic_buffer_underrun_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/buffer_underrun_dynamic.c:804:3
+    #2 0x4983dc in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:38:3
+    #3 0x7fc320abbb96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #4 0x41b6a9 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41b6a9)
+
+MemorySanitizer can not provide additional info.
+SUMMARY: MemorySanitizer: SEGV /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/buffer_underrun_dynamic.c in dynamic_buffer_underrun_003
+==19391==ABORTING

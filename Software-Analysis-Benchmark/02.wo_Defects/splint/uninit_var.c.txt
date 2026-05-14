@@ -1,0 +1,39 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+uninit_var.c: (in function uninit_var_004)
+uninit_var.c:63:8: Test expression for if not boolean, type int:
+                      UNINIT_VAR_004_TRUE
+  Test expression type is not boolean or int. (Use -predboolint to inhibit
+  warning)
+uninit_var.c:69:13: Variable dvar used before definition
+  An rvalue is used that may not be initialized to a value on some execution
+  path. (Use -usedef to inhibit warning)
+uninit_var.c: (in function uninit_var_005_func_001)
+uninit_var.c:79:6: Test expression for if not boolean, type int: 1
+uninit_var.c:81:9: Variable ret used before definition
+uninit_var.c: (in function uninit_var_009)
+uninit_var.c:157:26: Passed storage buf not completely defined (*buf is
+                        undefined): uninit_var_009_func_001 (buf)
+  Storage derivable from a parameter, return value or global is not defined.
+  Use /*@out@*/ to denote passed or returned storage which need not be defined.
+  (Use -compdef to inhibit warning)
+uninit_var.c:164:35: Function parameter buf is incomplete type (inner array
+                        must have bounds): int [6] []
+  A formal parameter is declared with an incomplete type. (Use -incompletetype
+  to inhibit warning)
+uninit_var.c: (in function uninit_var_010)
+uninit_var.c:180:26: Passed storage buf not completely defined (*buf is
+                        undefined): uninit_var_010_func_001 (buf)
+uninit_var.c: (in function uninit_var_011)
+uninit_var.c:200:33: Function uninit_var_011_func_001 expects arg 2 to be int
+    gets arbitrary unsigned integral type: (sizeof((arr)) / sizeof(int))
+  To allow arbitrary integral types to match any integral type, use
+  +matchanyintegral.

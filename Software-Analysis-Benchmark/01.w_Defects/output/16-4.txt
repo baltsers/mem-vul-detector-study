@@ -1,0 +1,2 @@
+free(): invalid size
+Aborted (core dumped)

@@ -1,0 +1,14 @@
+==39440== Memcheck, a memory error detector
+==39440== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==39440== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==39440== Command: ./01_w_Defects 33047
+==39440== 
+==39440== 
+==39440== HEAP SUMMARY:
+==39440==     in use at exit: 0 bytes in 0 blocks
+==39440==   total heap usage: 1 allocs, 1 frees, 1,024 bytes allocated
+==39440== 
+==39440== All heap blocks were freed -- no leaks are possible
+==39440== 
+==39440== For counts of detected and suppressed errors, rerun with: -v
+==39440== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

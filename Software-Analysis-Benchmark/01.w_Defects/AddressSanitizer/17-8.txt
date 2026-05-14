@@ -1,0 +1,16 @@
+AddressSanitizer:DEADLYSIGNAL
+=================================================================
+==13590==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000000 (pc 0x7fc5a51be781 bp 0x7ffd743dd7d0 sp 0x7ffd743dcf58 T0)
+==13590==The signal is caused by a WRITE memory access.
+==13590==Hint: address points to the zero page.
+    #0 0x7fc5a51be780  (/lib/x86_64-linux-gnu/libc.so.6+0xb6780)
+    #1 0x4b0cd5 in __interceptor_strcpy /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_interceptors.cc:435:10
+    #2 0x5362e2 in free_null_pointer_008 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/free_null_pointer.c:241:2
+    #3 0x537d1f in free_null_pointer_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/free_null_pointer.c:607:3
+    #4 0x4f866b in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:122:3
+    #5 0x7fc5a5129b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #6 0x41ad39 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ad39)
+
+AddressSanitizer can not provide additional info.
+SUMMARY: AddressSanitizer: SEGV (/lib/x86_64-linux-gnu/libc.so.6+0xb6780) 
+==13590==ABORTING

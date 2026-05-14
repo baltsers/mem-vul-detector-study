@@ -1,0 +1,13 @@
+MemorySanitizer:DEADLYSIGNAL
+==18620==ERROR: MemorySanitizer: SEGV on unknown address 0x7ffc9d930fff (pc 0x000000530f72 bp 0x7ffc9d94e8a0 sp 0x7ffc9d94e800 T18620)
+==18620==The signal is caused by a READ memory access.
+    #0 0x530f71 in st_underrun_006_func_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c
+    #1 0x5312ea in st_underrun_006 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c:207:2
+    #2 0x5320c1 in st_underrun_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c:290:3
+    #3 0x49b6e3 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:278:3
+    #4 0x7fa738a4bb96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #5 0x41b6a9 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41b6a9)
+
+MemorySanitizer can not provide additional info.
+SUMMARY: MemorySanitizer: SEGV /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c in st_underrun_006_func_001
+==18620==ABORTING

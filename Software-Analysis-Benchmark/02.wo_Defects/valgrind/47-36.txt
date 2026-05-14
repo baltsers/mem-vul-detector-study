@@ -1,0 +1,14 @@
+==51082== Memcheck, a memory error detector
+==51082== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==51082== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==51082== Command: ./02_wo_Defects 47036
+==51082== 
+==51082== 
+==51082== HEAP SUMMARY:
+==51082==     in use at exit: 0 bytes in 0 blocks
+==51082==   total heap usage: 1 allocs, 1 frees, 1,024 bytes allocated
+==51082== 
+==51082== All heap blocks were freed -- no leaks are possible
+==51082== 
+==51082== For counts of detected and suppressed errors, rerun with: -v
+==51082== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

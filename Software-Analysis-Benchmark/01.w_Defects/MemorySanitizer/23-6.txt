@@ -1,0 +1,13 @@
+MemorySanitizer:DEADLYSIGNAL
+==43095==ERROR: MemorySanitizer: SEGV on unknown address 0x000000000001 (pc 0x0000004c80c6 bp 0x7fff44f70830 sp 0x7fff44f70830 T43095)
+==43095==The signal is caused by a WRITE memory access.
+==43095==Hint: address points to the zero page.
+    #0 0x4c80c5 in invalid_extern_006 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_extern.c:56:36
+    #1 0x4c80c5 in invalid_extern_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_extern.c:96
+    #2 0x494ecf in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:158:3
+    #3 0x7fb9af37db96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #4 0x41b549 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41b549)
+
+MemorySanitizer can not provide additional info.
+SUMMARY: MemorySanitizer: SEGV /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_extern.c:56:36 in invalid_extern_006
+==43095==ABORTING

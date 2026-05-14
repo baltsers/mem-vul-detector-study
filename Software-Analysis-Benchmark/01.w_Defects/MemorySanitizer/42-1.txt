@@ -1,0 +1,10 @@
+MemorySanitizer:DEADLYSIGNAL
+==18533==ERROR: MemorySanitizer: stack-overflow on address 0x7ffc621988b8 (pc 0x00000051b2d2 bp 0x7ffc629988c0 sp 0x7ffc62198890 T18533)
+    #0 0x51b2d1 in st_overflow_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_overflow.c:21:9
+    #1 0x51ca3c in st_overflow_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_overflow.c:250:3
+    #2 0x49b59c in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:272:3
+    #3 0x7f5651f33b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #4 0x41b6a9 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41b6a9)
+
+SUMMARY: MemorySanitizer: stack-overflow /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_overflow.c:21:9 in st_overflow_001
+==18533==ABORTING

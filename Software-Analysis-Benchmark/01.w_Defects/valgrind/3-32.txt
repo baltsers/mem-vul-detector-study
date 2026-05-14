@@ -1,0 +1,28 @@
+==72261== Memcheck, a memory error detector
+==72261== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==72261== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==72261== Command: ./01_w_Defects 3032
+==72261== 
+==72261== Invalid write of size 1
+==72261==    at 0x405136: dynamic_buffer_underrun_032 (buffer_underrun_dynamic.c:605)
+==72261==    by 0x405A18: dynamic_buffer_underrun_main (buffer_underrun_dynamic.c:949)
+==72261==    by 0x4017F3: main (main.c:38)
+==72261==  Address 0x57ea44b is 11 bytes after a block of size 1,024 alloc'd
+==72261==    at 0x4C2FB0F: malloc (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==72261==    by 0x547718B: _IO_file_doallocate (filedoalloc.c:101)
+==72261==    by 0x5487378: _IO_doallocbuf (genops.c:365)
+==72261==    by 0x5486497: _IO_file_overflow@@GLIBC_2.2.5 (fileops.c:759)
+==72261==    by 0x54849EC: _IO_file_xsputn@@GLIBC_2.2.5 (fileops.c:1266)
+==72261==    by 0x5454533: vfprintf (vfprintf.c:1328)
+==72261==    by 0x545DF25: printf (printf.c:33)
+==72261==    by 0x40178D: main (main.c:22)
+==72261== 
+==72261== 
+==72261== HEAP SUMMARY:
+==72261==     in use at exit: 0 bytes in 0 blocks
+==72261==   total heap usage: 2 allocs, 2 frees, 1,544 bytes allocated
+==72261== 
+==72261== All heap blocks were freed -- no leaks are possible
+==72261== 
+==72261== For counts of detected and suppressed errors, rerun with: -v
+==72261== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)

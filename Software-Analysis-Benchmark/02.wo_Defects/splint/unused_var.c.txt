@@ -1,0 +1,47 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+unused_var.c: (in function unused_var_003)
+unused_var.c:77:11: Field u.s2.a used before definition
+  An rvalue is used that may not be initialized to a value on some execution
+  path. (Use -usedef to inhibit warning)
+unused_var.c:77:20: Field u.s2.b used before definition
+unused_var.c:17:6: Function exported but not used outside unused_var:
+                      unused_var_001
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   unused_var.c:24:1: Definition of unused_var_001
+unused_var.c:36:6: Function exported but not used outside unused_var:
+                      unused_var_002
+   unused_var.c:43:1: Definition of unused_var_002
+unused_var.c:70:6: Function exported but not used outside unused_var:
+                      unused_var_003
+   unused_var.c:80:1: Definition of unused_var_003
+unused_var.c:86:5: Variable exported but not used outside unused_var:
+                      unused_var_004_glb_a
+unused_var.c:87:5: Variable exported but not used outside unused_var:
+                      unused_var_004_glb_b
+unused_var.c:88:5: Variable exported but not used outside unused_var:
+                      unused_var_004_glb_unuse
+unused_var.c:90:6: Function exported but not used outside unused_var:
+                      unused_var_004
+   unused_var.c:94:1: Definition of unused_var_004
+unused_var.c:104:6: Function exported but not used outside unused_var:
+                       unused_var_005
+   unused_var.c:108:1: Definition of unused_var_005
+unused_var.c:114:6: Function exported but not used outside unused_var:
+                       unused_var_006
+   unused_var.c:124:1: Definition of unused_var_006
+unused_var.c:151:24: Variable exported but not used outside unused_var:
+                        unused_var_007_uni_001_gbl
+unused_var.c:152:6: Function exported but not used outside unused_var:
+                       unused_var_007
+   unused_var.c:158:1: Definition of unused_var_007
+

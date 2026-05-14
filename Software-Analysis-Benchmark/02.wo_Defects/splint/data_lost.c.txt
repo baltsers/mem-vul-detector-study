@@ -1,0 +1,126 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+HeaderFile.h:18:17: Variable sink shadows static declaration
+  An outer declaration is shadowed by the local declaration. (Use -shadow to
+  inhibit warning)
+   data_lost.c:11:12: Previous definition of sink: int
+data_lost.c: (in function data_lost_001)
+data_lost.c:23:2: Assignment of short int to char: ret = a
+  To make char and int types equivalent, use +charint.
+data_lost.c:24:9: Assignment of char to int: sink = ret
+data_lost.c: (in function data_lost_002)
+data_lost.c:35:2: Assignment of int to short int: ret = a
+  To ignore type qualifiers in type comparisons use +ignorequals.
+data_lost.c: (in function data_lost_003)
+data_lost.c:47:2: Assignment of long int to short int: ret = a
+data_lost.c: (in function data_lost_004)
+data_lost.c:59:2: Assignment of float to int: ret = a
+  To allow all numeric types to match, use +relaxtypes.
+data_lost.c: (in function data_lost_005)
+data_lost.c:71:2: Assignment of float to long int: ret = a
+data_lost.c:72:9: Assignment of long int to int: sink = ret
+data_lost.c: (in function data_lost_006)
+data_lost.c:84:2: Assignment of double to float: ret = a
+data_lost.c:85:9: Assignment of float to int: sink = ret
+data_lost.c: (in function data_lost_007)
+data_lost.c:96:2: Assignment of unsigned short int to unsigned char: ret = a
+data_lost.c:97:9: Assignment of unsigned char to int: sink = ret
+data_lost.c: (in function data_lost_008)
+data_lost.c:108:2: Assignment of unsigned int to unsigned short int: ret = a
+data_lost.c:109:9: Assignment of unsigned short int to int: sink = ret
+  To ignore signs in type comparisons use +ignoresigns
+data_lost.c: (in function data_lost_009)
+data_lost.c:120:2: Assignment of unsigned long int to unsigned short int:
+                      ret = a
+data_lost.c:121:9: Assignment of unsigned short int to int: sink = ret
+data_lost.c: (in function data_lost_012)
+data_lost.c:160:2: Assignment of int to short int: ret = a
+data_lost.c: (in function data_lost_013)
+data_lost.c:172:2: Assignment of int to short int: ret = (254 * a) + 1
+data_lost.c: (in function data_lost_014)
+data_lost.c:184:2: Assignment of int to short int: ret = (a * a) + 6
+data_lost.c: (in function data_lost_015)
+data_lost.c:200:2: Assignment of int to short int:
+                      ret = data_lost_015_func_001()
+data_lost.c: (in function data_lost_016_func_001)
+data_lost.c:211:2: Assignment of int to short int: ret = a
+data_lost.c: (in function data_lost_017)
+data_lost.c:228:2: Assignment of int to short int: ret = buf[3]
+data_lost.c: (in function data_lost_018)
+data_lost.c:242:2: Assignment of int to short int: ret = a1
+data_lost.c: (in function data_lost_019)
+data_lost.c:258:2: Assignment of int to short int: ret = a2
+data_lost.c:19:6: Function exported but not used outside data_lost:
+                     data_lost_001
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   data_lost.c:25:1: Definition of data_lost_001
+data_lost.c:31:6: Function exported but not used outside data_lost:
+                     data_lost_002
+   data_lost.c:37:1: Definition of data_lost_002
+data_lost.c:43:6: Function exported but not used outside data_lost:
+                     data_lost_003
+   data_lost.c:49:1: Definition of data_lost_003
+data_lost.c:55:6: Function exported but not used outside data_lost:
+                     data_lost_004
+   data_lost.c:61:1: Definition of data_lost_004
+data_lost.c:67:6: Function exported but not used outside data_lost:
+                     data_lost_005
+   data_lost.c:73:1: Definition of data_lost_005
+data_lost.c:79:6: Function exported but not used outside data_lost:
+                     data_lost_006
+   data_lost.c:86:1: Definition of data_lost_006
+data_lost.c:92:6: Function exported but not used outside data_lost:
+                     data_lost_007
+   data_lost.c:98:1: Definition of data_lost_007
+data_lost.c:104:6: Function exported but not used outside data_lost:
+                      data_lost_008
+   data_lost.c:110:1: Definition of data_lost_008
+data_lost.c:116:6: Function exported but not used outside data_lost:
+                      data_lost_009
+   data_lost.c:122:1: Definition of data_lost_009
+data_lost.c:133:6: Function exported but not used outside data_lost:
+                      data_lost_010
+   data_lost.c:138:1: Definition of data_lost_010
+data_lost.c:144:6: Function exported but not used outside data_lost:
+                      data_lost_011
+   data_lost.c:149:1: Definition of data_lost_011
+data_lost.c:155:6: Function exported but not used outside data_lost:
+                      data_lost_012
+   data_lost.c:162:1: Definition of data_lost_012
+data_lost.c:168:6: Function exported but not used outside data_lost:
+                      data_lost_013
+   data_lost.c:174:1: Definition of data_lost_013
+data_lost.c:180:6: Function exported but not used outside data_lost:
+                      data_lost_014
+   data_lost.c:186:1: Definition of data_lost_014
+data_lost.c:192:5: Function exported but not used outside data_lost:
+                      data_lost_015_func_001
+   data_lost.c:195:1: Definition of data_lost_015_func_001
+data_lost.c:197:6: Function exported but not used outside data_lost:
+                      data_lost_015
+   data_lost.c:202:1: Definition of data_lost_015
+data_lost.c:208:6: Function exported but not used outside data_lost:
+                      data_lost_016_func_001
+   data_lost.c:213:1: Definition of data_lost_016_func_001
+data_lost.c:215:6: Function exported but not used outside data_lost:
+                      data_lost_016
+   data_lost.c:218:1: Definition of data_lost_016
+data_lost.c:224:6: Function exported but not used outside data_lost:
+                      data_lost_017
+   data_lost.c:230:1: Definition of data_lost_017
+data_lost.c:236:6: Function exported but not used outside data_lost:
+                      data_lost_018
+   data_lost.c:244:1: Definition of data_lost_018
+data_lost.c:250:6: Function exported but not used outside data_lost:
+                      data_lost_019
+   data_lost.c:260:1: Definition of data_lost_019
+

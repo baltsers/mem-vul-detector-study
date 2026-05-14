@@ -1,0 +1,20 @@
+==73625== Memcheck, a memory error detector
+==73625== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==73625== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==73625== Command: ./02_wo_Defects 41001
+==73625== 
+==73625== 
+==73625== HEAP SUMMARY:
+==73625==     in use at exit: 272 bytes in 1 blocks
+==73625==   total heap usage: 3 allocs, 2 frees, 1,568 bytes allocated
+==73625== 
+==73625== LEAK SUMMARY:
+==73625==    definitely lost: 0 bytes in 0 blocks
+==73625==    indirectly lost: 0 bytes in 0 blocks
+==73625==      possibly lost: 272 bytes in 1 blocks
+==73625==    still reachable: 0 bytes in 0 blocks
+==73625==         suppressed: 0 bytes in 0 blocks
+==73625== Rerun with --leak-check=full to see details of leaked memory
+==73625== 
+==73625== For counts of detected and suppressed errors, rerun with: -v
+==73625== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

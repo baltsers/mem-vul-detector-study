@@ -1,0 +1,127 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+sleep_lock.c: (in function sleep_lock_001_tsk_001)
+sleep_lock.c:34:2: Return value (type int) ignored: pthread_mutex_lo...
+  Result returned by function call is not used. If this is intended, can cast
+  result to (void) to eliminate message. (Use -retvalint to inhibit warning)
+sleep_lock.c:39:2: Return value (type int) ignored: pthread_mutex_un...
+sleep_lock.c:40:9: Null storage returned as non-null: NULL
+  Function returns a possibly null pointer, but is not declared using
+  /*@null@*/ annotation of result.  If function may return NULL, add /*@null@*/
+  annotation to the return value declaration. (Use -nullret to inhibit warning)
+sleep_lock.c:32:37: Parameter pram not used
+  A function parameter is not used in the body of the function. If the argument
+  is needed for type compatibility or future plans, use /*@unused@*/ in the
+  argument declaration. (Use -paramuse to inhibit warning)
+sleep_lock.c: (in function sleep_lock_001)
+sleep_lock.c:46:47: Null storage passed as non-null param:
+                       pthread_mutex_init (..., NULL)
+  A possibly null pointer is passed as a parameter corresponding to a formal
+  parameter with no /*@null@*/ annotation.  If NULL may be used for this
+  parameter, add a /*@null@*/ annotation to the function parameter declaration.
+  (Use -nullpass to inhibit warning)
+sleep_lock.c:46:2: Return value (type int) ignored: pthread_mutex_in...
+sleep_lock.c:47:17: Passed storage &tid1 not completely defined:
+                       pthread_create (&tid1, ...)
+  Storage derivable from a parameter, return value or global is not defined.
+  Use /*@out@*/ to denote passed or returned storage which need not be defined.
+  (Use -compdef to inhibit warning)
+sleep_lock.c:47:24: Null storage passed as non-null param:
+                       pthread_create (..., NULL, ...)
+sleep_lock.c:47:54: Null storage passed as non-null param:
+                       pthread_create (..., NULL)
+sleep_lock.c:47:2: Return value (type int) ignored: pthread_create(&...
+sleep_lock.c:48:21: Null storage passed as non-null param:
+                       pthread_join (..., NULL)
+sleep_lock.c:48:2: Return value (type int) ignored: pthread_join(tid...
+sleep_lock.c:49:2: Return value (type int) ignored: pthread_mutex_de...
+sleep_lock.c: (in function sleep_lock_002_tsk_001)
+sleep_lock.c:74:2: Return value (type int) ignored: pthread_mutex_lo...
+sleep_lock.c:77:2: Return value (type int) ignored: pthread_mutex_un...
+sleep_lock.c:78:9: Null storage returned as non-null: NULL
+sleep_lock.c:72:37: Parameter pram not used
+sleep_lock.c: (in function sleep_lock_002)
+sleep_lock.c:84:47: Null storage passed as non-null param:
+                       pthread_mutex_init (..., NULL)
+sleep_lock.c:84:2: Return value (type int) ignored: pthread_mutex_in...
+sleep_lock.c:85:17: Passed storage &tid1 not completely defined:
+                       pthread_create (&tid1, ...)
+sleep_lock.c:85:24: Null storage passed as non-null param:
+                       pthread_create (..., NULL, ...)
+sleep_lock.c:85:54: Null storage passed as non-null param:
+                       pthread_create (..., NULL)
+sleep_lock.c:85:2: Return value (type int) ignored: pthread_create(&...
+sleep_lock.c:86:21: Null storage passed as non-null param:
+                       pthread_join (..., NULL)
+sleep_lock.c:86:2: Return value (type int) ignored: pthread_join(tid...
+sleep_lock.c:87:2: Return value (type int) ignored: pthread_mutex_de...
+sleep_lock.c: (in function sleep_lock_003_tsk_001)
+sleep_lock.c:111:2: Return value (type int) ignored: pthread_mutex_lo...
+sleep_lock.c:116:2: Return value (type int) ignored: pthread_mutex_un...
+sleep_lock.c:117:9: Null storage returned as non-null: NULL
+sleep_lock.c:109:37: Parameter pram not used
+sleep_lock.c: (in function sleep_lock_003)
+sleep_lock.c:123:47: Null storage passed as non-null param:
+                        pthread_mutex_init (..., NULL)
+sleep_lock.c:123:2: Return value (type int) ignored: pthread_mutex_in...
+sleep_lock.c:124:17: Passed storage &tid1 not completely defined:
+                        pthread_create (&tid1, ...)
+sleep_lock.c:124:24: Null storage passed as non-null param:
+                        pthread_create (..., NULL, ...)
+sleep_lock.c:124:54: Null storage passed as non-null param:
+                        pthread_create (..., NULL)
+sleep_lock.c:124:2: Return value (type int) ignored: pthread_create(&...
+sleep_lock.c:125:21: Null storage passed as non-null param:
+                        pthread_join (..., NULL)
+sleep_lock.c:125:2: Return value (type int) ignored: pthread_join(tid...
+sleep_lock.c:126:2: Return value (type int) ignored: pthread_mutex_de...
+sleep_lock.c:23:17: Variable exported but not used outside sleep_lock:
+                       sleep_lock_001_glb_mutex_
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+sleep_lock.c:24:18: Variable exported but not used outside sleep_lock:
+                       sleep_lock_001_glb_mutex
+sleep_lock.c:30:5: Variable exported but not used outside sleep_lock:
+                      sleep_lock_001_glb_data
+sleep_lock.c:32:7: Function exported but not used outside sleep_lock:
+                      sleep_lock_001_tsk_001
+   sleep_lock.c:41:1: Definition of sleep_lock_001_tsk_001
+sleep_lock.c:43:6: Function exported but not used outside sleep_lock:
+                      sleep_lock_001
+   sleep_lock.c:50:1: Definition of sleep_lock_001
+sleep_lock.c:69:5: Variable exported but not used outside sleep_lock:
+                      sleep_lock_002_glb_data
+sleep_lock.c:70:17: Variable exported but not used outside sleep_lock:
+                       sleep_lock_002_glb_mutex_
+sleep_lock.c:71:18: Variable exported but not used outside sleep_lock:
+                       sleep_lock_002_glb_mutex
+sleep_lock.c:72:7: Function exported but not used outside sleep_lock:
+                      sleep_lock_002_tsk_001
+   sleep_lock.c:79:1: Definition of sleep_lock_002_tsk_001
+sleep_lock.c:81:6: Function exported but not used outside sleep_lock:
+                      sleep_lock_002
+   sleep_lock.c:88:1: Definition of sleep_lock_002
+sleep_lock.c:94:17: Variable exported but not used outside sleep_lock:
+                       sleep_lock_003_glb_mutex_
+sleep_lock.c:95:18: Variable exported but not used outside sleep_lock:
+                       sleep_lock_003_glb_mutex
+sleep_lock.c:101:5: Variable exported but not used outside sleep_lock:
+                       sleep_lock_003_glb_data
+sleep_lock.c:103:6: Function exported but not used outside sleep_lock:
+                       sleep_lock_003_func_001
+   sleep_lock.c:107:2: Definition of sleep_lock_003_func_001
+sleep_lock.c:109:7: Function exported but not used outside sleep_lock:
+                       sleep_lock_003_tsk_001
+   sleep_lock.c:118:1: Definition of sleep_lock_003_tsk_001
+sleep_lock.c:120:6: Function exported but not used outside sleep_lock:
+                       sleep_lock_003
+   sleep_lock.c:127:1: Definition of sleep_lock_003
+

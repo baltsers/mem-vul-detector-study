@@ -1,0 +1,17 @@
+~~Dr.M~~ Dr. Memory version 2.1.0
+~~Dr.M~~ 
+~~Dr.M~~ Error #1: LEAK 17 bytes 
+~~Dr.M~~ # 0 replace_malloc                                   [/drmemory_package/common/alloc_replace.c:2577]
+~~Dr.M~~ # 1 invalid_memory_access_015_func_001               [invalid_memory_access.c:510]
+~~Dr.M~~ # 2 invalid_memory_access_015                        [invalid_memory_access.c:537]
+~~Dr.M~~ # 3 invalid_memory_access_main                       [invalid_memory_access.c:750]
+~~Dr.M~~ # 4 main                                             [main.c:167]
+~~Dr.M~~ 
+~~Dr.M~~ ERRORS FOUND:
+~~Dr.M~~       0 unique,     0 total unaddressable access(es)
+~~Dr.M~~       0 unique,     0 total uninitialized access(es)
+~~Dr.M~~       0 unique,     0 total invalid heap argument(s)
+~~Dr.M~~       0 unique,     0 total warning(s)
+~~Dr.M~~       1 unique,     1 total,     17 byte(s) of leak(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of possible leak(s)
+~~Dr.M~~ Details: /home/ynong/Download/DrMemory-Linux-2.1.0-1/drmemory/logs/DrMemory-02_wo_Defects.3508.000/results.txt

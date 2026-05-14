@@ -1,0 +1,50 @@
+=================================================================
+==64412==ERROR: AddressSanitizer: stack-buffer-overflow on address 0x7ffc841f0e2a at pc 0x00000051223f bp 0x7ffc841f0df0 sp 0x7ffc841f0de8
+WRITE of size 2 at 0x7ffc841f0e2a thread T0
+    #0 0x51223e in overrun_st_023 /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/overrun_st.c:307:11
+    #1 0x5189f2 in overrun_st_main /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/overrun_st.c:897:3
+    #2 0x4f931a in main /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/main.c:212:3
+    #3 0x7f82bfc1db96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #4 0x41ad39 in _start (/home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ad39)
+
+Address 0x7ffc841f0e2a is located in stack of thread T0 at offset 42 in frame
+    #0 0x51212f in overrun_st_023 /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/overrun_st.c:303
+
+  This frame has 1 object(s):
+    [32, 42) 'buf' (line 304) <== Memory access at offset 42 overflows this variable
+HINT: this may be a false positive if your program uses some custom stack unwind mechanism, swapcontext or vfork
+      (longjmp and C++ exceptions *are* supported)
+SUMMARY: AddressSanitizer: stack-buffer-overflow /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/overrun_st.c:307:11 in overrun_st_023
+Shadow bytes around the buggy address:
+  0x100010836170: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x100010836180: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x100010836190: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x1000108361a0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x1000108361b0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+=>0x1000108361c0: f1 f1 f1 f1 00[02]f3 f3 00 00 00 00 00 00 00 00
+  0x1000108361d0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x1000108361e0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x1000108361f0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x100010836200: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x100010836210: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+  Shadow gap:              cc
+==64412==ABORTING

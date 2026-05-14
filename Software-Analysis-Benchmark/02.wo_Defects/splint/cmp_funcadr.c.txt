@@ -1,0 +1,32 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+cmp_funcadr.c: (in function cmp_funcadr_001_func_001)
+cmp_funcadr.c:19:9: Immediate address &cmp_funcadr_001_glb_a returned as
+                       implicitly only: &cmp_funcadr_001_glb_a
+  An immediate address (result of & operator) is transferred inconsistently.
+  (Use -immediatetrans to inhibit warning)
+cmp_funcadr.c:16:5: Variable exported but not used outside cmp_funcadr:
+                       cmp_funcadr_001_glb_a
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+cmp_funcadr.c:17:6: Function exported but not used outside cmp_funcadr:
+                       cmp_funcadr_001_func_001
+   cmp_funcadr.c:20:1: Definition of cmp_funcadr_001_func_001
+cmp_funcadr.c:22:6: Function exported but not used outside cmp_funcadr:
+                       cmp_funcadr_001
+   cmp_funcadr.c:30:1: Definition of cmp_funcadr_001
+cmp_funcadr.c:38:5: Function exported but not used outside cmp_funcadr:
+                       cmp_funcadr_002_func_001
+   cmp_funcadr.c:41:1: Definition of cmp_funcadr_002_func_001
+cmp_funcadr.c:43:6: Function exported but not used outside cmp_funcadr:
+                       cmp_funcadr_002
+   cmp_funcadr.c:51:1: Definition of cmp_funcadr_002
+

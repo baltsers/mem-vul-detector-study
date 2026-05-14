@@ -1,0 +1,32 @@
+==38795== Memcheck, a memory error detector
+==38795== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==38795== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==38795== Command: ./01_w_Defects 31006
+==38795== 
+==38795== Invalid write of size 4
+==38795==    at 0x10DB97: null_pointer_006 (null_pointer.c:105)
+==38795==    by 0x10DB97: null_pointer_main (null_pointer.c:383)
+==38795==    by 0x109BDC: main (main.c:206)
+==38795==  Address 0x6b8b4567 is not stack'd, malloc'd or (recently) free'd
+==38795== 
+==38795== 
+==38795== Process terminating with default action of signal 11 (SIGSEGV)
+==38795==  Access not within mapped region at address 0x6B8B4567
+==38795==    at 0x10DB97: null_pointer_006 (null_pointer.c:105)
+==38795==    by 0x10DB97: null_pointer_main (null_pointer.c:383)
+==38795==    by 0x109BDC: main (main.c:206)
+==38795==  If you believe this happened as a result of a stack
+==38795==  overflow in your program's main thread (unlikely but
+==38795==  possible), you can try to increase the size of the
+==38795==  main thread stack using the --main-stacksize= flag.
+==38795==  The main thread stack size used in this run was 8388608.
+==38795== 
+==38795== HEAP SUMMARY:
+==38795==     in use at exit: 0 bytes in 0 blocks
+==38795==   total heap usage: 1 allocs, 1 frees, 1,024 bytes allocated
+==38795== 
+==38795== All heap blocks were freed -- no leaks are possible
+==38795== 
+==38795== For counts of detected and suppressed errors, rerun with: -v
+==38795== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)
+Segmentation fault (core dumped)

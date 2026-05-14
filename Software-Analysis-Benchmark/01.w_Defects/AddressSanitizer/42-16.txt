@@ -1,0 +1,10 @@
+AddressSanitizer:DEADLYSIGNAL
+=================================================================
+==69659==ERROR: AddressSanitizer: stack-overflow on address 0x7fff5250fa00 (pc 0x000000523b86 bp 0x7fff52df0ef0 sp 0x7fff5250fa00 T0)
+    #0 0x523b85 in st_overflow_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_overflow.c:247
+    #1 0x4f7490 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:272:3
+    #2 0x7f0e6f977b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #3 0x41ac89 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ac89)
+
+SUMMARY: AddressSanitizer: stack-overflow /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_overflow.c:247 in st_overflow_main
+==69659==ABORTING

@@ -1,0 +1,42 @@
+==37542== Memcheck, a memory error detector
+==37542== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==37542== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==37542== Command: ./01_w_Defects 28007
+==37542== 
+==37542== Warning: set address range perms: large range [0x5bea040, 0x38f1d36b) (undefined)
+==37542== Invalid read of size 1
+==37542==    at 0x10B1B6: memory_allocation_failure_007_func_001 (memory_allocation_failure.c:222)
+==37542==    by 0x10B1B6: memory_allocation_failure_007 (memory_allocation_failure.c:241)
+==37542==    by 0x10BADE: memory_allocation_failure_main (memory_allocation_failure.c:758)
+==37542==    by 0x109C00: main (main.c:188)
+==37542==  Address 0x2032333269 is not stack'd, malloc'd or (recently) free'd
+==37542== 
+==37542== 
+==37542== Process terminating with default action of signal 11 (SIGSEGV)
+==37542==  Access not within mapped region at address 0x2032333269
+==37542==    at 0x10B1B6: memory_allocation_failure_007_func_001 (memory_allocation_failure.c:222)
+==37542==    by 0x10B1B6: memory_allocation_failure_007 (memory_allocation_failure.c:241)
+==37542==    by 0x10BADE: memory_allocation_failure_main (memory_allocation_failure.c:758)
+==37542==    by 0x109C00: main (main.c:188)
+==37542==  If you believe this happened as a result of a stack
+==37542==  overflow in your program's main thread (unlikely but
+==37542==  possible), you can try to increase the size of the
+==37542==  main thread stack using the --main-stacksize= flag.
+==37542==  The main thread stack size used in this run was 8388608.
+==37542== 
+==37542== HEAP SUMMARY:
+==37542==     in use at exit: 858,993,451 bytes in 1 blocks
+==37542==   total heap usage: 2 allocs, 1 frees, 858,994,475 bytes allocated
+==37542== 
+==37542== LEAK SUMMARY:
+==37542==    definitely lost: 0 bytes in 0 blocks
+==37542==    indirectly lost: 0 bytes in 0 blocks
+==37542==      possibly lost: 0 bytes in 0 blocks
+==37542==    still reachable: 858,993,451 bytes in 1 blocks
+==37542==         suppressed: 0 bytes in 0 blocks
+==37542== Reachable blocks (those to which a pointer was found) are not shown.
+==37542== To see them, rerun with: --leak-check=full --show-leak-kinds=all
+==37542== 
+==37542== For counts of detected and suppressed errors, rerun with: -v
+==37542== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)
+Segmentation fault (core dumped)

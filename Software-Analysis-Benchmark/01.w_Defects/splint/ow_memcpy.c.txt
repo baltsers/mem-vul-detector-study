@@ -1,0 +1,27 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+ow_memcpy.c: (in function ow_memcpy_002)
+ow_memcpy.c:50:43: Function ow_memcpy_002_func_001 expects arg 3 to be int gets
+                      arbitrary unsigned integral type: (3 * sizeof(int))
+  To allow arbitrary integral types to match any integral type, use
+  +matchanyintegral.
+ow_memcpy.c:17:6: Function exported but not used outside ow_memcpy:
+                     ow_memcpy_001
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   ow_memcpy.c:26:1: Definition of ow_memcpy_001
+ow_memcpy.c:32:6: Function exported but not used outside ow_memcpy:
+                     ow_memcpy_002_func_001
+   ow_memcpy.c:45:1: Definition of ow_memcpy_002_func_001
+ow_memcpy.c:47:6: Function exported but not used outside ow_memcpy:
+                     ow_memcpy_002
+   ow_memcpy.c:51:1: Definition of ow_memcpy_002
+

@@ -1,0 +1,5 @@
+MemorySanitizer:DEADLYSIGNAL
+==18240==ERROR: MemorySanitizer: SEGV on unknown address 0x000100000001 (pc 0x000100000001 bp 0x000100000001 sp 0x7fff0e9fc5b0 T18240)
+==18240==The signal is caused by a READ memory access.
+MemorySanitizer:DEADLYSIGNAL
+MemorySanitizer: nested bug in the same thread, aborting.

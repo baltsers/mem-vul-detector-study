@@ -1,0 +1,171 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+buffer_overrun_dynamic.c: (in function dynamic_buffer_overrun_001)
+buffer_overrun_dynamic.c:26:4: Assignment of int to char: buf[i] = 1
+  To make char and int types equivalent, use +charint.
+buffer_overrun_dynamic.c: (in function dynamic_buffer_overrun_008)
+buffer_overrun_dynamic.c:145:3: Index of possibly null pointer buf: buf
+  A possibly null pointer is dereferenced.  Value is either the result of a
+  function which may return null (in which case, code should check it is not
+  null), or a global, parameter or structure field declared with the null
+  qualifier. (Use -nullderef to inhibit warning)
+   buffer_overrun_dynamic.c:141:14: Storage buf may become null
+buffer_overrun_dynamic.c: (in function dynamic_buffer_overrun_009)
+buffer_overrun_dynamic.c:169:19: Storage buf1 reachable from initial value is
+                                    fresh (should be unqualified)
+  Storage derivable from a parameter does not match the alias kind expected for
+  the formal parameter. (Use -compmempass to inhibit warning)
+   buffer_overrun_dynamic.c:164:40: Fresh storage buf1 created
+buffer_overrun_dynamic.c:169:26: Storage buf2 reachable from initial value is
+                                    fresh (should be unqualified)
+   buffer_overrun_dynamic.c:165:40: Fresh storage buf2 created
+buffer_overrun_dynamic.c:169:33: Storage buf3 reachable from initial value is
+                                    fresh (should be unqualified)
+   buffer_overrun_dynamic.c:166:40: Fresh storage buf3 created
+buffer_overrun_dynamic.c:169:40: Storage buf4 reachable from initial value is
+                                    fresh (should be unqualified)
+   buffer_overrun_dynamic.c:167:40: Fresh storage buf4 created
+buffer_overrun_dynamic.c:169:47: Storage buf5 reachable from initial value is
+                                    fresh (should be unqualified)
+   buffer_overrun_dynamic.c:168:40: Fresh storage buf5 created
+buffer_overrun_dynamic.c: (in function dynamic_buffer_overrun_024)
+buffer_overrun_dynamic.c:441:38: Possibly null storage buf passed as non-null
+    param: dynamic_buffer_overrun_024_func_001 (buf)
+  A possibly null pointer is passed as a parameter corresponding to a formal
+  parameter with no /*@null@*/ annotation.  If NULL may be used for this
+  parameter, add a /*@null@*/ annotation to the function parameter declaration.
+  (Use -nullpass to inhibit warning)
+   buffer_overrun_dynamic.c:439:11: Storage buf may become null
+buffer_overrun_dynamic.c: (in function dynamic_buffer_overrun_027)
+buffer_overrun_dynamic.c:495:6: Assignment of int to char: *(p + 30) = 1
+buffer_overrun_dynamic.c: (in function dynamic_buffer_overrun_029)
+buffer_overrun_dynamic.c:526:9: Test expression for while not boolean, type
+                                   int: i
+  Test expression type is not boolean or int. (Use -predboolint to inhibit
+  warning)
+buffer_overrun_dynamic.c: (in function dynamic_buffer_overrun_030)
+buffer_overrun_dynamic.c:550:3: Index of possibly null pointer doubleptr:
+                                   doubleptr
+   buffer_overrun_dynamic.c:546:20: Storage doubleptr may become null
+buffer_overrun_dynamic.c:558:5: Index of possibly null pointer doubleptr[]:
+                                   doubleptr[i]
+   buffer_overrun_dynamic.c:550:16: Storage doubleptr[] may become null
+buffer_overrun_dynamic.c:18:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_001
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   buffer_overrun_dynamic.c:30:1: Definition of dynamic_buffer_overrun_001
+buffer_overrun_dynamic.c:36:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_002
+   buffer_overrun_dynamic.c:44:1: Definition of dynamic_buffer_overrun_002
+buffer_overrun_dynamic.c:50:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_003
+   buffer_overrun_dynamic.c:65:1: Definition of dynamic_buffer_overrun_003
+buffer_overrun_dynamic.c:71:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_004
+   buffer_overrun_dynamic.c:79:1: Definition of dynamic_buffer_overrun_004
+buffer_overrun_dynamic.c:85:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_005
+   buffer_overrun_dynamic.c:97:1: Definition of dynamic_buffer_overrun_005
+buffer_overrun_dynamic.c:103:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_006
+   buffer_overrun_dynamic.c:115:1: Definition of dynamic_buffer_overrun_006
+buffer_overrun_dynamic.c:121:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_007
+   buffer_overrun_dynamic.c:133:1: Definition of dynamic_buffer_overrun_007
+buffer_overrun_dynamic.c:139:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_008
+   buffer_overrun_dynamic.c:156:1: Definition of dynamic_buffer_overrun_008
+buffer_overrun_dynamic.c:162:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_009
+   buffer_overrun_dynamic.c:180:1: Definition of dynamic_buffer_overrun_009
+buffer_overrun_dynamic.c:192:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_010
+   buffer_overrun_dynamic.c:200:1: Definition of dynamic_buffer_overrun_010
+buffer_overrun_dynamic.c:212:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_011
+   buffer_overrun_dynamic.c:220:1: Definition of dynamic_buffer_overrun_011
+buffer_overrun_dynamic.c:226:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_012
+   buffer_overrun_dynamic.c:235:1: Definition of dynamic_buffer_overrun_012
+buffer_overrun_dynamic.c:241:7: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_013
+   buffer_overrun_dynamic.c:250:1: Definition of dynamic_buffer_overrun_013
+buffer_overrun_dynamic.c:256:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_014
+   buffer_overrun_dynamic.c:265:1: Definition of dynamic_buffer_overrun_014
+buffer_overrun_dynamic.c:271:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_015
+   buffer_overrun_dynamic.c:280:1: Definition of dynamic_buffer_overrun_015
+buffer_overrun_dynamic.c:287:5: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_016_func_001
+   buffer_overrun_dynamic.c:290:1: Definition of dynamic_buffer_overrun_016_func
+   _001
+buffer_overrun_dynamic.c:292:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_016
+   buffer_overrun_dynamic.c:300:1: Definition of dynamic_buffer_overrun_016
+buffer_overrun_dynamic.c:306:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_017_func_001
+   buffer_overrun_dynamic.c:314:1: Definition of dynamic_buffer_overrun_017_func
+   _001
+buffer_overrun_dynamic.c:316:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_017
+   buffer_overrun_dynamic.c:319:1: Definition of dynamic_buffer_overrun_017
+buffer_overrun_dynamic.c:325:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_018
+   buffer_overrun_dynamic.c:335:1: Definition of dynamic_buffer_overrun_018
+buffer_overrun_dynamic.c:341:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_019
+   buffer_overrun_dynamic.c:352:1: Definition of dynamic_buffer_overrun_019
+buffer_overrun_dynamic.c:358:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_020
+   buffer_overrun_dynamic.c:371:1: Definition of dynamic_buffer_overrun_020
+buffer_overrun_dynamic.c:377:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_021
+   buffer_overrun_dynamic.c:389:1: Definition of dynamic_buffer_overrun_021
+buffer_overrun_dynamic.c:395:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_022
+   buffer_overrun_dynamic.c:405:1: Definition of dynamic_buffer_overrun_022
+buffer_overrun_dynamic.c:411:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_023
+   buffer_overrun_dynamic.c:426:1: Definition of dynamic_buffer_overrun_023
+buffer_overrun_dynamic.c:432:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_024_func_001
+   buffer_overrun_dynamic.c:435:1: Definition of dynamic_buffer_overrun_024_func
+   _001
+buffer_overrun_dynamic.c:437:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_024
+   buffer_overrun_dynamic.c:446:1: Definition of dynamic_buffer_overrun_024
+buffer_overrun_dynamic.c:453:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_025
+   buffer_overrun_dynamic.c:465:1: Definition of dynamic_buffer_overrun_025
+buffer_overrun_dynamic.c:472:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_026
+   buffer_overrun_dynamic.c:482:1: Definition of dynamic_buffer_overrun_026
+buffer_overrun_dynamic.c:488:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_027
+   buffer_overrun_dynamic.c:498:1: Definition of dynamic_buffer_overrun_027
+buffer_overrun_dynamic.c:504:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_028
+   buffer_overrun_dynamic.c:516:1: Definition of dynamic_buffer_overrun_028
+buffer_overrun_dynamic.c:522:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_029
+   buffer_overrun_dynamic.c:536:1: Definition of dynamic_buffer_overrun_029
+buffer_overrun_dynamic.c:543:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_030
+   buffer_overrun_dynamic.c:563:1: Definition of dynamic_buffer_overrun_030
+buffer_overrun_dynamic.c:569:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_031
+   buffer_overrun_dynamic.c:585:1: Definition of dynamic_buffer_overrun_031
+buffer_overrun_dynamic.c:598:6: Function exported but not used outside
+    buffer_overrun_dynamic: dynamic_buffer_overrun_032
+   buffer_overrun_dynamic.c:610:1: Definition of dynamic_buffer_overrun_032
+

@@ -1,0 +1,14 @@
+==41803== Memcheck, a memory error detector
+==41803== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==41803== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==41803== Command: ./01_w_Defects 46008
+==41803== 
+==41803== 
+==41803== HEAP SUMMARY:
+==41803==     in use at exit: 0 bytes in 0 blocks
+==41803==   total heap usage: 1 allocs, 1 frees, 1,024 bytes allocated
+==41803== 
+==41803== All heap blocks were freed -- no leaks are possible
+==41803== 
+==41803== For counts of detected and suppressed errors, rerun with: -v
+==41803== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

@@ -1,0 +1,17 @@
+==18674==WARNING: MemorySanitizer: use-of-uninitialized-value
+    #0 0x557297 in invalid_memory_access_005 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:147:14
+    #1 0x557689 in invalid_memory_access_005 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:158:22
+    #2 0x557689 in invalid_memory_access_005 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:158:22
+    #3 0x557689 in invalid_memory_access_005 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:158:22
+    #4 0x557689 in invalid_memory_access_005 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:158:22
+    #5 0x557689 in invalid_memory_access_005 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:158:22
+    #6 0x55f7cb in invalid_memory_access_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:685:3
+    #7 0x499e9e in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:164:3
+    #8 0x7f2ab97d0b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #9 0x41b6a9 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41b6a9)
+
+  Uninitialized value was created by an allocation of 'ptr' in the stack frame of function 'invalid_memory_access_005'
+    #0 0x557050 in invalid_memory_access_005 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:142
+
+SUMMARY: MemorySanitizer: use-of-uninitialized-value /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:147:14 in invalid_memory_access_005
+Exiting

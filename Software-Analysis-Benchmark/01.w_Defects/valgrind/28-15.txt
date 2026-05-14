@@ -1,0 +1,42 @@
+==38131== Memcheck, a memory error detector
+==38131== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==38131== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==38131== Command: ./01_w_Defects 28015
+==38131== 
+==38131== Argument 'size' of function malloc has a fishy (possibly negative) value: -4
+==38131==    at 0x4C2FB0F: malloc (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==38131==    by 0x10B78F: memory_allocation_failure_015_func_002 (memory_allocation_failure.c:644)
+==38131==    by 0x10B78F: memory_allocation_failure_015_func_003 (memory_allocation_failure.c:658)
+==38131==    by 0x10B78F: memory_allocation_failure_015 (memory_allocation_failure.c:668)
+==38131==    by 0x10BA36: memory_allocation_failure_main (memory_allocation_failure.c:798)
+==38131==    by 0x109C00: main (main.c:188)
+==38131== 
+==38131== Invalid write of size 4
+==38131==    at 0x10B79E: memory_allocation_failure_015_func_003 (memory_allocation_failure.c:660)
+==38131==    by 0x10B79E: memory_allocation_failure_015 (memory_allocation_failure.c:668)
+==38131==    by 0x10BA36: memory_allocation_failure_main (memory_allocation_failure.c:798)
+==38131==    by 0x109C00: main (main.c:188)
+==38131==  Address 0x4 is not stack'd, malloc'd or (recently) free'd
+==38131== 
+==38131== 
+==38131== Process terminating with default action of signal 11 (SIGSEGV)
+==38131==  Access not within mapped region at address 0x4
+==38131==    at 0x10B79E: memory_allocation_failure_015_func_003 (memory_allocation_failure.c:660)
+==38131==    by 0x10B79E: memory_allocation_failure_015 (memory_allocation_failure.c:668)
+==38131==    by 0x10BA36: memory_allocation_failure_main (memory_allocation_failure.c:798)
+==38131==    by 0x109C00: main (main.c:188)
+==38131==  If you believe this happened as a result of a stack
+==38131==  overflow in your program's main thread (unlikely but
+==38131==  possible), you can try to increase the size of the
+==38131==  main thread stack using the --main-stacksize= flag.
+==38131==  The main thread stack size used in this run was 8388608.
+==38131== 
+==38131== HEAP SUMMARY:
+==38131==     in use at exit: 0 bytes in 0 blocks
+==38131==   total heap usage: 1 allocs, 1 frees, 1,024 bytes allocated
+==38131== 
+==38131== All heap blocks were freed -- no leaks are possible
+==38131== 
+==38131== For counts of detected and suppressed errors, rerun with: -v
+==38131== ERROR SUMMARY: 2 errors from 2 contexts (suppressed: 0 from 0)
+Segmentation fault (core dumped)

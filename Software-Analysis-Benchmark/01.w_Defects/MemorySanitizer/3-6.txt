@@ -1,0 +1,12 @@
+MemorySanitizer:DEADLYSIGNAL
+==19400==ERROR: MemorySanitizer: SEGV on unknown address 0x701ffffffffc (pc 0x0000004b3694 bp 0x7ffdc5216370 sp 0x7ffdc52162e0 T19400)
+==19400==The signal is caused by a WRITE memory access.
+    #0 0x4b3693 in dynamic_buffer_underrun_006 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/buffer_underrun_dynamic.c:114:10
+    #1 0x4bd321 in dynamic_buffer_underrun_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/buffer_underrun_dynamic.c:819:3
+    #2 0x4983dc in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:38:3
+    #3 0x7f7929db0b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #4 0x41b6a9 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41b6a9)
+
+MemorySanitizer can not provide additional info.
+SUMMARY: MemorySanitizer: SEGV /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/buffer_underrun_dynamic.c:114:10 in dynamic_buffer_underrun_006
+==19400==ABORTING

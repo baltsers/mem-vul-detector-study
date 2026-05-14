@@ -1,0 +1,55 @@
+=================================================================
+==64501==ERROR: AddressSanitizer: stack-buffer-overflow on address 0x7fffae1e2d74 at pc 0x000000517315 bp 0x7fffae1e2c30 sp 0x7fffae1e2c28
+WRITE of size 4 at 0x7fffae1e2d74 thread T0
+    #0 0x517314 in overrun_st_051 /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/overrun_st.c:740:13
+    #1 0x51a05e in overrun_st_main /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/overrun_st.c:1037:3
+    #2 0x4f931a in main /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/main.c:212:3
+    #3 0x7f464df00b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #4 0x41ad39 in _start (/home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ad39)
+
+Address 0x7fffae1e2d74 is located in stack of thread T0 at offset 308 in frame
+    #0 0x516f0f in overrun_st_051 /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/overrun_st.c:733
+
+  This frame has 6 object(s):
+    [32, 56) 'buf1' (line 734)
+    [96, 120) 'buf2' (line 735)
+    [160, 184) 'buf3' (line 736)
+    [224, 248) 'buf4' (line 737)
+    [288, 308) 'buf5' (line 738) <== Memory access at offset 308 overflows this variable
+    [352, 392) 'pbuf' (line 739)
+HINT: this may be a false positive if your program uses some custom stack unwind mechanism, swapcontext or vfork
+      (longjmp and C++ exceptions *are* supported)
+SUMMARY: AddressSanitizer: stack-buffer-overflow /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/overrun_st.c:740:13 in overrun_st_051
+Shadow bytes around the buggy address:
+  0x100075c34550: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x100075c34560: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x100075c34570: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x100075c34580: 00 00 00 00 00 00 00 00 f1 f1 f1 f1 00 00 00 f2
+  0x100075c34590: f2 f2 f2 f2 00 00 00 f2 f2 f2 f2 f2 00 00 00 f2
+=>0x100075c345a0: f2 f2 f2 f2 00 00 00 f2 f2 f2 f2 f2 00 00[04]f2
+  0x100075c345b0: f2 f2 f2 f2 00 00 00 00 00 f3 f3 f3 f3 f3 f3 f3
+  0x100075c345c0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x100075c345d0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x100075c345e0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x100075c345f0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+  Shadow gap:              cc
+==64501==ABORTING

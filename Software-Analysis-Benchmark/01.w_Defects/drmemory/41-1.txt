@@ -1,0 +1,16 @@
+~~Dr.M~~ Dr. Memory version 2.1.0
+~~81521~~ 
+~~81521~~ Error #1: UNADDRESSABLE ACCESS: writing 4 byte(s)
+~~81521~~ # 0 st_cross_thread_access_001_tsk_001               [st_cross_thread_access.c:45]
+~~81521~~ # 1 libpthread.so.0!start_thread   
+~~81521~~ # 2 libc.so.6!__GI___clone                           [../sysdeps/unix/sysv/linux/x86_64/clone.S:95]
+~~81521~~ 
+~~81521~~ ERRORS FOUND:
+~~81521~~       1 unique,     1 total unaddressable access(es)
+~~81521~~       0 unique,     0 total uninitialized access(es)
+~~81521~~       0 unique,     0 total invalid heap argument(s)
+~~81521~~       0 unique,     0 total warning(s)
+~~81521~~       0 unique,     0 total,      0 byte(s) of leak(s)
+~~81521~~       0 unique,     0 total,      0 byte(s) of possible leak(s)
+~~81521~~ Details: /home/ynong/Download/DrMemory-Linux-2.1.0-1/drmemory/logs/DrMemory-01_w_Defects.81520.000/results.txt
+Segmentation fault (core dumped)

@@ -1,0 +1,26 @@
+~~Dr.M~~ Dr. Memory version 2.1.0
+~~Dr.M~~ 
+~~Dr.M~~ Error #1: UNINITIALIZED READ: reading register eflags
+~~Dr.M~~ # 0 libc.so.6!?                                    +0x0      (0xf6dd322d <libc.so.6+0x9922d>)
+~~Dr.M~~ # 1 libc.so.6!_IO_vfprintf                         +0x20a7   (0xf6d84e78 <libc.so.6+0x4ae78>)
+~~Dr.M~~ # 2 libc.so.6!__printf_chk                         +0x7d     (0xf6e4191e <libc.so.6+0x10791e>)
+~~Dr.M~~ # 3 uninit_memory_access_011_func_001               [/usr/include/bits/stdio2.h:104]
+~~Dr.M~~ # 4 uninit_memory_access_main                       [uninit_memory_access.c:318]
+~~Dr.M~~ # 5 _start                                          [/usr/include/bits/stdio2.h:104]
+~~Dr.M~~ 
+~~Dr.M~~ Error #2: UNINITIALIZED READ: reading register eflags
+~~Dr.M~~ # 0 libc.so.6!?                                    +0x0      (0xf6dd3237 <libc.so.6+0x99237>)
+~~Dr.M~~ # 1 libc.so.6!_IO_vfprintf                         +0x20a7   (0xf6d84e78 <libc.so.6+0x4ae78>)
+~~Dr.M~~ # 2 libc.so.6!__printf_chk                         +0x7d     (0xf6e4191e <libc.so.6+0x10791e>)
+~~Dr.M~~ # 3 uninit_memory_access_011_func_001               [/usr/include/bits/stdio2.h:104]
+~~Dr.M~~ # 4 uninit_memory_access_main                       [uninit_memory_access.c:318]
+~~Dr.M~~ # 5 _start                                          [/usr/include/bits/stdio2.h:104]
+~~Dr.M~~ 
+~~Dr.M~~ ERRORS FOUND:
+~~Dr.M~~       0 unique,     0 total unaddressable access(es)
+~~Dr.M~~       2 unique,     2 total uninitialized access(es)
+~~Dr.M~~       0 unique,     0 total invalid heap argument(s)
+~~Dr.M~~       0 unique,     0 total warning(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of leak(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of possible leak(s)
+~~Dr.M~~ Details: /home/ynong/Download/DrMemory-Linux-2.1.0-1/drmemory/logs/DrMemory-01_w_Defects.52243.000/results.txt

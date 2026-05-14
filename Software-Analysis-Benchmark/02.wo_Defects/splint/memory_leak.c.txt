@@ -1,0 +1,74 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+memory_leak.c: (in function memory_leak_001)
+memory_leak.c:28:4: Assignment of int to char: *(buf + 1) = 1
+  To make char and int types equivalent, use +charint.
+memory_leak.c: (in function memory_leak_002)
+memory_leak.c:47:3: Index of possibly null pointer ptr: ptr
+  A possibly null pointer is dereferenced.  Value is either the result of a
+  function which may return null (in which case, code should check it is not
+  null), or a global, parameter or structure field declared with the null
+  qualifier. (Use -nullderef to inhibit warning)
+   memory_leak.c:43:14: Storage ptr may become null
+memory_leak.c:53:6: Value *ptr used before definition
+  An rvalue is used that may not be initialized to a value on some execution
+  path. (Use -usedef to inhibit warning)
+memory_leak.c:53:5: Value *ptr used before definition
+memory_leak.c: (in function memory_leak_003_func_001)
+memory_leak.c:68:2: Function returns with possibly null storage derivable from
+                       parameter *stringPtr
+  A possibly null pointer is reachable from a parameter or global variable that
+  is not declared using a /*@null@*/ annotation. (Use -nullstate to inhibit
+  warning)
+   memory_leak.c:67:15: Storage *stringPtr may become null
+memory_leak.c:68:2: Function returns storage stringPtr reachable from parameter
+                       not completely defined (**stringPtr is undefined)
+  Storage derivable from a parameter, return value or global is not defined.
+  Use /*@out@*/ to denote passed or returned storage which need not be defined.
+  (Use -compdef to inhibit warning)
+   memory_leak.c:67:15: Storage **stringPtr allocated
+memory_leak.c: (in function memory_leak_003)
+memory_leak.c:74:27: Function memory_leak_003_func_001 expects arg 1 to be int
+                        gets size_t: strlen(str)
+  To allow arbitrary integral types to match any integral type, use
+  +matchanyintegral.
+memory_leak.c:74:39: Passed storage &str1 not completely defined:
+                        memory_leak_003_func_001 (..., &str1)
+memory_leak.c: (in function memory_leak_004)
+memory_leak.c:97:3: Implicitly only storage s->buf (type char *) not released
+    before assignment: (s + i)->buf = (char *)malloc(25 * sizeof(char))
+  A memory leak has been detected. Only-qualified storage is not released
+  before the last reference to it is lost. (Use -mustfreeonly to inhibit
+  warning)
+memory_leak.c: (in function memory_leak_007_func_001)
+memory_leak.c:171:13: Function returns with non-null global vptr referencing
+                         null storage
+  A global variable does not satisfy its annotations when control is
+  transferred. (Use -globstate to inhibit warning)
+   memory_leak.c:166:11: Storage vptr may become null
+memory_leak.c:180:13: Function returns with non-null global vptr referencing
+                         null storage
+   memory_leak.c:175:11: Storage vptr may become null
+memory_leak.c:189:13: Function returns with non-null global vptr referencing
+                         null storage
+   memory_leak.c:184:11: Storage vptr may become null
+memory_leak.c: (in function memory_leak_007)
+memory_leak.c:203:11: Unqualified storage vptr passed as only param:
+                         free (vptr)
+  Unqualified storage is transferred in an inconsistent way. (Use
+  -unqualifiedtrans to inhibit warning)
+   memory_leak.c:184:4: Storage vptr created
+memory_leak.c:205:2: Function returns with global vptr referencing released
+                        storage
+   memory_leak.c:203:11: Storage vptr released
+memory_leak.c:205:2: Function returns with non-null global vptr referencing
+                        null storage
+   memory_leak.c:184:11: Storage vptr may become null

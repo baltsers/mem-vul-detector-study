@@ -1,0 +1,31 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+uninit_pointer.c: (in function uninit_pointer_001)
+uninit_pointer.c:29:9: Variable p used before definition
+  An rvalue is used that may not be initialized to a value on some execution
+  path. (Use -usedef to inhibit warning)
+uninit_pointer.c:26:6: Variable a declared but not used
+  A variable is declared but never used. Use /*@unused@*/ in front of
+  declaration to suppress message. (Use -varuse to inhibit warning)
+uninit_pointer.c: (in function uninit_pointer_002)
+uninit_pointer.c:40:3: Variable p used before definition
+uninit_pointer.c:38:6: Variable a declared but not used
+uninit_pointer.c: (in function uninit_pointer_003)
+uninit_pointer.c:54:9: Value *pp used before definition
+uninit_pointer.c:51:6: Variable a declared but not used
+uninit_pointer.c: (in function uninit_pointer_004_func_001)
+uninit_pointer.c:61:40: Parameter p not used
+  A function parameter is not used in the body of the function. If the argument
+  is needed for type compatibility or future plans, use /*@unused@*/ in the
+  argument declaration. (Use -paramuse to inhibit warning)
+uninit_pointer.c: (in function uninit_pointer_004)
+uninit_pointer.c:70:30: Variable p used before definition
+uninit_pointer.c:68:6: Variable a declared but not used

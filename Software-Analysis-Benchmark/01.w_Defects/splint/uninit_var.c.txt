@@ -1,0 +1,57 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+uninit_var.c: (in function uninit_var_001)
+uninit_var.c:22:8: Variable a used before definition
+  An rvalue is used that may not be initialized to a value on some execution
+  path. (Use -usedef to inhibit warning)
+uninit_var.c: (in function uninit_var_002)
+uninit_var.c:33:8: Array element buf[3] used before definition
+uninit_var.c: (in function uninit_var_003)
+uninit_var.c:44:8: Array element buf[1][1] used before definition
+uninit_var.c: (in function uninit_var_004)
+uninit_var.c:61:7: Body of else clause of if statement is empty
+  If statement has no body. (Use -ifempty to inhibit warning)
+uninit_var.c:62:11: Variable dvar used before definition
+uninit_var.c: (in function uninit_var_005_func_001)
+uninit_var.c:74:9: Variable ret used before definition
+uninit_var.c: (in function uninit_var_006)
+uninit_var.c:91:26: Assignment of long int to int: flag = a
+  To ignore type qualifiers in type comparisons use +ignorequals.
+uninit_var.c:91:32: Variable a used before definition
+uninit_var.c: (in function uninit_var_007)
+uninit_var.c:110:8: Field s.uninit used before definition
+uninit_var.c: (in function uninit_var_008)
+uninit_var.c:130:6: Variable data used before definition
+uninit_var.c: (in function uninit_var_009_func_001)
+uninit_var.c:141:13: Passed storage ret not completely defined (*ret is
+                        undefined): strcpy (..., ret)
+  Storage derivable from a parameter, return value or global is not defined.
+  Use /*@out@*/ to denote passed or returned storage which need not be defined.
+  (Use -compdef to inhibit warning)
+uninit_var.c: (in function uninit_var_009)
+uninit_var.c:147:26: Passed storage buf not completely defined (*buf is
+                        undefined): uninit_var_009_func_001 (buf)
+uninit_var.c:154:35: Function parameter buf is incomplete type (inner array
+                        must have bounds): int [6] []
+  A formal parameter is declared with an incomplete type. (Use -incompletetype
+  to inhibit warning)
+uninit_var.c: (in function uninit_var_010_func_001)
+uninit_var.c:160:16: Value ret[][] used before definition
+uninit_var.c: (in function uninit_var_010)
+uninit_var.c:165:26: Passed storage buf not completely defined (*buf is
+                        undefined): uninit_var_010_func_001 (buf)
+uninit_var.c: (in function uninit_var_011)
+uninit_var.c:185:33: Function uninit_var_011_func_001 expects arg 2 to be int
+    gets arbitrary unsigned integral type: (sizeof((arr)) / sizeof(int))
+  To allow arbitrary integral types to match any integral type, use
+  +matchanyintegral.
+uninit_var.c:185:29: Passed storage arr not completely defined (*arr is
+                        undefined): uninit_var_011_func_001 (arr, ...)

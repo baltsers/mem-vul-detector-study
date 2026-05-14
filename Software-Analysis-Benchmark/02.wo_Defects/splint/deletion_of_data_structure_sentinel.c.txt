@@ -1,0 +1,36 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+deletion_of_data_structure_sentinel.c: (in function deletion_of_data_structure_sentinel_001)
+deletion_of_data_structure_sentinel.c:25:3: Index of possibly null pointer foo:
+                                               foo
+  A possibly null pointer is dereferenced.  Value is either the result of a
+  function which may return null (in which case, code should check it is not
+  null), or a global, parameter or structure field declared with the null
+  qualifier. (Use -nullderef to inhibit warning)
+   deletion_of_data_structure_sentinel.c:22:6: Storage foo may become null
+deletion_of_data_structure_sentinel.c:18:6:
+    Function exported but not used outside deletion_of_data_structure_sentinel:
+    deletion_of_data_structure_sentinel_001
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   deletion_of_data_structure_sentinel.c:29:1:
+   Definition of deletion_of_data_structure_sentinel_001
+deletion_of_data_structure_sentinel.c:37:6:
+    Function exported but not used outside deletion_of_data_structure_sentinel:
+    deletion_of_data_structure_sentinel_002
+   deletion_of_data_structure_sentinel.c:42:1:
+   Definition of deletion_of_data_structure_sentinel_002
+deletion_of_data_structure_sentinel.c:50:6:
+    Function exported but not used outside deletion_of_data_structure_sentinel:
+    deletion_of_data_structure_sentinel_003
+   deletion_of_data_structure_sentinel.c:63:1:
+   Definition of deletion_of_data_structure_sentinel_003
+

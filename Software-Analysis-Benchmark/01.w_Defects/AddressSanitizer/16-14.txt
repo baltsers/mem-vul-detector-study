@@ -1,0 +1,18 @@
+=================================================================
+==13505==ERROR: AddressSanitizer: attempting free on address which was not malloc()-ed: 0x7fff34578940 in thread T0
+    #0 0x4c6382 in __interceptor_free /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:124:3
+    #1 0x5320ed in free_nondynamic_allocated_memory_014 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/free_nondynamic_allocated_memory.c:229:2
+    #2 0x532e8d in free_nondynamic_allocated_memory_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/free_nondynamic_allocated_memory.c:346:3
+    #3 0x4f859c in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:116:3
+    #4 0x7ffb124f5b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #5 0x41ad39 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ad39)
+
+Address 0x7fff34578940 is located in stack of thread T0 at offset 32 in frame
+    #0 0x531fef in free_nondynamic_allocated_memory_014 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/free_nondynamic_allocated_memory.c:226
+
+  This frame has 1 object(s):
+    [32, 48) 'free_nondynamic_allocated_memory_st' (line 227) <== Memory access at offset 32 is inside this variable
+HINT: this may be a false positive if your program uses some custom stack unwind mechanism, swapcontext or vfork
+      (longjmp and C++ exceptions *are* supported)
+SUMMARY: AddressSanitizer: bad-free /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:124:3 in __interceptor_free
+==13505==ABORTING

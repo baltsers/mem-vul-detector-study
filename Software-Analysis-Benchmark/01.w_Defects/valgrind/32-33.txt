@@ -1,0 +1,32 @@
+==65084== Memcheck, a memory error detector
+==65084== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==65084== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==65084== Command: ./01_w_Defects 32033
+==65084== 
+==65084== Invalid write of size 4
+==65084==    at 0x4084FC: overrun_st_033 (overrun_st.c:444)
+==65084==    by 0x4093FD: overrun_st_main (overrun_st.c:947)
+==65084==    by 0x401BBC: main (main.c:212)
+==65084==  Address 0x21ad2d139c is not stack'd, malloc'd or (recently) free'd
+==65084== 
+==65084== 
+==65084== Process terminating with default action of signal 11 (SIGSEGV)
+==65084==  Access not within mapped region at address 0x21AD2D139C
+==65084==    at 0x4084FC: overrun_st_033 (overrun_st.c:444)
+==65084==    by 0x4093FD: overrun_st_main (overrun_st.c:947)
+==65084==    by 0x401BBC: main (main.c:212)
+==65084==  If you believe this happened as a result of a stack
+==65084==  overflow in your program's main thread (unlikely but
+==65084==  possible), you can try to increase the size of the
+==65084==  main thread stack using the --main-stacksize= flag.
+==65084==  The main thread stack size used in this run was 8388608.
+==65084== 
+==65084== HEAP SUMMARY:
+==65084==     in use at exit: 0 bytes in 0 blocks
+==65084==   total heap usage: 1 allocs, 1 frees, 1,024 bytes allocated
+==65084== 
+==65084== All heap blocks were freed -- no leaks are possible
+==65084== 
+==65084== For counts of detected and suppressed errors, rerun with: -v
+==65084== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)
+Segmentation fault (core dumped)

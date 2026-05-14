@@ -1,0 +1,14 @@
+MemorySanitizer: bad pointer 0x00000058985b
+==18860==MemorySanitizer CHECK failed: /tmp/final/llvm.src/projects/compiler-rt/lib/msan/../sanitizer_common/sanitizer_allocator_secondary.h:178 "((IsAligned(reinterpret_cast<uptr>(p), page_size_))) != (0)" (0x0, 0x0)
+    #0 0x41cc08 in MsanCheckFailed(char const*, int, char const*, unsigned long long, unsigned long long) /tmp/final/llvm.src/projects/compiler-rt/lib/msan/msan.cc:393:3
+    #1 0x48450f in __sanitizer::CheckFailed(char const*, int, char const*, unsigned long long, unsigned long long) /tmp/final/llvm.src/projects/compiler-rt/lib/sanitizer_common/sanitizer_termination.cc:79:5
+    #2 0x41de7b in GetMetaData /tmp/final/llvm.src/projects/compiler-rt/lib/msan/../sanitizer_common/sanitizer_allocator_secondary.h
+    #3 0x41de7b in __sanitizer::CombinedAllocator<__sanitizer::SizeClassAllocator64<__msan::AP64>, __sanitizer::SizeClassAllocatorLocalCache<__sanitizer::SizeClassAllocator64<__msan::AP64> >, __sanitizer::LargeMmapAllocator<__msan::MsanMapUnmapCallback, __sanitizer::LargeMmapAllocatorPtrArrayDynamic, __sanitizer::LocalAddressSpaceView>, __sanitizer::LocalAddressSpaceView>::GetMetaData(void const*) /tmp/final/llvm.src/projects/compiler-rt/lib/msan/../sanitizer_common/sanitizer_allocator_combined.h:132
+    #4 0x41db96 in __msan::MsanDeallocate(__sanitizer::StackTrace*, void*) /tmp/final/llvm.src/projects/compiler-rt/lib/msan/msan_allocator.cc:189:59
+    #5 0x421a40 in __interceptor_free /tmp/final/llvm.src/projects/compiler-rt/lib/msan/msan_interceptors.cc:225:3
+    #6 0x519357 in free_nondynamic_allocated_memory_009 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/free_nondynamic_allocated_memory.c:141:2
+    #7 0x51aa03 in free_nondynamic_allocated_memory_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/free_nondynamic_allocated_memory.c:321:3
+    #8 0x499477 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:116:3
+    #9 0x7f56bb118b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #10 0x41b6a9 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41b6a9)
+

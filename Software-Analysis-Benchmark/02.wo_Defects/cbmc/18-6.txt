@@ -1,0 +1,488 @@
+CBMC version 5.11 (cbmc-5.11) 64-bit x86_64 linux
+Parsing func_pointer.c
+Converting
+Type-checking func_pointer
+Generating GOTO Program
+Adding CPROVER library (x86_64)
+Removal of function pointers and virtual functions
+file func_pointer.c line 46 function func_pointer_001: replacing function pointer by 10 possible targets
+file func_pointer.c line 65 function func_pointer_002: replacing function pointer by 12 possible targets
+file func_pointer.c line 86 function func_pointer_003: replacing function pointer by 7 possible targets
+file func_pointer.c line 132 function func_pointer_004: replacing function pointer by 12 possible targets
+file func_pointer.c line 181 function func_pointer_005: replacing function pointer by 8 possible targets
+file func_pointer.c line 265 function func_pointer_006: replacing function pointer by 8 possible targets
+file func_pointer.c line 267 function func_pointer_006: replacing function pointer by 8 possible targets
+file func_pointer.c line 276 function func_pointer_006: replacing function pointer by 8 possible targets
+file func_pointer.c line 296 function func_pointer_007: replacing function pointer by 12 possible targets
+file func_pointer.c line 319 function func_pointer_008: replacing function pointer by 10 possible targets
+file func_pointer.c line 363 function func_pointer_009: replacing function pointer by 8 possible targets
+file func_pointer.c line 390 function func_pointer_010: replacing function pointer by 10 possible targets
+file func_pointer.c line 441 function func_pointer_011: replacing function pointer by 12 possible targets
+file func_pointer.c line 480 function func_pointer_012: replacing function pointer by 8 possible targets
+file func_pointer.c line 512 function func_pointer_013_func_002: replacing function pointer by 8 possible targets
+file func_pointer.c line 525 function func_pointer_013: replacing function pointer by 12 possible targets
+file func_pointer.c line 564 function func_pointer_014_func_002: replacing function pointer by 8 possible targets
+file func_pointer.c line 574 function func_pointer_014: replacing function pointer by 12 possible targets
+file func_pointer.c line 613 function func_pointer_015_func_004: replacing function pointer by 18 possible targets
+file func_pointer.c line 618 function func_pointer_015_func_004: replacing function pointer by 18 possible targets
+file func_pointer.c line 629 function func_pointer_015: replacing function pointer by 18 possible targets
+file func_pointer.c line 633 function func_pointer_015: replacing function pointer by 18 possible targets
+Generic Property Instrumentation
+Running with 8 object bits, 56 offset bits (default)
+Starting Bounded Model Checking
+Unwinding loop func_pointer_006_func_002.0 iteration 1 file func_pointer.c line 218 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.0 iteration 2 file func_pointer.c line 218 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.0 iteration 3 file func_pointer.c line 218 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.0 iteration 4 file func_pointer.c line 218 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.0 iteration 5 file func_pointer.c line 218 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.0 iteration 6 file func_pointer.c line 218 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.0 iteration 7 file func_pointer.c line 218 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.0 iteration 8 file func_pointer.c line 218 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.0 iteration 9 file func_pointer.c line 218 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.0 iteration 10 file func_pointer.c line 218 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 1 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 2 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 3 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 4 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 5 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 6 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 7 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 8 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 9 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 10 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.2 iteration 1 file func_pointer.c line 222 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 1 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 2 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 3 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 4 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 5 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 6 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 7 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 8 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 9 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 10 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.2 iteration 2 file func_pointer.c line 222 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 1 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 2 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 3 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 4 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 5 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 6 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 7 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 8 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 9 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 10 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.2 iteration 3 file func_pointer.c line 222 function func_pointer_006_func_002 thread 0
+Unwinding loop func_pointer_006_func_002.1 iteration 1 file func_pointer.c line 224 function func_pointer_006_func_002 thread 0
+size of program expression: 1410 steps
+simple slicing removed 26 assignments
+Generated 505 VCC(s), 258 remaining after simplification
+Passing problem to propositional reduction
+converting SSA
+Running propositional reduction
+Post-processing
+Solving with MiniSAT 2.2.1 with simplifier
+251610 variables, 365306 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime decision procedure: 0.707038s
+
+** Results:
+func_pointer.c function func_pointer_001
+[func_pointer_001.pointer_dereference.2] line 46 invalid function pointer: SUCCESS
+[func_pointer_001.pointer_dereference.1] line 46 dereference failure: pointer outside object bounds in func: SUCCESS
+
+func_pointer.c function func_pointer_002
+[func_pointer_002.pointer_dereference.1] line 65 dereference failure: pointer outside object bounds in fptr: SUCCESS
+[func_pointer_002.pointer_dereference.2] line 65 invalid function pointer: SUCCESS
+
+func_pointer.c function func_pointer_003
+[func_pointer_003.pointer_dereference.1] line 86 dereference failure: pointer outside object bounds in func: SUCCESS
+[func_pointer_003.pointer_dereference.2] line 86 invalid function pointer: SUCCESS
+
+func_pointer.c function func_pointer_004_func_001
+[func_pointer_004_func_001.pointer_dereference.7] line 109 dereference failure: invalid integer address in str_rev[(signed long int)j]: SUCCESS
+[func_pointer_004_func_001.pointer_dereference.14] line 109 dereference failure: invalid integer address in str1[(signed long int)((i - j) - 1)]: SUCCESS
+[func_pointer_004_func_001.pointer_dereference.13] line 109 dereference failure: pointer outside object bounds in str1[(signed long int)((i - j) - 1)]: SUCCESS
+[func_pointer_004_func_001.pointer_dereference.12] line 109 dereference failure: pointer outside dynamic object bounds in str1[(signed long int)((i - j) - 1)]: SUCCESS
+[func_pointer_004_func_001.pointer_dereference.11] line 109 dereference failure: dead object in str1[(signed long int)((i - j) - 1)]: SUCCESS
+[func_pointer_004_func_001.pointer_dereference.10] line 109 dereference failure: deallocated dynamic object in str1[(signed long int)((i - j) - 1)]: SUCCESS
+[func_pointer_004_func_001.pointer_dereference.9] line 109 dereference failure: pointer invalid in str1[(signed long int)((i - j) - 1)]: SUCCESS
+[func_pointer_004_func_001.pointer_dereference.8] line 109 dereference failure: pointer NULL in str1[(signed long int)((i - j) - 1)]: SUCCESS
+[func_pointer_004_func_001.pointer_dereference.6] line 109 dereference failure: pointer outside object bounds in str_rev[(signed long int)j]: SUCCESS
+[func_pointer_004_func_001.pointer_dereference.5] line 109 dereference failure: pointer outside dynamic object bounds in str_rev[(signed long int)j]: SUCCESS
+[func_pointer_004_func_001.pointer_dereference.4] line 109 dereference failure: dead object in str_rev[(signed long int)j]: SUCCESS
+[func_pointer_004_func_001.pointer_dereference.3] line 109 dereference failure: deallocated dynamic object in str_rev[(signed long int)j]: SUCCESS
+[func_pointer_004_func_001.pointer_dereference.2] line 109 dereference failure: pointer invalid in str_rev[(signed long int)j]: SUCCESS
+[func_pointer_004_func_001.pointer_dereference.1] line 109 dereference failure: pointer NULL in str_rev[(signed long int)j]: SUCCESS
+[func_pointer_004_func_001.pointer_dereference.16] line 111 dereference failure: pointer invalid in str_rev[(signed long int)i]: SUCCESS
+[func_pointer_004_func_001.pointer_dereference.21] line 111 dereference failure: invalid integer address in str_rev[(signed long int)i]: SUCCESS
+[func_pointer_004_func_001.pointer_dereference.20] line 111 dereference failure: pointer outside object bounds in str_rev[(signed long int)i]: SUCCESS
+[func_pointer_004_func_001.pointer_dereference.19] line 111 dereference failure: pointer outside dynamic object bounds in str_rev[(signed long int)i]: SUCCESS
+[func_pointer_004_func_001.pointer_dereference.17] line 111 dereference failure: deallocated dynamic object in str_rev[(signed long int)i]: SUCCESS
+[func_pointer_004_func_001.pointer_dereference.15] line 111 dereference failure: pointer NULL in str_rev[(signed long int)i]: SUCCESS
+[func_pointer_004_func_001.pointer_dereference.18] line 111 dereference failure: dead object in str_rev[(signed long int)i]: SUCCESS
+
+func_pointer.c function func_pointer_004
+[func_pointer_004.pointer_dereference.1] line 132 dereference failure: pointer outside object bounds in fptr: SUCCESS
+[func_pointer_004.pointer_dereference.2] line 132 invalid function pointer: SUCCESS
+
+func_pointer.c function func_pointer_005_func_002
+[func_pointer_005_func_002.pointer_dereference.5] line 160 dereference failure: pointer outside dynamic object bounds in func_pointer_005_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_005_func_002.pointer_dereference.7] line 160 dereference failure: invalid integer address in func_pointer_005_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_005_func_002.pointer_dereference.6] line 160 dereference failure: pointer outside object bounds in func_pointer_005_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_005_func_002.pointer_dereference.4] line 160 dereference failure: dead object in func_pointer_005_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_005_func_002.pointer_dereference.3] line 160 dereference failure: deallocated dynamic object in func_pointer_005_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_005_func_002.pointer_dereference.2] line 160 dereference failure: pointer invalid in func_pointer_005_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_005_func_002.pointer_dereference.1] line 160 dereference failure: pointer NULL in func_pointer_005_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_005_func_002.pointer_dereference.16] line 166 dereference failure: pointer invalid in func_pointer_005_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_005_func_002.pointer_dereference.21] line 166 dereference failure: invalid integer address in func_pointer_005_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_005_func_002.pointer_dereference.20] line 166 dereference failure: pointer outside object bounds in func_pointer_005_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_005_func_002.pointer_dereference.19] line 166 dereference failure: pointer outside dynamic object bounds in func_pointer_005_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_005_func_002.pointer_dereference.18] line 166 dereference failure: dead object in func_pointer_005_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_005_func_002.pointer_dereference.17] line 166 dereference failure: deallocated dynamic object in func_pointer_005_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_005_func_002.pointer_dereference.15] line 166 dereference failure: pointer NULL in func_pointer_005_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_005_func_002.pointer_dereference.14] line 166 dereference failure: invalid integer address in func_pointer_005_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_005_func_002.pointer_dereference.13] line 166 dereference failure: pointer outside object bounds in func_pointer_005_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_005_func_002.pointer_dereference.12] line 166 dereference failure: pointer outside dynamic object bounds in func_pointer_005_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_005_func_002.pointer_dereference.11] line 166 dereference failure: dead object in func_pointer_005_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_005_func_002.pointer_dereference.10] line 166 dereference failure: deallocated dynamic object in func_pointer_005_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_005_func_002.pointer_dereference.9] line 166 dereference failure: pointer invalid in func_pointer_005_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_005_func_002.pointer_dereference.8] line 166 dereference failure: pointer NULL in func_pointer_005_doubleptr_gbl[(signed long int)i]: SUCCESS
+
+func_pointer.c function func_pointer_005
+[func_pointer_005.pointer_dereference.1] line 181 dereference failure: pointer outside object bounds in fptr: SUCCESS
+[func_pointer_005.pointer_dereference.2] line 181 invalid function pointer: SUCCESS
+[func_pointer_005.pointer_dereference.15] line 186 dereference failure: pointer outside object bounds in doubleptr[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_005.pointer_dereference.16] line 186 dereference failure: invalid integer address in doubleptr[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_005.pointer_dereference.14] line 186 dereference failure: pointer outside dynamic object bounds in doubleptr[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_005.pointer_dereference.13] line 186 dereference failure: dead object in doubleptr[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_005.pointer_dereference.12] line 186 dereference failure: deallocated dynamic object in doubleptr[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_005.pointer_dereference.11] line 186 dereference failure: pointer invalid in doubleptr[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_005.pointer_dereference.10] line 186 dereference failure: pointer NULL in doubleptr[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_005.pointer_dereference.8] line 186 dereference failure: pointer outside object bounds in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.7] line 186 dereference failure: pointer outside dynamic object bounds in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.6] line 186 dereference failure: dead object in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.5] line 186 dereference failure: deallocated dynamic object in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.3] line 186 dereference failure: pointer NULL in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.4] line 186 dereference failure: pointer invalid in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.9] line 186 dereference failure: invalid integer address in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.23] line 188 dereference failure: invalid integer address in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.precondition_instance.4] line 188 free called for new[] object: SUCCESS
+[func_pointer_005.precondition_instance.3] line 188 double free: SUCCESS
+[func_pointer_005.precondition_instance.2] line 188 free argument has offset zero: SUCCESS
+[func_pointer_005.precondition_instance.1] line 188 free argument must be dynamic object: SUCCESS
+[func_pointer_005.pointer_dereference.30] line 188 dereference failure: invalid integer address in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.29] line 188 dereference failure: pointer outside object bounds in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.28] line 188 dereference failure: pointer outside dynamic object bounds in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.27] line 188 dereference failure: dead object in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.26] line 188 dereference failure: deallocated dynamic object in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.25] line 188 dereference failure: pointer invalid in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.24] line 188 dereference failure: pointer NULL in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.22] line 188 dereference failure: pointer outside object bounds in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.21] line 188 dereference failure: pointer outside dynamic object bounds in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.20] line 188 dereference failure: dead object in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.19] line 188 dereference failure: deallocated dynamic object in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.18] line 188 dereference failure: pointer invalid in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.17] line 188 dereference failure: pointer NULL in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.35] line 189 dereference failure: pointer outside dynamic object bounds in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.36] line 189 dereference failure: pointer outside object bounds in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.37] line 189 dereference failure: invalid integer address in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.32] line 189 dereference failure: pointer invalid in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.33] line 189 dereference failure: deallocated dynamic object in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.31] line 189 dereference failure: pointer NULL in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.pointer_dereference.34] line 189 dereference failure: dead object in doubleptr[(signed long int)i]: SUCCESS
+[func_pointer_005.precondition_instance.5] line 191 free argument must be dynamic object: SUCCESS
+[func_pointer_005.precondition_instance.6] line 191 free argument has offset zero: SUCCESS
+[func_pointer_005.precondition_instance.7] line 191 double free: SUCCESS
+[func_pointer_005.precondition_instance.8] line 191 free called for new[] object: SUCCESS
+
+func_pointer.c function func_pointer_006_func_002
+[func_pointer_006_func_002.pointer_dereference.4] line 220 dereference failure: dead object in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_002.pointer_dereference.7] line 220 dereference failure: invalid integer address in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_002.pointer_dereference.6] line 220 dereference failure: pointer outside object bounds in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_002.pointer_dereference.5] line 220 dereference failure: pointer outside dynamic object bounds in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_002.pointer_dereference.3] line 220 dereference failure: deallocated dynamic object in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_002.pointer_dereference.2] line 220 dereference failure: pointer invalid in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_002.pointer_dereference.1] line 220 dereference failure: pointer NULL in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_002.pointer_dereference.11] line 226 dereference failure: dead object in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_002.pointer_dereference.21] line 226 dereference failure: invalid integer address in func_pointer_006_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_006_func_002.pointer_dereference.20] line 226 dereference failure: pointer outside object bounds in func_pointer_006_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_006_func_002.pointer_dereference.19] line 226 dereference failure: pointer outside dynamic object bounds in func_pointer_006_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_006_func_002.pointer_dereference.18] line 226 dereference failure: dead object in func_pointer_006_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_006_func_002.pointer_dereference.17] line 226 dereference failure: deallocated dynamic object in func_pointer_006_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_006_func_002.pointer_dereference.16] line 226 dereference failure: pointer invalid in func_pointer_006_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_006_func_002.pointer_dereference.15] line 226 dereference failure: pointer NULL in func_pointer_006_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_006_func_002.pointer_dereference.14] line 226 dereference failure: invalid integer address in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_002.pointer_dereference.13] line 226 dereference failure: pointer outside object bounds in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_002.pointer_dereference.12] line 226 dereference failure: pointer outside dynamic object bounds in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_002.pointer_dereference.10] line 226 dereference failure: deallocated dynamic object in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_002.pointer_dereference.9] line 226 dereference failure: pointer invalid in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_002.pointer_dereference.8] line 226 dereference failure: pointer NULL in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+
+func_pointer.c function func_pointer_006_func_003
+[func_pointer_006_func_003.pointer_dereference.14] line 239 dereference failure: invalid integer address in func_pointer_006_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_006_func_003.pointer_dereference.13] line 239 dereference failure: pointer outside object bounds in func_pointer_006_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_006_func_003.pointer_dereference.12] line 239 dereference failure: pointer outside dynamic object bounds in func_pointer_006_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_006_func_003.pointer_dereference.11] line 239 dereference failure: dead object in func_pointer_006_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_006_func_003.pointer_dereference.10] line 239 dereference failure: deallocated dynamic object in func_pointer_006_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_006_func_003.pointer_dereference.9] line 239 dereference failure: pointer invalid in func_pointer_006_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_006_func_003.pointer_dereference.8] line 239 dereference failure: pointer NULL in func_pointer_006_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_006_func_003.pointer_dereference.6] line 239 dereference failure: pointer outside object bounds in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_003.pointer_dereference.5] line 239 dereference failure: pointer outside dynamic object bounds in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_003.pointer_dereference.4] line 239 dereference failure: dead object in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_003.pointer_dereference.3] line 239 dereference failure: deallocated dynamic object in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_003.pointer_dereference.2] line 239 dereference failure: pointer invalid in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_003.pointer_dereference.1] line 239 dereference failure: pointer NULL in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_003.pointer_dereference.7] line 239 dereference failure: invalid integer address in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+
+func_pointer.c function func_pointer_006_func_004
+[func_pointer_006_func_004.precondition_instance.3] line 250 double free: SUCCESS
+[func_pointer_006_func_004.precondition_instance.4] line 250 free called for new[] object: SUCCESS
+[func_pointer_006_func_004.precondition_instance.2] line 250 free argument has offset zero: SUCCESS
+[func_pointer_006_func_004.precondition_instance.1] line 250 free argument must be dynamic object: SUCCESS
+[func_pointer_006_func_004.pointer_dereference.14] line 250 dereference failure: invalid integer address in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_004.pointer_dereference.13] line 250 dereference failure: pointer outside object bounds in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_004.pointer_dereference.12] line 250 dereference failure: pointer outside dynamic object bounds in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_004.pointer_dereference.11] line 250 dereference failure: dead object in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_004.pointer_dereference.10] line 250 dereference failure: deallocated dynamic object in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_004.pointer_dereference.8] line 250 dereference failure: pointer NULL in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_004.pointer_dereference.7] line 250 dereference failure: invalid integer address in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_004.pointer_dereference.6] line 250 dereference failure: pointer outside object bounds in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_004.pointer_dereference.5] line 250 dereference failure: pointer outside dynamic object bounds in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_004.pointer_dereference.4] line 250 dereference failure: dead object in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_004.pointer_dereference.3] line 250 dereference failure: deallocated dynamic object in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_004.pointer_dereference.2] line 250 dereference failure: pointer invalid in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_004.pointer_dereference.1] line 250 dereference failure: pointer NULL in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_004.pointer_dereference.9] line 250 dereference failure: pointer invalid in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_004.pointer_dereference.21] line 251 dereference failure: invalid integer address in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_004.pointer_dereference.20] line 251 dereference failure: pointer outside object bounds in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_004.pointer_dereference.19] line 251 dereference failure: pointer outside dynamic object bounds in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_004.pointer_dereference.17] line 251 dereference failure: deallocated dynamic object in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_004.pointer_dereference.16] line 251 dereference failure: pointer invalid in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_004.pointer_dereference.15] line 251 dereference failure: pointer NULL in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_004.pointer_dereference.18] line 251 dereference failure: dead object in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006_func_004.precondition_instance.5] line 253 free argument must be dynamic object: SUCCESS
+[func_pointer_006_func_004.precondition_instance.6] line 253 free argument has offset zero: SUCCESS
+[func_pointer_006_func_004.precondition_instance.7] line 253 double free: SUCCESS
+[func_pointer_006_func_004.precondition_instance.8] line 253 free called for new[] object: SUCCESS
+
+func_pointer.c function func_pointer_006
+[func_pointer_006.pointer_dereference.2] line 265 invalid function pointer: SUCCESS
+[func_pointer_006.pointer_dereference.1] line 265 dereference failure: pointer outside object bounds in fptr: SUCCESS
+[func_pointer_006.pointer_dereference.3] line 267 dereference failure: pointer outside object bounds in fptr: SUCCESS
+[func_pointer_006.pointer_dereference.4] line 267 invalid function pointer: SUCCESS
+[func_pointer_006.pointer_dereference.18] line 272 dereference failure: invalid integer address in func_pointer_006_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_006.pointer_dereference.17] line 272 dereference failure: pointer outside object bounds in func_pointer_006_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_006.pointer_dereference.16] line 272 dereference failure: pointer outside dynamic object bounds in func_pointer_006_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_006.pointer_dereference.15] line 272 dereference failure: dead object in func_pointer_006_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_006.pointer_dereference.9] line 272 dereference failure: pointer outside dynamic object bounds in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006.pointer_dereference.14] line 272 dereference failure: deallocated dynamic object in func_pointer_006_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_006.pointer_dereference.13] line 272 dereference failure: pointer invalid in func_pointer_006_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_006.pointer_dereference.11] line 272 dereference failure: invalid integer address in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006.pointer_dereference.10] line 272 dereference failure: pointer outside object bounds in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006.pointer_dereference.8] line 272 dereference failure: dead object in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006.pointer_dereference.7] line 272 dereference failure: deallocated dynamic object in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006.pointer_dereference.6] line 272 dereference failure: pointer invalid in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006.pointer_dereference.5] line 272 dereference failure: pointer NULL in func_pointer_006_doubleptr_gbl[(signed long int)i]: SUCCESS
+[func_pointer_006.pointer_dereference.12] line 272 dereference failure: pointer NULL in func_pointer_006_doubleptr_gbl[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_006.pointer_dereference.19] line 276 dereference failure: pointer outside object bounds in fptr: SUCCESS
+[func_pointer_006.pointer_dereference.20] line 276 invalid function pointer: SUCCESS
+
+func_pointer.c function func_pointer_007_func_001
+[func_pointer_007_func_001.pointer_dereference.3] line 287 dereference failure: deallocated dynamic object in func_pointer_007_func_001$$a[(signed long int)i]: SUCCESS
+[func_pointer_007_func_001.pointer_dereference.7] line 287 dereference failure: invalid integer address in func_pointer_007_func_001$$a[(signed long int)i]: SUCCESS
+[func_pointer_007_func_001.pointer_dereference.6] line 287 dereference failure: pointer outside object bounds in func_pointer_007_func_001$$a[(signed long int)i]: SUCCESS
+[func_pointer_007_func_001.pointer_dereference.5] line 287 dereference failure: pointer outside dynamic object bounds in func_pointer_007_func_001$$a[(signed long int)i]: SUCCESS
+[func_pointer_007_func_001.pointer_dereference.4] line 287 dereference failure: dead object in func_pointer_007_func_001$$a[(signed long int)i]: SUCCESS
+[func_pointer_007_func_001.pointer_dereference.2] line 287 dereference failure: pointer invalid in func_pointer_007_func_001$$a[(signed long int)i]: SUCCESS
+[func_pointer_007_func_001.pointer_dereference.1] line 287 dereference failure: pointer NULL in func_pointer_007_func_001$$a[(signed long int)i]: SUCCESS
+
+func_pointer.c function func_pointer_007
+[func_pointer_007.pointer_dereference.1] line 296 dereference failure: pointer outside object bounds in fptr: SUCCESS
+[func_pointer_007.pointer_dereference.2] line 296 invalid function pointer: SUCCESS
+
+func_pointer.c function func_pointer_008_func_001
+[func_pointer_008_func_001.pointer_dereference.3] line 308 dereference failure: deallocated dynamic object in func_pointer_008_func_001$$a[(signed long int)(max - 1)]: SUCCESS
+[func_pointer_008_func_001.array_bounds.2] line 308 array dynamic object upper bound in func_pointer_008_func_001$$a[(signed long int)(max - 1)][(signed long int)2]: SUCCESS
+[func_pointer_008_func_001.array_bounds.1] line 308 array lower bound in func_pointer_008_func_001$$a[(signed long int)(max - 1)][(signed long int)2]: SUCCESS
+[func_pointer_008_func_001.pointer_dereference.7] line 308 dereference failure: invalid integer address in func_pointer_008_func_001$$a[(signed long int)(max - 1)]: SUCCESS
+[func_pointer_008_func_001.pointer_dereference.6] line 308 dereference failure: pointer outside object bounds in func_pointer_008_func_001$$a[(signed long int)(max - 1)]: SUCCESS
+[func_pointer_008_func_001.pointer_dereference.4] line 308 dereference failure: dead object in func_pointer_008_func_001$$a[(signed long int)(max - 1)]: SUCCESS
+[func_pointer_008_func_001.pointer_dereference.1] line 308 dereference failure: pointer NULL in func_pointer_008_func_001$$a[(signed long int)(max - 1)]: SUCCESS
+[func_pointer_008_func_001.pointer_dereference.2] line 308 dereference failure: pointer invalid in func_pointer_008_func_001$$a[(signed long int)(max - 1)]: SUCCESS
+[func_pointer_008_func_001.pointer_dereference.5] line 308 dereference failure: pointer outside dynamic object bounds in func_pointer_008_func_001$$a[(signed long int)(max - 1)]: SUCCESS
+
+func_pointer.c function func_pointer_008
+[func_pointer_008.pointer_dereference.1] line 319 dereference failure: pointer outside object bounds in fptr: SUCCESS
+[func_pointer_008.pointer_dereference.2] line 319 invalid function pointer: SUCCESS
+
+func_pointer.c function func_pointer_009_func_001
+[func_pointer_009_func_001.pointer_dereference.4] line 349 dereference failure: dead object in *u: SUCCESS
+[func_pointer_009_func_001.pointer_dereference.7] line 349 dereference failure: invalid integer address in *u: SUCCESS
+[func_pointer_009_func_001.pointer_dereference.6] line 349 dereference failure: pointer outside object bounds in *u: SUCCESS
+[func_pointer_009_func_001.pointer_dereference.5] line 349 dereference failure: pointer outside dynamic object bounds in *u: SUCCESS
+[func_pointer_009_func_001.pointer_dereference.3] line 349 dereference failure: deallocated dynamic object in *u: SUCCESS
+[func_pointer_009_func_001.pointer_dereference.2] line 349 dereference failure: pointer invalid in *u: SUCCESS
+[func_pointer_009_func_001.pointer_dereference.1] line 349 dereference failure: pointer NULL in *u: SUCCESS
+
+func_pointer.c function func_pointer_009
+[func_pointer_009.pointer_dereference.1] line 363 dereference failure: pointer outside object bounds in fptr: SUCCESS
+[func_pointer_009.pointer_dereference.2] line 363 invalid function pointer: SUCCESS
+[func_pointer_009.pointer_dereference.7] line 366 dereference failure: pointer outside dynamic object bounds in *p: SUCCESS
+[func_pointer_009.pointer_dereference.9] line 366 dereference failure: invalid integer address in *p: SUCCESS
+[func_pointer_009.pointer_dereference.8] line 366 dereference failure: pointer outside object bounds in *p: SUCCESS
+[func_pointer_009.pointer_dereference.6] line 366 dereference failure: dead object in *p: SUCCESS
+[func_pointer_009.pointer_dereference.3] line 366 dereference failure: pointer NULL in *p: SUCCESS
+[func_pointer_009.pointer_dereference.4] line 366 dereference failure: pointer invalid in *p: SUCCESS
+[func_pointer_009.pointer_dereference.5] line 366 dereference failure: deallocated dynamic object in *p: SUCCESS
+[func_pointer_009.precondition_instance.1] line 367 free argument must be dynamic object: SUCCESS
+[func_pointer_009.precondition_instance.2] line 367 free argument has offset zero: SUCCESS
+[func_pointer_009.precondition_instance.3] line 367 double free: SUCCESS
+[func_pointer_009.precondition_instance.4] line 367 free called for new[] object: SUCCESS
+
+func_pointer.c function func_pointer_010
+[func_pointer_010.pointer_dereference.1] line 390 dereference failure: pointer outside object bounds in func1: SUCCESS
+[func_pointer_010.pointer_dereference.2] line 390 invalid function pointer: SUCCESS
+
+func_pointer.c function func_pointer_011_func_001
+[func_pointer_011_func_001.pointer_dereference.13] line 413 dereference failure: pointer outside object bounds in str1[(signed long int)j]: SUCCESS
+[func_pointer_011_func_001.pointer_dereference.14] line 413 dereference failure: invalid integer address in str1[(signed long int)j]: SUCCESS
+[func_pointer_011_func_001.pointer_dereference.12] line 413 dereference failure: pointer outside dynamic object bounds in str1[(signed long int)j]: SUCCESS
+[func_pointer_011_func_001.pointer_dereference.11] line 413 dereference failure: dead object in str1[(signed long int)j]: SUCCESS
+[func_pointer_011_func_001.pointer_dereference.10] line 413 dereference failure: deallocated dynamic object in str1[(signed long int)j]: SUCCESS
+[func_pointer_011_func_001.pointer_dereference.9] line 413 dereference failure: pointer invalid in str1[(signed long int)j]: SUCCESS
+[func_pointer_011_func_001.pointer_dereference.8] line 413 dereference failure: pointer NULL in str1[(signed long int)j]: SUCCESS
+[func_pointer_011_func_001.pointer_dereference.6] line 413 dereference failure: pointer outside object bounds in str_rev[(signed long int)j]: SUCCESS
+[func_pointer_011_func_001.pointer_dereference.5] line 413 dereference failure: pointer outside dynamic object bounds in str_rev[(signed long int)j]: SUCCESS
+[func_pointer_011_func_001.pointer_dereference.4] line 413 dereference failure: dead object in str_rev[(signed long int)j]: SUCCESS
+[func_pointer_011_func_001.pointer_dereference.3] line 413 dereference failure: deallocated dynamic object in str_rev[(signed long int)j]: SUCCESS
+[func_pointer_011_func_001.pointer_dereference.2] line 413 dereference failure: pointer invalid in str_rev[(signed long int)j]: SUCCESS
+[func_pointer_011_func_001.pointer_dereference.1] line 413 dereference failure: pointer NULL in str_rev[(signed long int)j]: SUCCESS
+[func_pointer_011_func_001.pointer_dereference.7] line 413 dereference failure: invalid integer address in str_rev[(signed long int)j]: SUCCESS
+[func_pointer_011_func_001.pointer_dereference.20] line 415 dereference failure: pointer outside object bounds in str_rev[(signed long int)j]: SUCCESS
+[func_pointer_011_func_001.pointer_dereference.21] line 415 dereference failure: invalid integer address in str_rev[(signed long int)j]: SUCCESS
+[func_pointer_011_func_001.pointer_dereference.19] line 415 dereference failure: pointer outside dynamic object bounds in str_rev[(signed long int)j]: SUCCESS
+[func_pointer_011_func_001.pointer_dereference.18] line 415 dereference failure: dead object in str_rev[(signed long int)j]: SUCCESS
+[func_pointer_011_func_001.pointer_dereference.17] line 415 dereference failure: deallocated dynamic object in str_rev[(signed long int)j]: SUCCESS
+[func_pointer_011_func_001.pointer_dereference.16] line 415 dereference failure: pointer invalid in str_rev[(signed long int)j]: SUCCESS
+[func_pointer_011_func_001.pointer_dereference.15] line 415 dereference failure: pointer NULL in str_rev[(signed long int)j]: SUCCESS
+
+func_pointer.c function func_pointer_011
+[func_pointer_011.pointer_dereference.1] line 441 dereference failure: pointer outside object bounds in fptr2: SUCCESS
+[func_pointer_011.pointer_dereference.2] line 441 invalid function pointer: SUCCESS
+
+func_pointer.c function func_pointer_012_func_001
+[func_pointer_012_func_001.pointer_dereference.1] line 468 dereference failure: pointer NULL in p[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_012_func_001.pointer_dereference.2] line 468 dereference failure: deallocated dynamic object in p[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_012_func_001.pointer_dereference.3] line 468 dereference failure: dead object in p[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_012_func_001.pointer_dereference.4] line 468 dereference failure: pointer outside dynamic object bounds in p[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_012_func_001.pointer_dereference.5] line 468 dereference failure: pointer outside object bounds in p[(signed long int)i][(signed long int)j]: SUCCESS
+[func_pointer_012_func_001.pointer_dereference.6] line 468 dereference failure: invalid integer address in p[(signed long int)i][(signed long int)j]: SUCCESS
+
+func_pointer.c function func_pointer_012
+[func_pointer_012.pointer_dereference.1] line 480 dereference failure: pointer outside object bounds in func: SUCCESS
+[func_pointer_012.pointer_dereference.2] line 480 invalid function pointer: SUCCESS
+[func_pointer_012.precondition_instance.4] line 481 free called for new[] object: SUCCESS
+[func_pointer_012.precondition_instance.1] line 481 free argument must be dynamic object: SUCCESS
+[func_pointer_012.precondition_instance.2] line 481 free argument has offset zero: SUCCESS
+[func_pointer_012.precondition_instance.3] line 481 double free: SUCCESS
+
+func_pointer.c function func_pointer_013_func_002
+[func_pointer_013_func_002.pointer_dereference.2] line 512 invalid function pointer: SUCCESS
+[func_pointer_013_func_002.pointer_dereference.1] line 512 dereference failure: pointer outside object bounds in func_pointer_013_func_002$$1$$2$$func_gbl: SUCCESS
+[func_pointer_013_func_002.pointer_dereference.4] line 515 dereference failure: pointer outside object bounds in ptr[(signed long int)1]: SUCCESS
+[func_pointer_013_func_002.pointer_dereference.3] line 515 dereference failure: dead object in ptr[(signed long int)1]: SUCCESS
+
+func_pointer.c function func_pointer_013
+[func_pointer_013.pointer_dereference.1] line 525 dereference failure: pointer outside object bounds in func_pointer_013$$1$$func_gbl: SUCCESS
+[func_pointer_013.pointer_dereference.2] line 525 invalid function pointer: SUCCESS
+
+func_pointer.c function func_pointer_014_func_002
+[func_pointer_014_func_002.pointer_dereference.6] line 564 dereference failure: pointer outside object bounds in func_gbl: SUCCESS
+[func_pointer_014_func_002.pointer_dereference.8] line 564 invalid function pointer: SUCCESS
+[func_pointer_014_func_002.pointer_dereference.7] line 564 dereference failure: invalid integer address in func_gbl: SUCCESS
+[func_pointer_014_func_002.pointer_dereference.5] line 564 dereference failure: pointer outside dynamic object bounds in func_gbl: SUCCESS
+[func_pointer_014_func_002.pointer_dereference.4] line 564 dereference failure: dead object in func_gbl: SUCCESS
+[func_pointer_014_func_002.pointer_dereference.3] line 564 dereference failure: deallocated dynamic object in func_gbl: SUCCESS
+[func_pointer_014_func_002.pointer_dereference.2] line 564 dereference failure: pointer invalid in func_gbl: SUCCESS
+[func_pointer_014_func_002.pointer_dereference.1] line 564 dereference failure: pointer NULL in func_gbl: SUCCESS
+
+func_pointer.c function func_pointer_014
+[func_pointer_014.pointer_dereference.1] line 574 dereference failure: pointer outside object bounds in fptr: SUCCESS
+[func_pointer_014.pointer_dereference.2] line 574 invalid function pointer: SUCCESS
+
+func_pointer.c function func_pointer_015_func_001
+[func_pointer_015_func_001.pointer_dereference.7] line 588 dereference failure: invalid integer address in *((signed int *)(char *)((char *)st + (signed long int)40ul)): SUCCESS
+[func_pointer_015_func_001.pointer_dereference.6] line 588 dereference failure: pointer outside object bounds in *((signed int *)(char *)((char *)st + (signed long int)40ul)): SUCCESS
+[func_pointer_015_func_001.pointer_dereference.5] line 588 dereference failure: pointer outside dynamic object bounds in *((signed int *)(char *)((char *)st + (signed long int)40ul)): SUCCESS
+[func_pointer_015_func_001.pointer_dereference.4] line 588 dereference failure: dead object in *((signed int *)(char *)((char *)st + (signed long int)40ul)): SUCCESS
+[func_pointer_015_func_001.pointer_dereference.2] line 588 dereference failure: pointer invalid in *((signed int *)(char *)((char *)st + (signed long int)40ul)): SUCCESS
+[func_pointer_015_func_001.pointer_dereference.1] line 588 dereference failure: pointer NULL in *((signed int *)(char *)((char *)st + (signed long int)40ul)): SUCCESS
+[func_pointer_015_func_001.pointer_dereference.3] line 588 dereference failure: deallocated dynamic object in *((signed int *)(char *)((char *)st + (signed long int)40ul)): SUCCESS
+
+func_pointer.c function func_pointer_015_func_002
+[func_pointer_015_func_002.pointer_dereference.7] line 598 dereference failure: invalid integer address in *((signed int (*)[10l])(char *)((char *)st1 + (signed long int)0ul)): SUCCESS
+[func_pointer_015_func_002.array_bounds.3] line 598 array.arr upper bound in st1->arr[(signed long int)i]: SUCCESS
+[func_pointer_015_func_002.array_bounds.2] line 598 array.arr dynamic object upper bound in st1->arr[(signed long int)i]: SUCCESS
+[func_pointer_015_func_002.array_bounds.1] line 598 array.arr lower bound in st1->arr[(signed long int)i]: SUCCESS
+[func_pointer_015_func_002.pointer_dereference.6] line 598 dereference failure: pointer outside object bounds in *((signed int (*)[10l])(char *)((char *)st1 + (signed long int)0ul)): SUCCESS
+[func_pointer_015_func_002.pointer_dereference.5] line 598 dereference failure: pointer outside dynamic object bounds in *((signed int (*)[10l])(char *)((char *)st1 + (signed long int)0ul)): SUCCESS
+[func_pointer_015_func_002.pointer_dereference.4] line 598 dereference failure: dead object in *((signed int (*)[10l])(char *)((char *)st1 + (signed long int)0ul)): SUCCESS
+[func_pointer_015_func_002.pointer_dereference.3] line 598 dereference failure: deallocated dynamic object in *((signed int (*)[10l])(char *)((char *)st1 + (signed long int)0ul)): SUCCESS
+[func_pointer_015_func_002.pointer_dereference.2] line 598 dereference failure: pointer invalid in *((signed int (*)[10l])(char *)((char *)st1 + (signed long int)0ul)): SUCCESS
+[func_pointer_015_func_002.pointer_dereference.1] line 598 dereference failure: pointer NULL in *((signed int (*)[10l])(char *)((char *)st1 + (signed long int)0ul)): SUCCESS
+[func_pointer_015_func_002.array_bounds.6] line 599 array.arr upper bound in st1->arr[(signed long int)i]: SUCCESS
+[func_pointer_015_func_002.array_bounds.5] line 599 array.arr dynamic object upper bound in st1->arr[(signed long int)i]: SUCCESS
+[func_pointer_015_func_002.array_bounds.4] line 599 array.arr lower bound in st1->arr[(signed long int)i]: SUCCESS
+[func_pointer_015_func_002.pointer_dereference.14] line 599 dereference failure: invalid integer address in *((signed int (*)[10l])(char *)((char *)st1 + (signed long int)0ul)): SUCCESS
+[func_pointer_015_func_002.pointer_dereference.13] line 599 dereference failure: pointer outside object bounds in *((signed int (*)[10l])(char *)((char *)st1 + (signed long int)0ul)): SUCCESS
+[func_pointer_015_func_002.pointer_dereference.11] line 599 dereference failure: dead object in *((signed int (*)[10l])(char *)((char *)st1 + (signed long int)0ul)): SUCCESS
+[func_pointer_015_func_002.pointer_dereference.10] line 599 dereference failure: deallocated dynamic object in *((signed int (*)[10l])(char *)((char *)st1 + (signed long int)0ul)): SUCCESS
+[func_pointer_015_func_002.pointer_dereference.9] line 599 dereference failure: pointer invalid in *((signed int (*)[10l])(char *)((char *)st1 + (signed long int)0ul)): SUCCESS
+[func_pointer_015_func_002.pointer_dereference.8] line 599 dereference failure: pointer NULL in *((signed int (*)[10l])(char *)((char *)st1 + (signed long int)0ul)): SUCCESS
+[func_pointer_015_func_002.pointer_dereference.12] line 599 dereference failure: pointer outside dynamic object bounds in *((signed int (*)[10l])(char *)((char *)st1 + (signed long int)0ul)): SUCCESS
+
+func_pointer.c function func_pointer_015_func_003
+[func_pointer_015_func_003.pointer_dereference.5] line 605 dereference failure: pointer outside dynamic object bounds in *((signed int *)(char *)((char *)st + (signed long int)44ul)): SUCCESS
+[func_pointer_015_func_003.pointer_dereference.10] line 605 dereference failure: invalid integer address in *((signed int *)(char *)((char *)st + (signed long int)48ul)): SUCCESS
+[func_pointer_015_func_003.pointer_dereference.9] line 605 dereference failure: pointer outside object bounds in *((signed int *)(char *)((char *)st + (signed long int)48ul)): SUCCESS
+[func_pointer_015_func_003.pointer_dereference.8] line 605 dereference failure: pointer outside dynamic object bounds in *((signed int *)(char *)((char *)st + (signed long int)48ul)): SUCCESS
+[func_pointer_015_func_003.pointer_dereference.7] line 605 dereference failure: invalid integer address in *((signed int *)(char *)((char *)st + (signed long int)44ul)): SUCCESS
+[func_pointer_015_func_003.pointer_dereference.6] line 605 dereference failure: pointer outside object bounds in *((signed int *)(char *)((char *)st + (signed long int)44ul)): SUCCESS
+[func_pointer_015_func_003.pointer_dereference.4] line 605 dereference failure: dead object in *((signed int *)(char *)((char *)st + (signed long int)44ul)): SUCCESS
+[func_pointer_015_func_003.pointer_dereference.3] line 605 dereference failure: deallocated dynamic object in *((signed int *)(char *)((char *)st + (signed long int)44ul)): SUCCESS
+[func_pointer_015_func_003.pointer_dereference.2] line 605 dereference failure: pointer invalid in *((signed int *)(char *)((char *)st + (signed long int)44ul)): SUCCESS
+[func_pointer_015_func_003.pointer_dereference.1] line 605 dereference failure: pointer NULL in *((signed int *)(char *)((char *)st + (signed long int)44ul)): SUCCESS
+
+func_pointer.c function func_pointer_015_func_004
+[func_pointer_015_func_004.pointer_dereference.6] line 613 dereference failure: pointer outside object bounds in fptr1_gbl: SUCCESS
+[func_pointer_015_func_004.pointer_dereference.8] line 613 invalid function pointer: SUCCESS
+[func_pointer_015_func_004.pointer_dereference.7] line 613 dereference failure: invalid integer address in fptr1_gbl: SUCCESS
+[func_pointer_015_func_004.pointer_dereference.5] line 613 dereference failure: pointer outside dynamic object bounds in fptr1_gbl: SUCCESS
+[func_pointer_015_func_004.pointer_dereference.3] line 613 dereference failure: deallocated dynamic object in fptr1_gbl: SUCCESS
+[func_pointer_015_func_004.pointer_dereference.2] line 613 dereference failure: pointer invalid in fptr1_gbl: SUCCESS
+[func_pointer_015_func_004.pointer_dereference.1] line 613 dereference failure: pointer NULL in fptr1_gbl: SUCCESS
+[func_pointer_015_func_004.pointer_dereference.4] line 613 dereference failure: dead object in fptr1_gbl: SUCCESS
+[func_pointer_015_func_004.pointer_dereference.16] line 618 invalid function pointer: SUCCESS
+[func_pointer_015_func_004.pointer_dereference.15] line 618 dereference failure: invalid integer address in fptr2_gbl: SUCCESS
+[func_pointer_015_func_004.pointer_dereference.14] line 618 dereference failure: pointer outside object bounds in fptr2_gbl: SUCCESS
+[func_pointer_015_func_004.pointer_dereference.13] line 618 dereference failure: pointer outside dynamic object bounds in fptr2_gbl: SUCCESS
+[func_pointer_015_func_004.pointer_dereference.12] line 618 dereference failure: dead object in fptr2_gbl: SUCCESS
+[func_pointer_015_func_004.pointer_dereference.11] line 618 dereference failure: deallocated dynamic object in fptr2_gbl: SUCCESS
+[func_pointer_015_func_004.pointer_dereference.10] line 618 dereference failure: pointer invalid in fptr2_gbl: SUCCESS
+[func_pointer_015_func_004.pointer_dereference.9] line 618 dereference failure: pointer NULL in fptr2_gbl: SUCCESS
+
+func_pointer.c function func_pointer_015
+[func_pointer_015.pointer_dereference.1] line 629 dereference failure: pointer NULL in fptr_gbl: SUCCESS
+[func_pointer_015.pointer_dereference.2] line 629 dereference failure: pointer invalid in fptr_gbl: SUCCESS
+[func_pointer_015.pointer_dereference.3] line 629 dereference failure: deallocated dynamic object in fptr_gbl: SUCCESS
+[func_pointer_015.pointer_dereference.4] line 629 dereference failure: dead object in fptr_gbl: SUCCESS
+[func_pointer_015.pointer_dereference.5] line 629 dereference failure: pointer outside dynamic object bounds in fptr_gbl: SUCCESS
+[func_pointer_015.pointer_dereference.6] line 629 dereference failure: pointer outside object bounds in fptr_gbl: SUCCESS
+[func_pointer_015.pointer_dereference.7] line 629 dereference failure: invalid integer address in fptr_gbl: SUCCESS
+[func_pointer_015.pointer_dereference.8] line 629 invalid function pointer: SUCCESS
+[func_pointer_015.pointer_dereference.9] line 633 dereference failure: pointer outside object bounds in fptr3: SUCCESS
+[func_pointer_015.pointer_dereference.10] line 633 invalid function pointer: SUCCESS
+
+** 0 of 335 failed (1 iteration)
+VERIFICATION SUCCESSFUL

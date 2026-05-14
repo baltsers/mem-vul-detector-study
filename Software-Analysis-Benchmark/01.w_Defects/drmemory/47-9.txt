@@ -1,0 +1,70 @@
+~~Dr.M~~ Dr. Memory version 2.1.0
+~~Dr.M~~ 
+~~Dr.M~~ Error #1: UNINITIALIZED READ: reading 1 byte(s)
+~~Dr.M~~ # 0 libc.so.6!?                  +0x0      (0xf6e351c6 <libc.so.6+0x991c6>)
+~~Dr.M~~ # 1 libc.so.6!__strcpy_chk       +0x19     (0xf6ea343a <libc.so.6+0x10743a>)
+~~Dr.M~~ # 2 uninit_var_main               [/usr/include/bits/string_fortified.h:90]
+~~Dr.M~~ # 3 main                          [main.c:302]
+~~Dr.M~~ 
+~~Dr.M~~ Error #2: UNINITIALIZED READ: reading register eflags
+~~Dr.M~~ # 0 libc.so.6!?                  +0x0      (0xf6e351df <libc.so.6+0x991df>)
+~~Dr.M~~ # 1 libc.so.6!__strcpy_chk       +0x19     (0xf6ea343a <libc.so.6+0x10743a>)
+~~Dr.M~~ # 2 uninit_var_main               [/usr/include/bits/string_fortified.h:90]
+~~Dr.M~~ # 3 main                          [main.c:302]
+~~Dr.M~~ 
+~~Dr.M~~ Error #3: UNINITIALIZED READ: reading register eflags
+~~Dr.M~~ # 0 libc.so.6!?                  +0x0      (0xf6e351e9 <libc.so.6+0x991e9>)
+~~Dr.M~~ # 1 libc.so.6!__strcpy_chk       +0x19     (0xf6ea343a <libc.so.6+0x10743a>)
+~~Dr.M~~ # 2 uninit_var_main               [/usr/include/bits/string_fortified.h:90]
+~~Dr.M~~ # 3 main                          [main.c:302]
+~~Dr.M~~ 
+~~Dr.M~~ Error #4: UNINITIALIZED READ: reading register eflags
+~~Dr.M~~ # 0 libc.so.6!?                  +0x0      (0xf6e351f9 <libc.so.6+0x991f9>)
+~~Dr.M~~ # 1 libc.so.6!__strcpy_chk       +0x19     (0xf6ea343a <libc.so.6+0x10743a>)
+~~Dr.M~~ # 2 uninit_var_main               [/usr/include/bits/string_fortified.h:90]
+~~Dr.M~~ # 3 main                          [main.c:302]
+~~Dr.M~~ 
+~~Dr.M~~ Error #5: UNINITIALIZED READ: reading register eflags
+~~Dr.M~~ # 0 libc.so.6!?                  +0x0      (0xf6e35203 <libc.so.6+0x99203>)
+~~Dr.M~~ # 1 libc.so.6!__strcpy_chk       +0x19     (0xf6ea343a <libc.so.6+0x10743a>)
+~~Dr.M~~ # 2 uninit_var_main               [/usr/include/bits/string_fortified.h:90]
+~~Dr.M~~ # 3 main                          [main.c:302]
+~~Dr.M~~ 
+~~Dr.M~~ Error #6: UNINITIALIZED READ: reading register eflags
+~~Dr.M~~ # 0 libc.so.6!?                  +0x0      (0xf6e35213 <libc.so.6+0x99213>)
+~~Dr.M~~ # 1 libc.so.6!__strcpy_chk       +0x19     (0xf6ea343a <libc.so.6+0x10743a>)
+~~Dr.M~~ # 2 uninit_var_main               [/usr/include/bits/string_fortified.h:90]
+~~Dr.M~~ # 3 main                          [main.c:302]
+~~Dr.M~~ 
+~~Dr.M~~ Error #7: UNINITIALIZED READ: reading register eflags
+~~Dr.M~~ # 0 libc.so.6!?                  +0x0      (0xf6e3521d <libc.so.6+0x9921d>)
+~~Dr.M~~ # 1 libc.so.6!__strcpy_chk       +0x19     (0xf6ea343a <libc.so.6+0x10743a>)
+~~Dr.M~~ # 2 uninit_var_main               [/usr/include/bits/string_fortified.h:90]
+~~Dr.M~~ # 3 main                          [main.c:302]
+~~Dr.M~~ 
+~~Dr.M~~ Error #8: UNINITIALIZED READ: reading register eflags
+~~Dr.M~~ # 0 libc.so.6!?                  +0x0      (0xf6e3522d <libc.so.6+0x9922d>)
+~~Dr.M~~ # 1 libc.so.6!__strcpy_chk       +0x19     (0xf6ea343a <libc.so.6+0x10743a>)
+~~Dr.M~~ # 2 uninit_var_main               [/usr/include/bits/string_fortified.h:90]
+~~Dr.M~~ # 3 main                          [main.c:302]
+~~Dr.M~~ 
+~~Dr.M~~ Error #9: UNINITIALIZED READ: reading register cl
+~~Dr.M~~ # 0 libc.so.6!?                  +0x0      (0xf6e35242 <libc.so.6+0x99242>)
+~~Dr.M~~ # 1 libc.so.6!__strcpy_chk       +0x19     (0xf6ea343a <libc.so.6+0x10743a>)
+~~Dr.M~~ # 2 uninit_var_main               [/usr/include/bits/string_fortified.h:90]
+~~Dr.M~~ # 3 main                          [main.c:302]
+~~Dr.M~~ 
+~~Dr.M~~ Error #10: UNINITIALIZED READ: reading register ch
+~~Dr.M~~ # 0 libc.so.6!?                  +0x0      (0xf6e35248 <libc.so.6+0x99248>)
+~~Dr.M~~ # 1 libc.so.6!__strcpy_chk       +0x19     (0xf6ea343a <libc.so.6+0x10743a>)
+~~Dr.M~~ # 2 uninit_var_main               [/usr/include/bits/string_fortified.h:90]
+~~Dr.M~~ # 3 main                          [main.c:302]
+~~Dr.M~~ 
+~~Dr.M~~ ERRORS FOUND:
+~~Dr.M~~       0 unique,     0 total unaddressable access(es)
+~~Dr.M~~      10 unique,    11 total uninitialized access(es)
+~~Dr.M~~       0 unique,     0 total invalid heap argument(s)
+~~Dr.M~~       0 unique,     0 total warning(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of leak(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of possible leak(s)
+~~Dr.M~~ Details: /home/ynong/Download/DrMemory-Linux-2.1.0-1/drmemory/logs/DrMemory-01_w_Defects.52656.000/results.txt

@@ -1,0 +1,404 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+dead_lock.c: (in function dead_lock_001_tsk_001)
+dead_lock.c:36:2: Return value (type int) ignored: pthread_mutex_lo...
+  Result returned by function call is not used. If this is intended, can cast
+  result to (void) to eliminate message. (Use -retvalint to inhibit warning)
+dead_lock.c:43:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:48:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:52:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:54:9: Null storage returned as non-null: NULL
+  Function returns a possibly null pointer, but is not declared using
+  /*@null@*/ annotation of result.  If function may return NULL, add /*@null@*/
+  annotation to the return value declaration. (Use -nullret to inhibit warning)
+dead_lock.c:32:36: Parameter pram not used
+  A function parameter is not used in the body of the function. If the argument
+  is needed for type compatibility or future plans, use /*@unused@*/ in the
+  argument declaration. (Use -paramuse to inhibit warning)
+dead_lock.c: (in function dead_lock_001_tsk_002)
+dead_lock.c:61:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:67:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:71:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:75:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:77:9: Null storage returned as non-null: NULL
+dead_lock.c:57:36: Parameter pram not used
+dead_lock.c: (in function dead_lock_001)
+dead_lock.c:85:48: Null storage passed as non-null param:
+                      pthread_mutex_init (..., NULL)
+  A possibly null pointer is passed as a parameter corresponding to a formal
+  parameter with no /*@null@*/ annotation.  If NULL may be used for this
+  parameter, add a /*@null@*/ annotation to the function parameter declaration.
+  (Use -nullpass to inhibit warning)
+dead_lock.c:85:2: Return value (type int) ignored: pthread_mutex_in...
+dead_lock.c:86:48: Null storage passed as non-null param:
+                      pthread_mutex_init (..., NULL)
+dead_lock.c:86:2: Return value (type int) ignored: pthread_mutex_in...
+dead_lock.c:88:17: Passed storage &tid1 not completely defined:
+                      pthread_create (&tid1, ...)
+  Storage derivable from a parameter, return value or global is not defined.
+  Use /*@out@*/ to denote passed or returned storage which need not be defined.
+  (Use -compdef to inhibit warning)
+dead_lock.c:88:24: Null storage passed as non-null param:
+                      pthread_create (..., NULL, ...)
+dead_lock.c:88:53: Null storage passed as non-null param:
+                      pthread_create (..., NULL)
+dead_lock.c:88:2: Return value (type int) ignored: pthread_create(&...
+dead_lock.c:89:17: Passed storage &tid2 not completely defined:
+                      pthread_create (&tid2, ...)
+dead_lock.c:89:24: Null storage passed as non-null param:
+                      pthread_create (..., NULL, ...)
+dead_lock.c:89:53: Null storage passed as non-null param:
+                      pthread_create (..., NULL)
+dead_lock.c:89:2: Return value (type int) ignored: pthread_create(&...
+dead_lock.c:91:21: Null storage passed as non-null param:
+                      pthread_join (..., NULL)
+dead_lock.c:91:2: Return value (type int) ignored: pthread_join(tid...
+dead_lock.c:92:21: Null storage passed as non-null param:
+                      pthread_join (..., NULL)
+dead_lock.c:92:2: Return value (type int) ignored: pthread_join(tid...
+dead_lock.c:94:2: Return value (type int) ignored: pthread_mutex_de...
+dead_lock.c:95:2: Return value (type int) ignored: pthread_mutex_de...
+dead_lock.c: (in function dead_lock_002_tsk_001)
+dead_lock.c:147:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:153:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:157:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:161:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:163:9: Null storage returned as non-null: NULL
+dead_lock.c:143:36: Parameter pram not used
+dead_lock.c: (in function dead_lock_002_tsk_002)
+dead_lock.c:170:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:176:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:180:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:184:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:186:9: Null storage returned as non-null: NULL
+dead_lock.c:166:36: Parameter pram not used
+dead_lock.c: (in function dead_lock_002_tsk_003)
+dead_lock.c:193:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:199:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:203:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:207:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:209:9: Null storage returned as non-null: NULL
+dead_lock.c:189:36: Parameter pram not used
+dead_lock.c: (in function dead_lock_002)
+dead_lock.c:218:48: Null storage passed as non-null param:
+                       pthread_mutex_init (..., NULL)
+dead_lock.c:218:2: Return value (type int) ignored: pthread_mutex_in...
+dead_lock.c:219:48: Null storage passed as non-null param:
+                       pthread_mutex_init (..., NULL)
+dead_lock.c:219:2: Return value (type int) ignored: pthread_mutex_in...
+dead_lock.c:220:48: Null storage passed as non-null param:
+                       pthread_mutex_init (..., NULL)
+dead_lock.c:220:2: Return value (type int) ignored: pthread_mutex_in...
+dead_lock.c:222:17: Passed storage &tid1 not completely defined:
+                       pthread_create (&tid1, ...)
+dead_lock.c:222:24: Null storage passed as non-null param:
+                       pthread_create (..., NULL, ...)
+dead_lock.c:222:53: Null storage passed as non-null param:
+                       pthread_create (..., NULL)
+dead_lock.c:222:2: Return value (type int) ignored: pthread_create(&...
+dead_lock.c:223:17: Passed storage &tid2 not completely defined:
+                       pthread_create (&tid2, ...)
+dead_lock.c:223:24: Null storage passed as non-null param:
+                       pthread_create (..., NULL, ...)
+dead_lock.c:223:53: Null storage passed as non-null param:
+                       pthread_create (..., NULL)
+dead_lock.c:223:2: Return value (type int) ignored: pthread_create(&...
+dead_lock.c:224:17: Passed storage &tid3 not completely defined:
+                       pthread_create (&tid3, ...)
+dead_lock.c:224:24: Null storage passed as non-null param:
+                       pthread_create (..., NULL, ...)
+dead_lock.c:224:53: Null storage passed as non-null param:
+                       pthread_create (..., NULL)
+dead_lock.c:224:2: Return value (type int) ignored: pthread_create(&...
+dead_lock.c:226:21: Null storage passed as non-null param:
+                       pthread_join (..., NULL)
+dead_lock.c:226:2: Return value (type int) ignored: pthread_join(tid...
+dead_lock.c:227:21: Null storage passed as non-null param:
+                       pthread_join (..., NULL)
+dead_lock.c:227:2: Return value (type int) ignored: pthread_join(tid...
+dead_lock.c:228:21: Null storage passed as non-null param:
+                       pthread_join (..., NULL)
+dead_lock.c:228:2: Return value (type int) ignored: pthread_join(tid...
+dead_lock.c:230:2: Return value (type int) ignored: pthread_mutex_de...
+dead_lock.c:231:2: Return value (type int) ignored: pthread_mutex_de...
+dead_lock.c:232:2: Return value (type int) ignored: pthread_mutex_de...
+dead_lock.c: (in function dead_lock_003_tsk_001)
+dead_lock.c:297:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:305:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:313:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:319:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:325:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:331:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:335:9: Null storage returned as non-null: NULL
+dead_lock.c:293:36: Parameter pram not used
+dead_lock.c: (in function dead_lock_003_tsk_002)
+dead_lock.c:342:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:350:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:358:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:364:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:370:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:376:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:380:9: Null storage returned as non-null: NULL
+dead_lock.c:338:36: Parameter pram not used
+dead_lock.c: (in function dead_lock_003)
+dead_lock.c:388:47: Null storage passed as non-null param:
+                       pthread_mutex_init (..., NULL)
+dead_lock.c:388:2: Return value (type int) ignored: pthread_mutex_in...
+dead_lock.c:389:47: Null storage passed as non-null param:
+                       pthread_mutex_init (..., NULL)
+dead_lock.c:389:2: Return value (type int) ignored: pthread_mutex_in...
+dead_lock.c:390:47: Null storage passed as non-null param:
+                       pthread_mutex_init (..., NULL)
+dead_lock.c:390:2: Return value (type int) ignored: pthread_mutex_in...
+dead_lock.c:392:17: Passed storage &tid1 not completely defined:
+                       pthread_create (&tid1, ...)
+dead_lock.c:392:24: Null storage passed as non-null param:
+                       pthread_create (..., NULL, ...)
+dead_lock.c:392:53: Null storage passed as non-null param:
+                       pthread_create (..., NULL)
+dead_lock.c:392:2: Return value (type int) ignored: pthread_create(&...
+dead_lock.c:393:17: Passed storage &tid2 not completely defined:
+                       pthread_create (&tid2, ...)
+dead_lock.c:393:24: Null storage passed as non-null param:
+                       pthread_create (..., NULL, ...)
+dead_lock.c:393:53: Null storage passed as non-null param:
+                       pthread_create (..., NULL)
+dead_lock.c:393:2: Return value (type int) ignored: pthread_create(&...
+dead_lock.c:395:21: Null storage passed as non-null param:
+                       pthread_join (..., NULL)
+dead_lock.c:395:2: Return value (type int) ignored: pthread_join(tid...
+dead_lock.c:396:21: Null storage passed as non-null param:
+                       pthread_join (..., NULL)
+dead_lock.c:396:2: Return value (type int) ignored: pthread_join(tid...
+dead_lock.c:398:2: Return value (type int) ignored: pthread_mutex_de...
+dead_lock.c:399:2: Return value (type int) ignored: pthread_mutex_de...
+dead_lock.c:400:2: Return value (type int) ignored: pthread_mutex_de...
+dead_lock.c: (in function dead_lock_004_tsk_001)
+dead_lock.c:454:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:462:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:470:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:476:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:482:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:488:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:492:9: Null storage returned as non-null: NULL
+dead_lock.c:450:36: Parameter pram not used
+dead_lock.c: (in function dead_lock_004_tsk_002)
+dead_lock.c:499:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:507:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:513:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:519:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:527:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:533:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:537:9: Null storage returned as non-null: NULL
+dead_lock.c:495:36: Parameter pram not used
+dead_lock.c: (in function dead_lock_004)
+dead_lock.c:545:47: Null storage passed as non-null param:
+                       pthread_mutex_init (..., NULL)
+dead_lock.c:545:2: Return value (type int) ignored: pthread_mutex_in...
+dead_lock.c:546:47: Null storage passed as non-null param:
+                       pthread_mutex_init (..., NULL)
+dead_lock.c:546:2: Return value (type int) ignored: pthread_mutex_in...
+dead_lock.c:547:47: Null storage passed as non-null param:
+                       pthread_mutex_init (..., NULL)
+dead_lock.c:547:2: Return value (type int) ignored: pthread_mutex_in...
+dead_lock.c:549:17: Passed storage &tid1 not completely defined:
+                       pthread_create (&tid1, ...)
+dead_lock.c:549:24: Null storage passed as non-null param:
+                       pthread_create (..., NULL, ...)
+dead_lock.c:549:53: Null storage passed as non-null param:
+                       pthread_create (..., NULL)
+dead_lock.c:549:2: Return value (type int) ignored: pthread_create(&...
+dead_lock.c:550:17: Passed storage &tid2 not completely defined:
+                       pthread_create (&tid2, ...)
+dead_lock.c:550:24: Null storage passed as non-null param:
+                       pthread_create (..., NULL, ...)
+dead_lock.c:550:53: Null storage passed as non-null param:
+                       pthread_create (..., NULL)
+dead_lock.c:550:2: Return value (type int) ignored: pthread_create(&...
+dead_lock.c:552:21: Null storage passed as non-null param:
+                       pthread_join (..., NULL)
+dead_lock.c:552:2: Return value (type int) ignored: pthread_join(tid...
+dead_lock.c:553:21: Null storage passed as non-null param:
+                       pthread_join (..., NULL)
+dead_lock.c:553:2: Return value (type int) ignored: pthread_join(tid...
+dead_lock.c:555:2: Return value (type int) ignored: pthread_mutex_de...
+dead_lock.c:556:2: Return value (type int) ignored: pthread_mutex_de...
+dead_lock.c:557:2: Return value (type int) ignored: pthread_mutex_de...
+dead_lock.c: (in function dead_lock_005_func_001)
+dead_lock.c:606:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:612:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c: (in function dead_lock_005_func_002)
+dead_lock.c:622:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:628:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c: (in function dead_lock_005_tsk_001)
+dead_lock.c:638:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:648:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:652:9: Null storage returned as non-null: NULL
+dead_lock.c:634:36: Parameter pram not used
+dead_lock.c: (in function dead_lock_005_tsk_002)
+dead_lock.c:659:2: Return value (type int) ignored: pthread_mutex_lo...
+dead_lock.c:669:2: Return value (type int) ignored: pthread_mutex_un...
+dead_lock.c:673:9: Null storage returned as non-null: NULL
+dead_lock.c:655:36: Parameter pram not used
+dead_lock.c: (in function dead_lock_005)
+dead_lock.c:681:47: Null storage passed as non-null param:
+                       pthread_mutex_init (..., NULL)
+dead_lock.c:681:2: Return value (type int) ignored: pthread_mutex_in...
+dead_lock.c:682:47: Null storage passed as non-null param:
+                       pthread_mutex_init (..., NULL)
+dead_lock.c:682:2: Return value (type int) ignored: pthread_mutex_in...
+dead_lock.c:684:17: Passed storage &tid1 not completely defined:
+                       pthread_create (&tid1, ...)
+dead_lock.c:684:24: Null storage passed as non-null param:
+                       pthread_create (..., NULL, ...)
+dead_lock.c:684:53: Null storage passed as non-null param:
+                       pthread_create (..., NULL)
+dead_lock.c:684:2: Return value (type int) ignored: pthread_create(&...
+dead_lock.c:685:17: Passed storage &tid2 not completely defined:
+                       pthread_create (&tid2, ...)
+dead_lock.c:685:24: Null storage passed as non-null param:
+                       pthread_create (..., NULL, ...)
+dead_lock.c:685:53: Null storage passed as non-null param:
+                       pthread_create (..., NULL)
+dead_lock.c:685:2: Return value (type int) ignored: pthread_create(&...
+dead_lock.c:687:21: Null storage passed as non-null param:
+                       pthread_join (..., NULL)
+dead_lock.c:687:2: Return value (type int) ignored: pthread_join(tid...
+dead_lock.c:688:21: Null storage passed as non-null param:
+                       pthread_join (..., NULL)
+dead_lock.c:688:2: Return value (type int) ignored: pthread_join(tid...
+dead_lock.c:690:2: Return value (type int) ignored: pthread_mutex_de...
+dead_lock.c:691:2: Return value (type int) ignored: pthread_mutex_de...
+dead_lock.c:20:17: Variable exported but not used outside dead_lock:
+                      dead_lock_001_glb_mutexA
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+dead_lock.c:21:17: Variable exported but not used outside dead_lock:
+                      dead_lock_001_glb_mutexB
+dead_lock.c:29:5: Variable exported but not used outside dead_lock:
+                     dead_lock_001_glb_dataA
+dead_lock.c:30:5: Variable exported but not used outside dead_lock:
+                     dead_lock_001_glb_dataB
+dead_lock.c:32:7: Function exported but not used outside dead_lock:
+                     dead_lock_001_tsk_001
+   dead_lock.c:55:1: Definition of dead_lock_001_tsk_001
+dead_lock.c:57:7: Function exported but not used outside dead_lock:
+                     dead_lock_001_tsk_002
+   dead_lock.c:78:1: Definition of dead_lock_001_tsk_002
+dead_lock.c:80:6: Function exported but not used outside dead_lock:
+                     dead_lock_001
+   dead_lock.c:96:1: Definition of dead_lock_001
+dead_lock.c:127:17: Variable exported but not used outside dead_lock:
+                       dead_lock_002_glb_mutexA
+dead_lock.c:128:17: Variable exported but not used outside dead_lock:
+                       dead_lock_002_glb_mutexB
+dead_lock.c:129:17: Variable exported but not used outside dead_lock:
+                       dead_lock_002_glb_mutexC
+dead_lock.c:139:5: Variable exported but not used outside dead_lock:
+                      dead_lock_002_glb_dataA
+dead_lock.c:140:5: Variable exported but not used outside dead_lock:
+                      dead_lock_002_glb_dataB
+dead_lock.c:141:5: Variable exported but not used outside dead_lock:
+                      dead_lock_002_glb_dataC
+dead_lock.c:143:7: Function exported but not used outside dead_lock:
+                      dead_lock_002_tsk_001
+   dead_lock.c:164:1: Definition of dead_lock_002_tsk_001
+dead_lock.c:166:7: Function exported but not used outside dead_lock:
+                      dead_lock_002_tsk_002
+   dead_lock.c:187:1: Definition of dead_lock_002_tsk_002
+dead_lock.c:189:7: Function exported but not used outside dead_lock:
+                      dead_lock_002_tsk_003
+   dead_lock.c:210:1: Definition of dead_lock_002_tsk_003
+dead_lock.c:212:6: Function exported but not used outside dead_lock:
+                      dead_lock_002
+   dead_lock.c:233:1: Definition of dead_lock_002
+dead_lock.c:274:17: Variable exported but not used outside dead_lock:
+                       dead_lock_003_glb_mutexA_
+dead_lock.c:275:17: Variable exported but not used outside dead_lock:
+                       dead_lock_003_glb_mutexB_
+dead_lock.c:276:17: Variable exported but not used outside dead_lock:
+                       dead_lock_003_glb_mutexC_
+dead_lock.c:277:18: Variable exported but not used outside dead_lock:
+                       dead_lock_003_glb_mutexA
+dead_lock.c:278:18: Variable exported but not used outside dead_lock:
+                       dead_lock_003_glb_mutexB
+dead_lock.c:279:18: Variable exported but not used outside dead_lock:
+                       dead_lock_003_glb_mutexC
+dead_lock.c:289:5: Variable exported but not used outside dead_lock:
+                      dead_lock_003_glb_dataA
+dead_lock.c:290:5: Variable exported but not used outside dead_lock:
+                      dead_lock_003_glb_dataB
+dead_lock.c:291:5: Variable exported but not used outside dead_lock:
+                      dead_lock_003_glb_dataC
+dead_lock.c:293:7: Function exported but not used outside dead_lock:
+                      dead_lock_003_tsk_001
+   dead_lock.c:336:1: Definition of dead_lock_003_tsk_001
+dead_lock.c:338:7: Function exported but not used outside dead_lock:
+                      dead_lock_003_tsk_002
+   dead_lock.c:381:1: Definition of dead_lock_003_tsk_002
+dead_lock.c:383:6: Function exported but not used outside dead_lock:
+                      dead_lock_003
+   dead_lock.c:401:1: Definition of dead_lock_003
+dead_lock.c:431:17: Variable exported but not used outside dead_lock:
+                       dead_lock_004_glb_mutexA_
+dead_lock.c:432:17: Variable exported but not used outside dead_lock:
+                       dead_lock_004_glb_mutexB_
+dead_lock.c:433:17: Variable exported but not used outside dead_lock:
+                       dead_lock_004_glb_mutexC_
+dead_lock.c:434:18: Variable exported but not used outside dead_lock:
+                       dead_lock_004_glb_mutexA
+dead_lock.c:435:18: Variable exported but not used outside dead_lock:
+                       dead_lock_004_glb_mutexB
+dead_lock.c:436:18: Variable exported but not used outside dead_lock:
+                       dead_lock_004_glb_mutexC
+dead_lock.c:446:5: Variable exported but not used outside dead_lock:
+                      dead_lock_004_glb_dataA
+dead_lock.c:447:5: Variable exported but not used outside dead_lock:
+                      dead_lock_004_glb_dataB
+dead_lock.c:448:5: Variable exported but not used outside dead_lock:
+                      dead_lock_004_glb_dataC
+dead_lock.c:450:7: Function exported but not used outside dead_lock:
+                      dead_lock_004_tsk_001
+   dead_lock.c:493:1: Definition of dead_lock_004_tsk_001
+dead_lock.c:495:7: Function exported but not used outside dead_lock:
+                      dead_lock_004_tsk_002
+   dead_lock.c:538:1: Definition of dead_lock_004_tsk_002
+dead_lock.c:540:6: Function exported but not used outside dead_lock:
+                      dead_lock_004
+   dead_lock.c:558:1: Definition of dead_lock_004
+dead_lock.c:588:17: Variable exported but not used outside dead_lock:
+                       dead_lock_005_glb_mutexA_
+dead_lock.c:589:17: Variable exported but not used outside dead_lock:
+                       dead_lock_005_glb_mutexB_
+dead_lock.c:590:18: Variable exported but not used outside dead_lock:
+                       dead_lock_005_glb_mutexA
+dead_lock.c:591:18: Variable exported but not used outside dead_lock:
+                       dead_lock_005_glb_mutexB
+dead_lock.c:599:5: Variable exported but not used outside dead_lock:
+                      dead_lock_005_glb_dataA
+dead_lock.c:600:5: Variable exported but not used outside dead_lock:
+                      dead_lock_005_glb_dataB
+dead_lock.c:602:6: Function exported but not used outside dead_lock:
+                      dead_lock_005_func_001
+   dead_lock.c:616:1: Definition of dead_lock_005_func_001
+dead_lock.c:618:6: Function exported but not used outside dead_lock:
+                      dead_lock_005_func_002
+   dead_lock.c:632:1: Definition of dead_lock_005_func_002
+dead_lock.c:634:7: Function exported but not used outside dead_lock:
+                      dead_lock_005_tsk_001
+   dead_lock.c:653:1: Definition of dead_lock_005_tsk_001
+dead_lock.c:655:7: Function exported but not used outside dead_lock:
+                      dead_lock_005_tsk_002
+   dead_lock.c:674:1: Definition of dead_lock_005_tsk_002
+dead_lock.c:676:6: Function exported but not used outside dead_lock:
+                      dead_lock_005
+   dead_lock.c:692:1: Definition of dead_lock_005
+

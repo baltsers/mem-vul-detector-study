@@ -1,0 +1,40 @@
+
+=================================================================
+==66724==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 25 byte(s) in 1 object(s) allocated from:
+    #0 0x4c6633 in malloc /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:146:3
+    #1 0x4ff45c in memory_leak_004 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_leak.c:94:23
+    #2 0x50065e in memory_leak_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_leak.c:556:3
+    #3 0x4f70a7 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:194:3
+    #4 0x7fa2a2a0bb96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+
+Direct leak of 25 byte(s) in 1 object(s) allocated from:
+    #0 0x4c6633 in malloc /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:146:3
+    #1 0x4ff486 in memory_leak_004 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_leak.c:94:23
+    #2 0x50065e in memory_leak_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_leak.c:556:3
+    #3 0x4f70a7 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:194:3
+    #4 0x7fa2a2a0bb96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+
+Direct leak of 25 byte(s) in 1 object(s) allocated from:
+    #0 0x4c6633 in malloc /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:146:3
+    #1 0x4ff4b0 in memory_leak_004 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_leak.c:94:23
+    #2 0x50065e in memory_leak_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_leak.c:556:3
+    #3 0x4f70a7 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:194:3
+    #4 0x7fa2a2a0bb96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+
+Direct leak of 25 byte(s) in 1 object(s) allocated from:
+    #0 0x4c6633 in malloc /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:146:3
+    #1 0x4ff4da in memory_leak_004 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_leak.c:94:23
+    #2 0x50065e in memory_leak_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_leak.c:556:3
+    #3 0x4f70a7 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:194:3
+    #4 0x7fa2a2a0bb96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+
+Direct leak of 25 byte(s) in 1 object(s) allocated from:
+    #0 0x4c6633 in malloc /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:146:3
+    #1 0x4ff432 in memory_leak_004 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_leak.c:94:23
+    #2 0x50065e in memory_leak_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_leak.c:556:3
+    #3 0x4f70a7 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:194:3
+    #4 0x7fa2a2a0bb96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+
+SUMMARY: AddressSanitizer: 125 byte(s) leaked in 5 allocation(s).

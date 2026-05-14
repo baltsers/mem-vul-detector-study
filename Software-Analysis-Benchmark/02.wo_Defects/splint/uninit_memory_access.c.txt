@@ -1,0 +1,122 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+uninit_memory_access.c: (in function uninit_memory_access_001)
+uninit_memory_access.c:26:19: Format argument 1 to printf (%ld) expects long
+                                 int gets unsigned long int: *ret
+  To ignore signs in type comparisons use +ignoresigns
+   uninit_memory_access.c:26:15: Corresponding format code
+uninit_memory_access.c: (in function uninit_memory_access_006)
+uninit_memory_access.c:128:39: Possibly null storage str1 passed as non-null
+    param: uninit_memory_access_006_func_001 (str1, ...)
+  A possibly null pointer is passed as a parameter corresponding to a formal
+  parameter with no /*@null@*/ annotation.  If NULL may be used for this
+  parameter, add a /*@null@*/ annotation to the function parameter declaration.
+  (Use -nullpass to inhibit warning)
+   uninit_memory_access.c:126:18: Storage str1 may become null
+uninit_memory_access.c:130:2: Fresh storage str1 not released before return
+  A memory leak has been detected. Storage allocated locally is not released
+  before the last reference to it is lost. (Use -mustfreefresh to inhibit
+  warning)
+   uninit_memory_access.c:126:51: Fresh storage str1 created
+uninit_memory_access.c: (in function uninit_memory_access_007)
+uninit_memory_access.c:177:36: Passed storage st contains 4 undefined fields:
+                                  arr, a, b, c
+  Storage derivable from a parameter, return value or global is not defined.
+  Use /*@out@*/ to denote passed or returned storage which need not be defined.
+  (Use -compdef to inhibit warning)
+uninit_memory_access.c: (in function uninit_memory_access_008_func_001)
+uninit_memory_access.c:200:9: Possibly null storage ret returned as non-null:
+                                 ret
+  Function returns a possibly null pointer, but is not declared using
+  /*@null@*/ annotation of result.  If function may return NULL, add /*@null@*/
+  annotation to the return value declaration. (Use -nullret to inhibit warning)
+   uninit_memory_access.c:194:40: Storage ret may become null
+uninit_memory_access.c:200:9: Returned storage *ret contains 2 undefined
+                                 fields: a, b
+uninit_memory_access.c: (in function uninit_memory_access_009_func_002)
+uninit_memory_access.c:235:3: Index of possibly null pointer
+    uninit_memory_access_009_doubleptr_gbl:
+    uninit_memory_access_009_doubleptr_gbl
+  A possibly null pointer is dereferenced.  Value is either the result of a
+  function which may return null (in which case, code should check it is not
+  null), or a global, parameter or structure field declared with the null
+  qualifier. (Use -nullderef to inhibit warning)
+   uninit_memory_access.c:231:41: Storage uninit_memory_access_009_doubleptr_gbl
+    may become null
+uninit_memory_access.c:241:4: Index of possibly null pointer
+    uninit_memory_access_009_doubleptr_gbl[]:
+    uninit_memory_access_009_doubleptr_gbl[i]
+   uninit_memory_access.c:235:45: Storage uninit_memory_access_009_doubleptr_gbl
+   [] may become null
+uninit_memory_access.c:244:2: Storage uninit_memory_access_009_doubleptr_gbl[]
+    reachable from global is fresh (should be unqualified)
+  Storage derivable from a parameter does not match the alias kind expected for
+  the formal parameter. (Use -compmempass to inhibit warning)
+   uninit_memory_access.c:235:3: Fresh storage uninit_memory_access_009_doublept
+   r_gbl[] created
+uninit_memory_access.c: (in function uninit_memory_access_009)
+uninit_memory_access.c:262:10: Unqualified storage uninit_memory_access_009_doub
+    leptr_gbl[i] passed as only param: free (uninit_memory_access_009_doubleptr_
+    gbl[i])
+  Unqualified storage is transferred in an inconsistent way. (Use
+  -unqualifiedtrans to inhibit warning)
+uninit_memory_access.c:265:11: Unqualified storage uninit_memory_access_009_doub
+    leptr_gbl passed as only param: free (uninit_memory_access_009_doubleptr_gbl
+    )
+   uninit_memory_access.c:231:2: Storage uninit_memory_access_009_doubleptr_gbl
+   created
+uninit_memory_access.c:268:2: Function returns with non-null global
+    uninit_memory_access_009_doubleptr_gbl referencing null storage
+  A global variable does not satisfy its annotations when control is
+  transferred. (Use -globstate to inhibit warning)
+   uninit_memory_access.c:266:47: Storage uninit_memory_access_009_doubleptr_gbl
+    becomes null
+uninit_memory_access.c: (in function uninit_memory_access_010_func_001)
+uninit_memory_access.c:296:12: Test expression for if not boolean, type int:
+    uninit_memory_access_010_s_001_arr_gbl->csr & 0x1
+  Test expression type is not boolean or int. (Use -predboolint to inhibit
+  warning)
+uninit_memory_access.c:302:2: Function returns with non-null global
+    uninit_memory_access_010_s_001_arr_gbl referencing null storage
+   uninit_memory_access.c:288:43: Storage uninit_memory_access_010_s_001_arr_gbl
+    may become null
+uninit_memory_access.c:286:49: Parameter devno not used
+  A function parameter is not used in the body of the function. If the argument
+  is needed for type compatibility or future plans, use /*@unused@*/ in the
+  argument declaration. (Use -paramuse to inhibit warning)
+uninit_memory_access.c: (in function uninit_memory_access_010)
+uninit_memory_access.c:310:11: Unqualified storage (void *)uninit_memory_access_
+    010_s_001_arr_gbl passed as only param:
+    free ((void *)uninit_memory_access_010_s_001_arr_gbl)
+   uninit_memory_access.c:288:2: Storage uninit_memory_access_010_s_001_arr_gbl
+   created
+uninit_memory_access.c:312:2: Function returns with global uninit_memory_access_
+                                 010_s_001_arr_gbl referencing released storage
+   uninit_memory_access.c:310:11: Storage uninit_memory_access_010_s_001_arr_gbl
+    released
+uninit_memory_access.c:312:2: Function returns with non-null global
+    uninit_memory_access_010_s_001_arr_gbl referencing null storage
+   uninit_memory_access.c:288:43: Storage uninit_memory_access_010_s_001_arr_gbl
+    becomes null
+uninit_memory_access.c: (in function uninit_memory_access_011_func_001)
+uninit_memory_access.c:324:3: Return value (type int) ignored:
+                                 snprintf(buffer,...
+  Result returned by function call is not used. If this is intended, can cast
+  result to (void) to eliminate message. (Use -retvalint to inhibit warning)
+uninit_memory_access.c:361:33: Datatype bool declared with inconsistent type:
+                                  enum
+  A function, variable or constant is redefined with a different type. (Use
+  -incondefs to inhibit warning)
+   load file standard.lcd: Specification of bool: boolean
+uninit_memory_access.c: (in function uninit_memory_access_013)
+uninit_memory_access.c:376:5: Arrow access from possibly null pointer s1:
+                                 s1->int_a
+   uninit_memory_access.c:375:8: Storage s1 may become null

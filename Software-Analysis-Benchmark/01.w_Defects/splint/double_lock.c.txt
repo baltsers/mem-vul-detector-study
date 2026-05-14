@@ -1,0 +1,153 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+double_lock.c: (in function double_lock_001_tsk_001)
+double_lock.c:40:2: Return value (type int) ignored: pthread_mutex_lo...
+  Result returned by function call is not used. If this is intended, can cast
+  result to (void) to eliminate message. (Use -retvalint to inhibit warning)
+double_lock.c:42:2: Return value (type int) ignored: pthread_mutex_lo...
+double_lock.c:48:12: Null storage returned as non-null: NULL
+  Function returns a possibly null pointer, but is not declared using
+  /*@null@*/ annotation of result.  If function may return NULL, add /*@null@*/
+  annotation to the return value declaration. (Use -nullret to inhibit warning)
+double_lock.c:36:38: Parameter pram not used
+  A function parameter is not used in the body of the function. If the argument
+  is needed for type compatibility or future plans, use /*@unused@*/ in the
+  argument declaration. (Use -paramuse to inhibit warning)
+double_lock.c: (in function double_lock_001)
+double_lock.c:55:49: Null storage passed as non-null param:
+                        pthread_mutex_init (..., NULL)
+  A possibly null pointer is passed as a parameter corresponding to a formal
+  parameter with no /*@null@*/ annotation.  If NULL may be used for this
+  parameter, add a /*@null@*/ annotation to the function parameter declaration.
+  (Use -nullpass to inhibit warning)
+double_lock.c:55:2: Return value (type int) ignored: pthread_mutex_in...
+double_lock.c:56:17: Passed storage &tid1 not completely defined:
+                        pthread_create (&tid1, ...)
+  Storage derivable from a parameter, return value or global is not defined.
+  Use /*@out@*/ to denote passed or returned storage which need not be defined.
+  (Use -compdef to inhibit warning)
+double_lock.c:56:24: Null storage passed as non-null param:
+                        pthread_create (..., NULL, ...)
+double_lock.c:56:55: Null storage passed as non-null param:
+                        pthread_create (..., NULL)
+double_lock.c:56:2: Return value (type int) ignored: pthread_create(&...
+double_lock.c:57:21: Null storage passed as non-null param:
+                        pthread_join (..., NULL)
+double_lock.c:57:2: Return value (type int) ignored: pthread_join(tid...
+double_lock.c:58:2: Return value (type int) ignored: pthread_mutex_de...
+double_lock.c: (in function double_lock_002_tsk_001)
+double_lock.c:91:2: Return value (type int) ignored: pthread_mutex_lo...
+double_lock.c:94:5: Return value (type int) ignored: pthread_mutex_lo...
+double_lock.c:96:2: Return value (type int) ignored: pthread_mutex_un...
+double_lock.c:98:11: Null storage returned as non-null: NULL
+double_lock.c:88:40: Parameter pram not used
+double_lock.c: (in function double_lock_002)
+double_lock.c:106:17: Passed storage &tid1 not completely defined:
+                         pthread_create (&tid1, ...)
+double_lock.c:106:25: Null storage passed as non-null param:
+                         pthread_create (..., NULL, ...)
+double_lock.c:106:56: Null storage passed as non-null param:
+                         pthread_create (..., NULL)
+double_lock.c:106:1: Return value (type int) ignored: pthread_create(&...
+double_lock.c:107:21: Null storage passed as non-null param:
+                         pthread_join (..., NULL)
+double_lock.c:107:1: Return value (type int) ignored: pthread_join(tid...
+double_lock.c:108:1: Return value (type int) ignored: pthread_mutex_de...
+double_lock.c: (in function double_lock_003_func_001)
+double_lock.c:141:1: Return value (type int) ignored: pthread_mutex_lo...
+double_lock.c: (in function double_lock_003_tsk_001)
+double_lock.c:150:2: Return value (type int) ignored: pthread_mutex_lo...
+double_lock.c:157:12: Null storage returned as non-null: NULL
+double_lock.c:147:40: Parameter pram not used
+double_lock.c: (in function double_lock_003)
+double_lock.c:165:21: Passed storage &tid1 not completely defined:
+                         pthread_create (&tid1, ...)
+double_lock.c:165:29: Null storage passed as non-null param:
+                         pthread_create (..., NULL, ...)
+double_lock.c:165:60: Null storage passed as non-null param:
+                         pthread_create (..., NULL)
+double_lock.c:165:5: Return value (type int) ignored: pthread_create(&...
+double_lock.c:166:25: Null storage passed as non-null param:
+                         pthread_join (..., NULL)
+double_lock.c:166:5: Return value (type int) ignored: pthread_join(tid...
+double_lock.c:167:5: Return value (type int) ignored: pthread_mutex_de...
+double_lock.c: (in function Thread3)
+double_lock.c:196:4: Return value (type int) ignored: pthread_mutex_lo...
+double_lock.c:199:44: Format argument 1 to printf (%lu) expects unsigned long
+                         int gets long int: ip
+  To ignore signs in type comparisons use +ignoresigns
+   double_lock.c:199:38: Corresponding format code
+double_lock.c:201:11: Null storage returned as non-null: NULL
+double_lock.c: (in function Thread4)
+double_lock.c:209:4: Return value (type int) ignored: pthread_mutex_lo...
+double_lock.c:213:44: Format argument 1 to printf (%lu) expects unsigned long
+                         int gets long int: ip
+   double_lock.c:213:38: Corresponding format code
+double_lock.c:215:11: Null storage returned as non-null: NULL
+double_lock.c: (in function double_lock_004)
+double_lock.c:225:28: Passed storage &th1 not completely defined:
+                         pthread_create (&th1, ...)
+double_lock.c:225:34: Null storage passed as non-null param:
+                         pthread_create (..., NULL, ...)
+double_lock.c:226:28: Passed storage &th2 not completely defined:
+                         pthread_create (&th2, ...)
+double_lock.c:226:34: Null storage passed as non-null param:
+                         pthread_create (..., NULL, ...)
+double_lock.c:222:9: Variable rc declared but not used
+  A variable is declared but never used. Use /*@unused@*/ in front of
+  declaration to suppress message. (Use -varuse to inhibit warning)
+double_lock.c:26:17: Variable exported but not used outside double_lock:
+                        double_lock_001_glb_mutex
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+double_lock.c:34:5: Variable exported but not used outside double_lock:
+                       double_lock_001_glb_data
+double_lock.c:36:7: Function exported but not used outside double_lock:
+                       double_lock_001_tsk_001
+   double_lock.c:49:1: Definition of double_lock_001_tsk_001
+double_lock.c:51:6: Function exported but not used outside double_lock:
+                       double_lock_001
+   double_lock.c:60:1: Definition of double_lock_001
+double_lock.c:79:17: Variable exported but not used outside double_lock:
+                        double_lock_002_glb_mutex
+double_lock.c:86:5: Variable exported but not used outside double_lock:
+                       double_lock_002_glb_data
+double_lock.c:88:8: Function exported but not used outside double_lock:
+                       double_lock_002_tsk_001
+   double_lock.c:99:1: Definition of double_lock_002_tsk_001
+double_lock.c:101:6: Function exported but not used outside double_lock:
+                        double_lock_002
+   double_lock.c:110:1: Definition of double_lock_002
+double_lock.c:129:17: Variable exported but not used outside double_lock:
+                         double_lock_003_glb_mutex
+double_lock.c:136:5: Variable exported but not used outside double_lock:
+                        double_lock_003_glb_data
+double_lock.c:138:6: Function exported but not used outside double_lock:
+                        double_lock_003_func_001
+   double_lock.c:145:1: Definition of double_lock_003_func_001
+double_lock.c:147:8: Function exported but not used outside double_lock:
+                        double_lock_003_tsk_001
+   double_lock.c:158:1: Definition of double_lock_003_tsk_001
+double_lock.c:160:6: Function exported but not used outside double_lock:
+                        double_lock_003
+   double_lock.c:169:1: Definition of double_lock_003
+double_lock.c:189:17: Variable exported but not used outside double_lock:
+                         double_lock_004_glb_mutex1
+double_lock.c:191:7: Function exported but not used outside double_lock:
+                        Thread3
+   double_lock.c:202:1: Definition of Thread3
+double_lock.c:204:7: Function exported but not used outside double_lock:
+                        Thread4
+   double_lock.c:216:1: Definition of Thread4
+double_lock.c:218:6: Function exported but not used outside double_lock:
+                        double_lock_004
+   double_lock.c:228:1: Definition of double_lock_004
+

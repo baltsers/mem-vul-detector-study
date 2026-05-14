@@ -1,0 +1,11 @@
+==43823==ERROR: MemorySanitizer: requested allocation size 0xfffffffffffffffc exceeds maximum supported size of 0x200000000
+    #0 0x42730d in malloc /tmp/final/llvm.src/projects/compiler-rt/lib/msan/msan_interceptors.cc:912:3
+    #1 0x49a08b in memory_allocation_failure_015_func_002 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:644:50
+    #2 0x49a08b in memory_allocation_failure_015_func_003 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:658
+    #3 0x49a08b in memory_allocation_failure_015 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:668
+    #4 0x49a08b in memory_allocation_failure_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:798
+    #5 0x4950d7 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:188:3
+    #6 0x7f0084fb8b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+
+==43823==HINT: if you don't care about these errors you may set allocator_may_return_null=1
+SUMMARY: MemorySanitizer: allocation-size-too-big /tmp/final/llvm.src/projects/compiler-rt/lib/msan/msan_interceptors.cc:912:3 in malloc

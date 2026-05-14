@@ -1,0 +1,16 @@
+==18684==WARNING: MemorySanitizer: use-of-uninitialized-value
+    #0 0x559850 in invalid_memory_access_009 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:270:9
+    #1 0x55fca9 in invalid_memory_access_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:705:3
+    #2 0x499e9e in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:164:3
+    #3 0x7fdb00963b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #4 0x41b6a9 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41b6a9)
+
+  Uninitialized value was created by a heap deallocation
+    #0 0x4219f9 in __interceptor_free /tmp/final/llvm.src/projects/compiler-rt/lib/msan/msan_interceptors.cc:223:3
+    #1 0x5597a0 in invalid_memory_access_009 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:269:2
+    #2 0x55fca9 in invalid_memory_access_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:705:3
+    #3 0x499e9e in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:164:3
+    #4 0x7fdb00963b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+
+SUMMARY: MemorySanitizer: use-of-uninitialized-value /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:270:9 in invalid_memory_access_009
+Exiting

@@ -1,0 +1,46 @@
+=================================================================
+==14496==ERROR: AddressSanitizer: global-buffer-overflow on address 0x0000005740bf at pc 0x000000504141 bp 0x7ffcc28ef0e0 sp 0x7ffcc28ef0d8
+READ of size 1 at 0x0000005740bf thread T0
+    #0 0x504140 in dynamic_buffer_underrun_034 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/buffer_underrun_dynamic.c:647:11
+    #1 0x5065f1 in dynamic_buffer_underrun_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/buffer_underrun_dynamic.c:959:3
+    #2 0x4f7b19 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:38:3
+    #3 0x7f949ac21b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #4 0x41ad39 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ad39)
+
+0x0000005740bf is located 1 bytes to the left of global variable '<string literal>' defined in 'buffer_underrun_dynamic.c:639:15' (0x5740c0) of size 10
+  '<string literal>' is ascii string 'Test Code'
+0x0000005740bf is located 47 bytes to the right of global variable '__const.dynamic_buffer_underrun_018.indexes' defined in 'buffer_underrun_dynamic.c' (0x574080) of size 16
+SUMMARY: AddressSanitizer: global-buffer-overflow /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/buffer_underrun_dynamic.c:647:11 in dynamic_buffer_underrun_034
+Shadow bytes around the buggy address:
+  0x0000800a67c0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0000800a67d0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0000800a67e0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0000800a67f0: 00 00 00 00 00 00 00 00 00 00 01 f9 f9 f9 f9 f9
+  0x0000800a6800: 00 02 f9 f9 f9 f9 f9 f9 03 f9 f9 f9 f9 f9 f9 f9
+=>0x0000800a6810: 00 00 f9 f9 f9 f9 f9[f9]00 02 f9 f9 f9 f9 f9 f9
+  0x0000800a6820: 00 00 04 f9 f9 f9 f9 f9 00 00 00 00 00 00 00 00
+  0x0000800a6830: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0000800a6840: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0000800a6850: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 f9
+  0x0000800a6860: f9 f9 f9 f9 00 00 01 f9 f9 f9 f9 f9 07 f9 f9 f9
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+  Shadow gap:              cc
+==14496==ABORTING

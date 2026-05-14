@@ -1,0 +1,282 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+double_release.c: (in function double_release_001_tsk_001)
+double_release.c:32:2: Return value (type int) ignored: pthread_mutex_lo...
+  Result returned by function call is not used. If this is intended, can cast
+  result to (void) to eliminate message. (Use -retvalint to inhibit warning)
+double_release.c:34:5: Return value (type int) ignored: pthread_mutex_un...
+double_release.c:35:12: Null storage returned as non-null: NULL
+  Function returns a possibly null pointer, but is not declared using
+  /*@null@*/ annotation of result.  If function may return NULL, add /*@null@*/
+  annotation to the return value declaration. (Use -nullret to inhibit warning)
+double_release.c:30:43: Parameter pram not used
+  A function parameter is not used in the body of the function. If the argument
+  is needed for type compatibility or future plans, use /*@unused@*/ in the
+  argument declaration. (Use -paramuse to inhibit warning)
+double_release.c: (in function double_release_001)
+double_release.c:41:55: Null storage passed as non-null param:
+                           pthread_mutex_init (..., NULL)
+  A possibly null pointer is passed as a parameter corresponding to a formal
+  parameter with no /*@null@*/ annotation.  If NULL may be used for this
+  parameter, add a /*@null@*/ annotation to the function parameter declaration.
+  (Use -nullpass to inhibit warning)
+double_release.c:41:5: Return value (type int) ignored: pthread_mutex_in...
+double_release.c:42:21: Passed storage &tid1 not completely defined:
+                           pthread_create (&tid1, ...)
+  Storage derivable from a parameter, return value or global is not defined.
+  Use /*@out@*/ to denote passed or returned storage which need not be defined.
+  (Use -compdef to inhibit warning)
+double_release.c:42:29: Null storage passed as non-null param:
+                           pthread_create (..., NULL, ...)
+double_release.c:42:63: Null storage passed as non-null param:
+                           pthread_create (..., NULL)
+double_release.c:42:5: Return value (type int) ignored: pthread_create(&...
+double_release.c:43:25: Null storage passed as non-null param:
+                           pthread_join (..., NULL)
+double_release.c:43:5: Return value (type int) ignored: pthread_join(tid...
+double_release.c:44:5: Return value (type int) ignored: pthread_mutex_de...
+double_release.c: (in function double_release_001_tskentry_001)
+double_release.c:50:9: Test expression for while not boolean, type int: 1
+  Test expression type is not boolean or int. (Use -predboolint to inhibit
+  warning)
+double_release.c:52:7: Test expression for if not boolean, type int: rand()
+double_release.c:54:32: Null storage passed as non-null param:
+                           double_release_001_tsk_001 (NULL)
+double_release.c:54:4: Return value (type void *) ignored: double_release_0...
+  Result returned by function call is not used. If this is intended, can cast
+  result to (void) to eliminate message. (Use -retvalother to inhibit warning)
+double_release.c: (in function double_release_002_tsk_001)
+double_release.c:76:2: Return value (type int) ignored: pthread_mutex_lo...
+double_release.c:78:2: Return value (type int) ignored: pthread_mutex_un...
+double_release.c:79:9: Null storage returned as non-null: NULL
+double_release.c:74:43: Parameter pram not used
+double_release.c: (in function double_release_002_tsk_002)
+double_release.c:84:2: Return value (type int) ignored: pthread_mutex_lo...
+double_release.c:86:2: Return value (type int) ignored: pthread_mutex_un...
+double_release.c:87:9: Null storage returned as non-null: NULL
+double_release.c:82:43: Parameter pram not used
+double_release.c: (in function double_release_002)
+double_release.c:93:55: Null storage passed as non-null param:
+                           pthread_mutex_init (..., NULL)
+double_release.c:93:5: Return value (type int) ignored: pthread_mutex_in...
+double_release.c:94:21: Passed storage &tid1 not completely defined:
+                           pthread_create (&tid1, ...)
+double_release.c:94:29: Null storage passed as non-null param:
+                           pthread_create (..., NULL, ...)
+double_release.c:94:63: Null storage passed as non-null param:
+                           pthread_create (..., NULL)
+double_release.c:94:5: Return value (type int) ignored: pthread_create(&...
+double_release.c:95:21: Passed storage &tid2 not completely defined:
+                           pthread_create (&tid2, ...)
+double_release.c:95:29: Null storage passed as non-null param:
+                           pthread_create (..., NULL, ...)
+double_release.c:95:63: Null storage passed as non-null param:
+                           pthread_create (..., NULL)
+double_release.c:95:5: Return value (type int) ignored: pthread_create(&...
+double_release.c:96:25: Null storage passed as non-null param:
+                           pthread_join (..., NULL)
+double_release.c:96:5: Return value (type int) ignored: pthread_join(tid...
+double_release.c:97:25: Null storage passed as non-null param:
+                           pthread_join (..., NULL)
+double_release.c:97:5: Return value (type int) ignored: pthread_join(tid...
+double_release.c:98:5: Return value (type int) ignored: pthread_mutex_de...
+double_release.c: (in function double_release_002_tskentry_001)
+double_release.c:103:9: Test expression for while not boolean, type int: 1
+double_release.c:105:7: Test expression for if not boolean, type int: rand()
+double_release.c:107:32: Null storage passed as non-null param:
+                            double_release_002_tsk_001 (NULL)
+double_release.c:107:4: Return value (type void *) ignored: double_release_0...
+double_release.c: (in function double_release_003_func_001)
+double_release.c:128:2: Return value (type int) ignored: pthread_mutex_un...
+double_release.c: (in function double_release_003_tsk_001)
+double_release.c:133:2: Return value (type int) ignored: pthread_mutex_lo...
+double_release.c:136:9: Null storage returned as non-null: NULL
+double_release.c:131:43: Parameter pram not used
+double_release.c: (in function double_release_003)
+double_release.c:142:52: Null storage passed as non-null param:
+                            pthread_mutex_init (..., NULL)
+double_release.c:142:2: Return value (type int) ignored: pthread_mutex_in...
+double_release.c:143:18: Passed storage &tid1 not completely defined:
+                            pthread_create (&tid1, ...)
+double_release.c:143:26: Null storage passed as non-null param:
+                            pthread_create (..., NULL, ...)
+double_release.c:143:60: Null storage passed as non-null param:
+                            pthread_create (..., NULL)
+double_release.c:143:2: Return value (type int) ignored: pthread_create(&...
+double_release.c:144:22: Null storage passed as non-null param:
+                            pthread_join (..., NULL)
+double_release.c:144:2: Return value (type int) ignored: pthread_join(tid...
+double_release.c:145:2: Return value (type int) ignored: pthread_mutex_de...
+double_release.c: (in function double_release_003_tskentry_001)
+double_release.c:151:9: Test expression for while not boolean, type int: 1
+double_release.c:153:7: Test expression for if not boolean, type int: rand()
+double_release.c:155:32: Null storage passed as non-null param:
+                            double_release_003_tsk_001 (NULL)
+double_release.c:155:4: Return value (type void *) ignored: double_release_0...
+double_release.c: (in function double_release_004_tsk_001)
+double_release.c:179:3: Return value (type int) ignored: pthread_mutex_lo...
+double_release.c:181:3: Return value (type int) ignored: pthread_mutex_un...
+double_release.c:183:12: Null storage returned as non-null: NULL
+double_release.c:174:43: Parameter pram not used
+double_release.c: (in function double_release_004)
+double_release.c:189:55: Null storage passed as non-null param:
+                            pthread_mutex_init (..., NULL)
+double_release.c:189:5: Return value (type int) ignored: pthread_mutex_in...
+double_release.c:190:21: Passed storage &tid1 not completely defined:
+                            pthread_create (&tid1, ...)
+double_release.c:190:29: Null storage passed as non-null param:
+                            pthread_create (..., NULL, ...)
+double_release.c:190:63: Null storage passed as non-null param:
+                            pthread_create (..., NULL)
+double_release.c:190:5: Return value (type int) ignored: pthread_create(&...
+double_release.c:191:25: Null storage passed as non-null param:
+                            pthread_join (..., NULL)
+double_release.c:191:5: Return value (type int) ignored: pthread_join(tid...
+double_release.c:192:5: Return value (type int) ignored: pthread_mutex_de...
+double_release.c: (in function double_release_004_tskentry_001)
+double_release.c:198:9: Test expression for while not boolean, type int: 1
+double_release.c:200:7: Test expression for if not boolean, type int: rand()
+double_release.c:202:32: Null storage passed as non-null param:
+                            double_release_004_tsk_001 (NULL)
+double_release.c:202:4: Return value (type void *) ignored: double_release_0...
+double_release.c: (in function double_release_005_tsk_001)
+double_release.c:226:2: Return value (type int) ignored: pthread_mutex_lo...
+double_release.c:230:3: Return value (type int) ignored: pthread_mutex_un...
+double_release.c:232:9: Null storage returned as non-null: NULL
+double_release.c:223:43: Parameter pram not used
+double_release.c: (in function double_release_005)
+double_release.c:238:55: Null storage passed as non-null param:
+                            pthread_mutex_init (..., NULL)
+double_release.c:238:5: Return value (type int) ignored: pthread_mutex_in...
+double_release.c:239:21: Passed storage &tid1 not completely defined:
+                            pthread_create (&tid1, ...)
+double_release.c:239:29: Null storage passed as non-null param:
+                            pthread_create (..., NULL, ...)
+double_release.c:239:63: Null storage passed as non-null param:
+                            pthread_create (..., NULL)
+double_release.c:239:5: Return value (type int) ignored: pthread_create(&...
+double_release.c:240:25: Null storage passed as non-null param:
+                            pthread_join (..., NULL)
+double_release.c:240:5: Return value (type int) ignored: pthread_join(tid...
+double_release.c:241:5: Return value (type int) ignored: pthread_mutex_de...
+double_release.c: (in function double_release_005_tskentry_001)
+double_release.c:247:9: Test expression for while not boolean, type int: 1
+double_release.c:249:7: Test expression for if not boolean, type int: rand()
+double_release.c:251:32: Null storage passed as non-null param:
+                            double_release_005_tsk_001 (NULL)
+double_release.c:251:4: Return value (type void *) ignored: double_release_0...
+double_release.c: (in function double_release_006_tsk_001)
+double_release.c:271:2: Return value (type int) ignored: pthread_mutex_lo...
+double_release.c:273:2: Return value (type int) ignored: pthread_mutex_un...
+double_release.c:274:9: Null storage returned as non-null: NULL
+double_release.c:269:43: Parameter pram not used
+double_release.c: (in function double_release_006)
+double_release.c:280:55: Null storage passed as non-null param:
+                            pthread_mutex_init (..., NULL)
+double_release.c:280:5: Return value (type int) ignored: pthread_mutex_in...
+double_release.c:281:21: Passed storage &tid1 not completely defined:
+                            pthread_create (&tid1, ...)
+double_release.c:281:29: Null storage passed as non-null param:
+                            pthread_create (..., NULL, ...)
+double_release.c:281:63: Null storage passed as non-null param:
+                            pthread_create (..., NULL)
+double_release.c:281:5: Return value (type int) ignored: pthread_create(&...
+double_release.c:282:25: Null storage passed as non-null param:
+                            pthread_join (..., NULL)
+double_release.c:282:5: Return value (type int) ignored: pthread_join(tid...
+double_release.c:283:5: Return value (type int) ignored: pthread_mutex_de...
+double_release.c: (in function double_release_006_tskentry_001)
+double_release.c:289:9: Test expression for while not boolean, type int: 1
+double_release.c:291:7: Test expression for if not boolean, type int: rand()
+double_release.c:293:32: Null storage passed as non-null param:
+                            double_release_006_tsk_001 (NULL)
+double_release.c:293:4: Return value (type void *) ignored: double_release_0...
+double_release.c:21:17: Variable exported but not used outside double_release:
+                           double_release_001_glb_mutex_
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+double_release.c:22:19: Variable exported but not used outside double_release:
+                           double_release_001_glb_mutex
+double_release.c:28:5: Variable exported but not used outside double_release:
+                          double_release_001_glb_data
+double_release.c:30:8: Function exported but not used outside double_release:
+                          double_release_001_tsk_001
+   double_release.c:36:1: Definition of double_release_001_tsk_001
+double_release.c:38:6: Function exported but not used outside double_release:
+                          double_release_001
+   double_release.c:45:1: Definition of double_release_001
+double_release.c:65:17: Variable exported but not used outside double_release:
+                           double_release_002_glb_mutex_
+double_release.c:66:19: Variable exported but not used outside double_release:
+                           double_release_002_glb_mutex
+double_release.c:72:5: Variable exported but not used outside double_release:
+                          double_release_002_glb_data
+double_release.c:74:8: Function exported but not used outside double_release:
+                          double_release_002_tsk_001
+   double_release.c:80:1: Definition of double_release_002_tsk_001
+double_release.c:82:8: Function exported but not used outside double_release:
+                          double_release_002_tsk_002
+   double_release.c:88:1: Definition of double_release_002_tsk_002
+double_release.c:90:6: Function exported but not used outside double_release:
+                          double_release_002
+   double_release.c:99:1: Definition of double_release_002
+double_release.c:117:17: Variable exported but not used outside double_release:
+                            double_release_003_glb_mutex_
+double_release.c:118:19: Variable exported but not used outside double_release:
+                            double_release_003_glb_mutex
+double_release.c:124:5: Variable exported but not used outside double_release:
+                           double_release_003_glb_data
+double_release.c:126:6: Function exported but not used outside double_release:
+                           double_release_003_func_001
+   double_release.c:129:1: Definition of double_release_003_func_001
+double_release.c:131:8: Function exported but not used outside double_release:
+                           double_release_003_tsk_001
+   double_release.c:137:1: Definition of double_release_003_tsk_001
+double_release.c:139:6: Function exported but not used outside double_release:
+                           double_release_003
+   double_release.c:146:1: Definition of double_release_003
+double_release.c:165:17: Variable exported but not used outside double_release:
+                            double_release_004_glb_mutex_
+double_release.c:166:19: Variable exported but not used outside double_release:
+                            double_release_004_glb_mutex
+double_release.c:172:5: Variable exported but not used outside double_release:
+                           double_release_004_glb_data
+double_release.c:174:8: Function exported but not used outside double_release:
+                           double_release_004_tsk_001
+   double_release.c:184:1: Definition of double_release_004_tsk_001
+double_release.c:186:6: Function exported but not used outside double_release:
+                           double_release_004
+   double_release.c:193:1: Definition of double_release_004
+double_release.c:214:17: Variable exported but not used outside double_release:
+                            double_release_005_glb_mutex_
+double_release.c:215:19: Variable exported but not used outside double_release:
+                            double_release_005_glb_mutex
+double_release.c:221:5: Variable exported but not used outside double_release:
+                           double_release_005_glb_data
+double_release.c:223:8: Function exported but not used outside double_release:
+                           double_release_005_tsk_001
+   double_release.c:233:1: Definition of double_release_005_tsk_001
+double_release.c:235:6: Function exported but not used outside double_release:
+                           double_release_005
+   double_release.c:242:1: Definition of double_release_005
+double_release.c:260:17: Variable exported but not used outside double_release:
+                            double_release_006_glb_mutex_
+double_release.c:261:19: Variable exported but not used outside double_release:
+                            double_release_006_glb_mutex
+double_release.c:267:5: Variable exported but not used outside double_release:
+                           double_release_006_glb_data
+double_release.c:269:8: Function exported but not used outside double_release:
+                           double_release_006_tsk_001
+   double_release.c:275:1: Definition of double_release_006_tsk_001
+double_release.c:277:6: Function exported but not used outside double_release:
+                           double_release_006
+   double_release.c:284:1: Definition of double_release_006
+

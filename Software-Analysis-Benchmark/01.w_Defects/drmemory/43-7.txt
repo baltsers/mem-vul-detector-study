@@ -1,0 +1,38 @@
+~~Dr.M~~ Dr. Memory version 2.1.0
+~~Dr.M~~ 
+~~Dr.M~~ Error #1: UNINITIALIZED READ: reading register al
+~~Dr.M~~ # 0 replace_strlen                         [/drmemory_package/drmemory/replace.c:412]
+~~Dr.M~~ # 1 st_underrun_007_func_001               [st_underrun.c:225]
+~~Dr.M~~ # 2 st_underrun_007                        [st_underrun.c:251]
+~~Dr.M~~ # 3 st_underrun_main                       [st_underrun.c:295]
+~~Dr.M~~ # 4 main                                   [main.c:278]
+~~Dr.M~~ 
+~~Dr.M~~ Error #2: UNINITIALIZED READ: reading register al
+~~Dr.M~~ # 0 st_underrun_007_func_001               [st_underrun.c:227]
+~~Dr.M~~ # 1 st_underrun_007                        [st_underrun.c:251]
+~~Dr.M~~ # 2 st_underrun_main                       [st_underrun.c:295]
+~~Dr.M~~ # 3 main                                   [main.c:278]
+~~Dr.M~~ 
+~~Dr.M~~ Error #3: UNADDRESSABLE ACCESS beyond top of stack: reading 1 byte(s)
+~~Dr.M~~ # 0 st_underrun_007_func_001               [st_underrun.c:227]
+~~Dr.M~~ # 1 st_underrun_007                        [st_underrun.c:251]
+~~Dr.M~~ # 2 st_underrun_main                       [st_underrun.c:295]
+~~Dr.M~~ # 3 main                                   [main.c:278]
+~~Dr.M~~ Note: 0x00007ffc0402a5ff refers to 129 byte(s) beyond the top of the stack 0x00007ffc0402a680
+~~Dr.M~~ 
+~~Dr.M~~ Error #4: UNADDRESSABLE ACCESS beyond top of stack: reading 1 byte(s)
+~~Dr.M~~ # 0 st_underrun_007_func_001               [st_underrun.c:229]
+~~Dr.M~~ # 1 st_underrun_007                        [st_underrun.c:251]
+~~Dr.M~~ # 2 st_underrun_main                       [st_underrun.c:295]
+~~Dr.M~~ # 3 main                                   [main.c:278]
+~~Dr.M~~ Note: 0x00007ffc0402a5ff refers to 129 byte(s) beyond the top of the stack 0x00007ffc0402a680
+~~Dr.M~~ 
+~~Dr.M~~ ERRORS FOUND:
+~~Dr.M~~       2 unique, 248833 total unaddressable access(es)
+~~Dr.M~~       2 unique,   152 total uninitialized access(es)
+~~Dr.M~~       0 unique,     0 total invalid heap argument(s)
+~~Dr.M~~       0 unique,     0 total warning(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of leak(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of possible leak(s)
+~~Dr.M~~ Details: /home/ynong/Download/DrMemory-Linux-2.1.0-1/drmemory/logs/DrMemory-01_w_Defects.797.000/results.txt
+Segmentation fault (core dumped)

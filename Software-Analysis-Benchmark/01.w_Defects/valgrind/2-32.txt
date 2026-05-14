@@ -1,0 +1,24 @@
+==71817== Memcheck, a memory error detector
+==71817== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==71817== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==71817== Command: ./01_w_Defects 2032
+==71817== 
+==71817== Invalid write of size 1
+==71817==    at 0x402B9A: dynamic_buffer_overrun_032 (buffer_overrun_dynamic.c:607)
+==71817==    by 0x402FFA: dynamic_buffer_overrun_main (buffer_overrun_dynamic.c:776)
+==71817==    by 0x4017D1: main (main.c:32)
+==71817==  Address 0x57ea692 is 10 bytes after a block of size 520 alloc'd
+==71817==    at 0x4C2FB0F: malloc (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==71817==    by 0x402B5C: dynamic_buffer_overrun_032 (buffer_overrun_dynamic.c:601)
+==71817==    by 0x402FFA: dynamic_buffer_overrun_main (buffer_overrun_dynamic.c:776)
+==71817==    by 0x4017D1: main (main.c:32)
+==71817== 
+==71817== 
+==71817== HEAP SUMMARY:
+==71817==     in use at exit: 0 bytes in 0 blocks
+==71817==   total heap usage: 2 allocs, 2 frees, 1,544 bytes allocated
+==71817== 
+==71817== All heap blocks were freed -- no leaks are possible
+==71817== 
+==71817== For counts of detected and suppressed errors, rerun with: -v
+==71817== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)

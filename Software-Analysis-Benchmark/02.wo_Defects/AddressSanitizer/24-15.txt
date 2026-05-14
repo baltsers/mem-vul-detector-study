@@ -1,0 +1,13 @@
+
+=================================================================
+==16000==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 17 byte(s) in 1 object(s) allocated from:
+    #0 0x4c65f3 in malloc /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:146:3
+    #1 0x5535b1 in invalid_memory_access_015_func_001 /home/ynong/Download/Software-Analysis-Benchmark/02.wo_Defects/invalid_memory_access.c:510:28
+    #2 0x5534a5 in invalid_memory_access_015 /home/ynong/Download/Software-Analysis-Benchmark/02.wo_Defects/invalid_memory_access.c:537:19
+    #3 0x554c2d in invalid_memory_access_main /home/ynong/Download/Software-Analysis-Benchmark/02.wo_Defects/invalid_memory_access.c:750:3
+    #4 0x4fe664 in main /home/ynong/Download/Software-Analysis-Benchmark/02.wo_Defects/main.c:167:3
+    #5 0x7f89326e8b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+
+SUMMARY: AddressSanitizer: 17 byte(s) leaked in 1 allocation(s).

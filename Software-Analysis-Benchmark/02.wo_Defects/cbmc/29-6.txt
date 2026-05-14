@@ -1,0 +1,447 @@
+CBMC version 5.11 (cbmc-5.11) 64-bit x86_64 linux
+Parsing memory_leak.c
+Converting
+Type-checking memory_leak
+Generating GOTO Program
+Adding CPROVER library (x86_64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 8 object bits, 56 offset bits (default)
+Starting Bounded Model Checking
+size of program expression: 104 steps
+simple slicing removed 24 assignments
+Generated 11 VCC(s), 1 remaining after simplification
+Passing problem to propositional reduction
+converting SSA
+Running propositional reduction
+Post-processing
+Solving with MiniSAT 2.2.1 with simplifier
+750 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime decision procedure: 0.000997889s
+
+** Results:
+memory_leak.c function memory_leak_001
+[memory_leak_001.pointer_dereference.2] line 28 dereference failure: pointer invalid in buf[(signed long int)1]: SUCCESS
+[memory_leak_001.pointer_dereference.1] line 28 dereference failure: pointer NULL in buf[(signed long int)1]: SUCCESS
+[memory_leak_001.pointer_dereference.7] line 28 dereference failure: invalid integer address in buf[(signed long int)1]: SUCCESS
+[memory_leak_001.pointer_dereference.6] line 28 dereference failure: pointer outside object bounds in buf[(signed long int)1]: SUCCESS
+[memory_leak_001.pointer_dereference.4] line 28 dereference failure: dead object in buf[(signed long int)1]: SUCCESS
+[memory_leak_001.pointer_dereference.3] line 28 dereference failure: deallocated dynamic object in buf[(signed long int)1]: SUCCESS
+[memory_leak_001.pointer_dereference.5] line 28 dereference failure: pointer outside dynamic object bounds in buf[(signed long int)1]: SUCCESS
+[memory_leak_001.precondition_instance.1] line 29 free argument must be dynamic object: SUCCESS
+[memory_leak_001.precondition_instance.2] line 29 free argument has offset zero: SUCCESS
+[memory_leak_001.precondition_instance.3] line 29 double free: SUCCESS
+[memory_leak_001.precondition_instance.4] line 29 free called for new[] object: SUCCESS
+
+memory_leak.c function memory_leak_002
+[memory_leak_002.pointer_dereference.4] line 47 dereference failure: dead object in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.7] line 47 dereference failure: invalid integer address in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.6] line 47 dereference failure: pointer outside object bounds in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.5] line 47 dereference failure: pointer outside dynamic object bounds in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.3] line 47 dereference failure: deallocated dynamic object in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.2] line 47 dereference failure: pointer invalid in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.1] line 47 dereference failure: pointer NULL in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.12] line 53 dereference failure: pointer outside dynamic object bounds in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.21] line 53 dereference failure: invalid integer address in ptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_leak_002.pointer_dereference.20] line 53 dereference failure: pointer outside object bounds in ptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_leak_002.pointer_dereference.19] line 53 dereference failure: pointer outside dynamic object bounds in ptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_leak_002.pointer_dereference.18] line 53 dereference failure: dead object in ptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_leak_002.pointer_dereference.17] line 53 dereference failure: deallocated dynamic object in ptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_leak_002.pointer_dereference.16] line 53 dereference failure: pointer invalid in ptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_leak_002.pointer_dereference.15] line 53 dereference failure: pointer NULL in ptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_leak_002.pointer_dereference.14] line 53 dereference failure: invalid integer address in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.13] line 53 dereference failure: pointer outside object bounds in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.11] line 53 dereference failure: dead object in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.10] line 53 dereference failure: deallocated dynamic object in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.9] line 53 dereference failure: pointer invalid in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.8] line 53 dereference failure: pointer NULL in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.precondition_instance.1] line 55 free argument must be dynamic object: SUCCESS
+[memory_leak_002.precondition_instance.4] line 55 free called for new[] object: SUCCESS
+[memory_leak_002.precondition_instance.3] line 55 double free: SUCCESS
+[memory_leak_002.precondition_instance.2] line 55 free argument has offset zero: SUCCESS
+[memory_leak_002.pointer_dereference.35] line 55 dereference failure: invalid integer address in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.34] line 55 dereference failure: pointer outside object bounds in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.33] line 55 dereference failure: pointer outside dynamic object bounds in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.32] line 55 dereference failure: dead object in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.31] line 55 dereference failure: deallocated dynamic object in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.29] line 55 dereference failure: pointer NULL in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.28] line 55 dereference failure: invalid integer address in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.27] line 55 dereference failure: pointer outside object bounds in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.26] line 55 dereference failure: pointer outside dynamic object bounds in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.22] line 55 dereference failure: pointer NULL in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.25] line 55 dereference failure: dead object in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.24] line 55 dereference failure: deallocated dynamic object in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.23] line 55 dereference failure: pointer invalid in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.pointer_dereference.30] line 55 dereference failure: pointer invalid in ptr[(signed long int)i]: SUCCESS
+[memory_leak_002.precondition_instance.7] line 57 double free: SUCCESS
+[memory_leak_002.precondition_instance.8] line 57 free called for new[] object: SUCCESS
+[memory_leak_002.precondition_instance.6] line 57 free argument has offset zero: SUCCESS
+[memory_leak_002.precondition_instance.5] line 57 free argument must be dynamic object: SUCCESS
+
+memory_leak.c function memory_leak_003_func_001
+[memory_leak_003_func_001.pointer_dereference.1] line 67 dereference failure: pointer NULL in *stringPtr: SUCCESS
+[memory_leak_003_func_001.pointer_dereference.2] line 67 dereference failure: pointer invalid in *stringPtr: SUCCESS
+[memory_leak_003_func_001.pointer_dereference.3] line 67 dereference failure: deallocated dynamic object in *stringPtr: SUCCESS
+[memory_leak_003_func_001.pointer_dereference.4] line 67 dereference failure: dead object in *stringPtr: SUCCESS
+[memory_leak_003_func_001.pointer_dereference.5] line 67 dereference failure: pointer outside dynamic object bounds in *stringPtr: SUCCESS
+[memory_leak_003_func_001.pointer_dereference.6] line 67 dereference failure: pointer outside object bounds in *stringPtr: SUCCESS
+[memory_leak_003_func_001.pointer_dereference.7] line 67 dereference failure: invalid integer address in *stringPtr: SUCCESS
+
+memory_leak.c function memory_leak_003
+[memory_leak_003.precondition_instance.4] line 76 free called for new[] object: SUCCESS
+[memory_leak_003.precondition_instance.3] line 76 double free: SUCCESS
+[memory_leak_003.precondition_instance.1] line 76 free argument must be dynamic object: SUCCESS
+[memory_leak_003.precondition_instance.2] line 76 free argument has offset zero: SUCCESS
+
+memory_leak.c function memory_leak_004
+[memory_leak_004.pointer_dereference.1] line 97 dereference failure: pointer NULL in *((char **)(char *)((char *)(s + (signed long int)i) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.2] line 97 dereference failure: pointer invalid in *((char **)(char *)((char *)(s + (signed long int)i) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.3] line 97 dereference failure: deallocated dynamic object in *((char **)(char *)((char *)(s + (signed long int)i) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.4] line 97 dereference failure: dead object in *((char **)(char *)((char *)(s + (signed long int)i) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.5] line 97 dereference failure: pointer outside dynamic object bounds in *((char **)(char *)((char *)(s + (signed long int)i) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.6] line 97 dereference failure: pointer outside object bounds in *((char **)(char *)((char *)(s + (signed long int)i) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.7] line 97 dereference failure: invalid integer address in *((char **)(char *)((char *)(s + (signed long int)i) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.11] line 99 dereference failure: dead object in *((char **)(char *)((char *)(s + (signed long int)4) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.14] line 99 dereference failure: invalid integer address in *((char **)(char *)((char *)(s + (signed long int)4) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.13] line 99 dereference failure: pointer outside object bounds in *((char **)(char *)((char *)(s + (signed long int)4) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.12] line 99 dereference failure: pointer outside dynamic object bounds in *((char **)(char *)((char *)(s + (signed long int)4) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.10] line 99 dereference failure: deallocated dynamic object in *((char **)(char *)((char *)(s + (signed long int)4) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.9] line 99 dereference failure: pointer invalid in *((char **)(char *)((char *)(s + (signed long int)4) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.8] line 99 dereference failure: pointer NULL in *((char **)(char *)((char *)(s + (signed long int)4) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.precondition_instance.4] line 101 free called for new[] object: SUCCESS
+[memory_leak_004.precondition_instance.3] line 101 double free: SUCCESS
+[memory_leak_004.precondition_instance.2] line 101 free argument has offset zero: SUCCESS
+[memory_leak_004.precondition_instance.1] line 101 free argument must be dynamic object: SUCCESS
+[memory_leak_004.pointer_dereference.28] line 101 dereference failure: invalid integer address in *((char **)(char *)((char *)(s + (signed long int)i) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.27] line 101 dereference failure: pointer outside object bounds in *((char **)(char *)((char *)(s + (signed long int)i) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.26] line 101 dereference failure: pointer outside dynamic object bounds in *((char **)(char *)((char *)(s + (signed long int)i) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.25] line 101 dereference failure: dead object in *((char **)(char *)((char *)(s + (signed long int)i) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.24] line 101 dereference failure: deallocated dynamic object in *((char **)(char *)((char *)(s + (signed long int)i) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.22] line 101 dereference failure: pointer NULL in *((char **)(char *)((char *)(s + (signed long int)i) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.23] line 101 dereference failure: pointer invalid in *((char **)(char *)((char *)(s + (signed long int)i) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.15] line 101 dereference failure: pointer NULL in *((char **)(char *)((char *)(s + (signed long int)i) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.16] line 101 dereference failure: pointer invalid in *((char **)(char *)((char *)(s + (signed long int)i) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.17] line 101 dereference failure: deallocated dynamic object in *((char **)(char *)((char *)(s + (signed long int)i) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.18] line 101 dereference failure: dead object in *((char **)(char *)((char *)(s + (signed long int)i) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.19] line 101 dereference failure: pointer outside dynamic object bounds in *((char **)(char *)((char *)(s + (signed long int)i) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.20] line 101 dereference failure: pointer outside object bounds in *((char **)(char *)((char *)(s + (signed long int)i) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.pointer_dereference.21] line 101 dereference failure: invalid integer address in *((char **)(char *)((char *)(s + (signed long int)i) + (signed long int)8ul)): SUCCESS
+[memory_leak_004.precondition_instance.5] line 102 free argument must be dynamic object: SUCCESS
+[memory_leak_004.precondition_instance.6] line 102 free argument has offset zero: SUCCESS
+[memory_leak_004.precondition_instance.7] line 102 double free: SUCCESS
+[memory_leak_004.precondition_instance.8] line 102 free called for new[] object: SUCCESS
+
+memory_leak.c function memory_leak_005
+[memory_leak_005.pointer_dereference.2] line 119 dereference failure: pointer invalid in ptr[(signed long int)1]: SUCCESS
+[memory_leak_005.pointer_dereference.7] line 119 dereference failure: invalid integer address in ptr[(signed long int)1]: SUCCESS
+[memory_leak_005.pointer_dereference.6] line 119 dereference failure: pointer outside object bounds in ptr[(signed long int)1]: SUCCESS
+[memory_leak_005.pointer_dereference.5] line 119 dereference failure: pointer outside dynamic object bounds in ptr[(signed long int)1]: SUCCESS
+[memory_leak_005.pointer_dereference.4] line 119 dereference failure: dead object in ptr[(signed long int)1]: SUCCESS
+[memory_leak_005.pointer_dereference.3] line 119 dereference failure: deallocated dynamic object in ptr[(signed long int)1]: SUCCESS
+[memory_leak_005.pointer_dereference.1] line 119 dereference failure: pointer NULL in ptr[(signed long int)1]: SUCCESS
+[memory_leak_005.precondition_instance.1] line 120 free argument must be dynamic object: SUCCESS
+[memory_leak_005.precondition_instance.2] line 120 free argument has offset zero: SUCCESS
+[memory_leak_005.precondition_instance.3] line 120 double free: SUCCESS
+[memory_leak_005.precondition_instance.4] line 120 free called for new[] object: SUCCESS
+
+memory_leak.c function memory_leak_006
+[memory_leak_006.pointer_dereference.3] line 149 dereference failure: deallocated dynamic object in dptr[(signed long int)1]: SUCCESS
+[memory_leak_006.pointer_dereference.7] line 149 dereference failure: invalid integer address in dptr[(signed long int)1]: SUCCESS
+[memory_leak_006.pointer_dereference.6] line 149 dereference failure: pointer outside object bounds in dptr[(signed long int)1]: SUCCESS
+[memory_leak_006.pointer_dereference.5] line 149 dereference failure: pointer outside dynamic object bounds in dptr[(signed long int)1]: SUCCESS
+[memory_leak_006.pointer_dereference.4] line 149 dereference failure: dead object in dptr[(signed long int)1]: SUCCESS
+[memory_leak_006.pointer_dereference.1] line 149 dereference failure: pointer NULL in dptr[(signed long int)1]: SUCCESS
+[memory_leak_006.pointer_dereference.2] line 149 dereference failure: pointer invalid in dptr[(signed long int)1]: SUCCESS
+[memory_leak_006.precondition_instance.1] line 150 free argument must be dynamic object: SUCCESS
+[memory_leak_006.precondition_instance.2] line 150 free argument has offset zero: SUCCESS
+[memory_leak_006.precondition_instance.3] line 150 double free: SUCCESS
+[memory_leak_006.precondition_instance.4] line 150 free called for new[] object: SUCCESS
+
+memory_leak.c function memory_leak_007_func_001
+[memory_leak_007_func_001.pointer_dereference.6] line 169 dereference failure: pointer outside object bounds in ((signed int *)vptr)[(signed long int)1]: SUCCESS
+[memory_leak_007_func_001.pointer_dereference.7] line 169 dereference failure: invalid integer address in ((signed int *)vptr)[(signed long int)1]: SUCCESS
+[memory_leak_007_func_001.pointer_dereference.5] line 169 dereference failure: pointer outside dynamic object bounds in ((signed int *)vptr)[(signed long int)1]: SUCCESS
+[memory_leak_007_func_001.pointer_dereference.4] line 169 dereference failure: dead object in ((signed int *)vptr)[(signed long int)1]: SUCCESS
+[memory_leak_007_func_001.pointer_dereference.3] line 169 dereference failure: deallocated dynamic object in ((signed int *)vptr)[(signed long int)1]: SUCCESS
+[memory_leak_007_func_001.pointer_dereference.2] line 169 dereference failure: pointer invalid in ((signed int *)vptr)[(signed long int)1]: SUCCESS
+[memory_leak_007_func_001.pointer_dereference.1] line 169 dereference failure: pointer NULL in ((signed int *)vptr)[(signed long int)1]: SUCCESS
+[memory_leak_007_func_001.pointer_dereference.8] line 178 dereference failure: pointer NULL in ((char *)vptr)[(signed long int)2]: SUCCESS
+[memory_leak_007_func_001.pointer_dereference.9] line 178 dereference failure: pointer invalid in ((char *)vptr)[(signed long int)2]: SUCCESS
+[memory_leak_007_func_001.pointer_dereference.10] line 178 dereference failure: deallocated dynamic object in ((char *)vptr)[(signed long int)2]: SUCCESS
+[memory_leak_007_func_001.pointer_dereference.11] line 178 dereference failure: dead object in ((char *)vptr)[(signed long int)2]: SUCCESS
+[memory_leak_007_func_001.pointer_dereference.12] line 178 dereference failure: pointer outside dynamic object bounds in ((char *)vptr)[(signed long int)2]: SUCCESS
+[memory_leak_007_func_001.pointer_dereference.13] line 178 dereference failure: pointer outside object bounds in ((char *)vptr)[(signed long int)2]: SUCCESS
+[memory_leak_007_func_001.pointer_dereference.14] line 178 dereference failure: invalid integer address in ((char *)vptr)[(signed long int)2]: SUCCESS
+[memory_leak_007_func_001.pointer_dereference.20] line 187 dereference failure: pointer outside object bounds in ((float *)vptr)[(signed long int)3]: SUCCESS
+[memory_leak_007_func_001.pointer_dereference.19] line 187 dereference failure: pointer outside dynamic object bounds in ((float *)vptr)[(signed long int)3]: SUCCESS
+[memory_leak_007_func_001.pointer_dereference.21] line 187 dereference failure: invalid integer address in ((float *)vptr)[(signed long int)3]: SUCCESS
+[memory_leak_007_func_001.pointer_dereference.16] line 187 dereference failure: pointer invalid in ((float *)vptr)[(signed long int)3]: SUCCESS
+[memory_leak_007_func_001.pointer_dereference.17] line 187 dereference failure: deallocated dynamic object in ((float *)vptr)[(signed long int)3]: SUCCESS
+[memory_leak_007_func_001.pointer_dereference.15] line 187 dereference failure: pointer NULL in ((float *)vptr)[(signed long int)3]: SUCCESS
+[memory_leak_007_func_001.pointer_dereference.18] line 187 dereference failure: dead object in ((float *)vptr)[(signed long int)3]: SUCCESS
+
+memory_leak.c function memory_leak_007
+[memory_leak_007.precondition_instance.1] line 203 free argument must be dynamic object: SUCCESS
+[memory_leak_007.precondition_instance.2] line 203 free argument has offset zero: SUCCESS
+[memory_leak_007.precondition_instance.3] line 203 double free: SUCCESS
+[memory_leak_007.precondition_instance.4] line 203 free called for new[] object: SUCCESS
+
+memory_leak.c function memory_leak_008
+[memory_leak_008.pointer_dereference.4] line 218 dereference failure: dead object in p[(signed long int)1]: SUCCESS
+[memory_leak_008.pointer_dereference.7] line 218 dereference failure: invalid integer address in p[(signed long int)1]: SUCCESS
+[memory_leak_008.pointer_dereference.6] line 218 dereference failure: pointer outside object bounds in p[(signed long int)1]: SUCCESS
+[memory_leak_008.pointer_dereference.5] line 218 dereference failure: pointer outside dynamic object bounds in p[(signed long int)1]: SUCCESS
+[memory_leak_008.pointer_dereference.3] line 218 dereference failure: deallocated dynamic object in p[(signed long int)1]: SUCCESS
+[memory_leak_008.pointer_dereference.2] line 218 dereference failure: pointer invalid in p[(signed long int)1]: SUCCESS
+[memory_leak_008.pointer_dereference.1] line 218 dereference failure: pointer NULL in p[(signed long int)1]: SUCCESS
+[memory_leak_008.precondition_instance.1] line 219 free argument must be dynamic object: SUCCESS
+[memory_leak_008.precondition_instance.2] line 219 free argument has offset zero: SUCCESS
+[memory_leak_008.precondition_instance.3] line 219 double free: SUCCESS
+[memory_leak_008.precondition_instance.4] line 219 free called for new[] object: SUCCESS
+
+memory_leak.c function memory_leak_009
+[memory_leak_009.pointer_dereference.6] line 235 dereference failure: pointer outside object bounds in p[(signed long int)1]: SUCCESS
+[memory_leak_009.pointer_dereference.7] line 235 dereference failure: invalid integer address in p[(signed long int)1]: SUCCESS
+[memory_leak_009.pointer_dereference.5] line 235 dereference failure: pointer outside dynamic object bounds in p[(signed long int)1]: SUCCESS
+[memory_leak_009.pointer_dereference.3] line 235 dereference failure: deallocated dynamic object in p[(signed long int)1]: SUCCESS
+[memory_leak_009.pointer_dereference.2] line 235 dereference failure: pointer invalid in p[(signed long int)1]: SUCCESS
+[memory_leak_009.pointer_dereference.1] line 235 dereference failure: pointer NULL in p[(signed long int)1]: SUCCESS
+[memory_leak_009.pointer_dereference.4] line 235 dereference failure: dead object in p[(signed long int)1]: SUCCESS
+[memory_leak_009.precondition_instance.1] line 236 free argument must be dynamic object: SUCCESS
+[memory_leak_009.precondition_instance.2] line 236 free argument has offset zero: SUCCESS
+[memory_leak_009.precondition_instance.3] line 236 double free: SUCCESS
+[memory_leak_009.precondition_instance.4] line 236 free called for new[] object: SUCCESS
+
+memory_leak.c function memory_leak_0010
+[memory_leak_0010.pointer_dereference.6] line 254 dereference failure: pointer outside object bounds in p2[(signed long int)4]: SUCCESS
+[memory_leak_0010.pointer_dereference.7] line 254 dereference failure: invalid integer address in p2[(signed long int)4]: SUCCESS
+[memory_leak_0010.pointer_dereference.5] line 254 dereference failure: pointer outside dynamic object bounds in p2[(signed long int)4]: SUCCESS
+[memory_leak_0010.pointer_dereference.4] line 254 dereference failure: dead object in p2[(signed long int)4]: SUCCESS
+[memory_leak_0010.pointer_dereference.3] line 254 dereference failure: deallocated dynamic object in p2[(signed long int)4]: SUCCESS
+[memory_leak_0010.pointer_dereference.2] line 254 dereference failure: pointer invalid in p2[(signed long int)4]: SUCCESS
+[memory_leak_0010.pointer_dereference.1] line 254 dereference failure: pointer NULL in p2[(signed long int)4]: SUCCESS
+[memory_leak_0010.precondition_instance.1] line 255 free argument must be dynamic object: SUCCESS
+[memory_leak_0010.precondition_instance.2] line 255 free argument has offset zero: SUCCESS
+[memory_leak_0010.precondition_instance.3] line 255 double free: SUCCESS
+[memory_leak_0010.precondition_instance.4] line 255 free called for new[] object: SUCCESS
+
+memory_leak.c function memory_leak_0011
+[memory_leak_0011.precondition_instance.1] line 280 free argument must be dynamic object: SUCCESS
+[memory_leak_0011.precondition_instance.2] line 280 free argument has offset zero: SUCCESS
+[memory_leak_0011.precondition_instance.3] line 280 double free: SUCCESS
+[memory_leak_0011.precondition_instance.4] line 280 free called for new[] object: SUCCESS
+
+memory_leak.c function memory_leak_0012
+[memory_leak_0012.pointer_dereference.7] line 317 dereference failure: invalid integer address in *p: SUCCESS
+[memory_leak_0012.pointer_dereference.6] line 317 dereference failure: pointer outside object bounds in *p: SUCCESS
+[memory_leak_0012.pointer_dereference.5] line 317 dereference failure: pointer outside dynamic object bounds in *p: SUCCESS
+[memory_leak_0012.pointer_dereference.3] line 317 dereference failure: deallocated dynamic object in *p: SUCCESS
+[memory_leak_0012.pointer_dereference.2] line 317 dereference failure: pointer invalid in *p: SUCCESS
+[memory_leak_0012.pointer_dereference.1] line 317 dereference failure: pointer NULL in *p: SUCCESS
+[memory_leak_0012.pointer_dereference.4] line 317 dereference failure: dead object in *p: SUCCESS
+[memory_leak_0012.precondition_instance.1] line 318 free argument must be dynamic object: SUCCESS
+[memory_leak_0012.precondition_instance.2] line 318 free argument has offset zero: SUCCESS
+[memory_leak_0012.precondition_instance.3] line 318 double free: SUCCESS
+[memory_leak_0012.precondition_instance.4] line 318 free called for new[] object: SUCCESS
+
+memory_leak.c function memory_leak_0013
+[memory_leak_0013.pointer_dereference.4] line 352 dereference failure: dead object in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.7] line 352 dereference failure: invalid integer address in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.6] line 352 dereference failure: pointer outside object bounds in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.5] line 352 dereference failure: pointer outside dynamic object bounds in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.3] line 352 dereference failure: deallocated dynamic object in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.2] line 352 dereference failure: pointer invalid in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.1] line 352 dereference failure: pointer NULL in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.18] line 359 dereference failure: dead object in *((signed int *)(char *)((char *)byte_extract_little_endian(*p, 0l, memory_leak_0013_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_leak_0013.pointer_dereference.21] line 359 dereference failure: invalid integer address in *((signed int *)(char *)((char *)byte_extract_little_endian(*p, 0l, memory_leak_0013_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_leak_0013.pointer_dereference.20] line 359 dereference failure: pointer outside object bounds in *((signed int *)(char *)((char *)byte_extract_little_endian(*p, 0l, memory_leak_0013_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_leak_0013.pointer_dereference.19] line 359 dereference failure: pointer outside dynamic object bounds in *((signed int *)(char *)((char *)byte_extract_little_endian(*p, 0l, memory_leak_0013_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_leak_0013.pointer_dereference.17] line 359 dereference failure: deallocated dynamic object in *((signed int *)(char *)((char *)byte_extract_little_endian(*p, 0l, memory_leak_0013_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_leak_0013.pointer_dereference.16] line 359 dereference failure: pointer invalid in *((signed int *)(char *)((char *)byte_extract_little_endian(*p, 0l, memory_leak_0013_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_leak_0013.pointer_dereference.15] line 359 dereference failure: pointer NULL in *((signed int *)(char *)((char *)byte_extract_little_endian(*p, 0l, memory_leak_0013_s_001 *) + (signed long int)0ul)): SUCCESS
+[memory_leak_0013.pointer_dereference.13] line 359 dereference failure: pointer outside object bounds in *p: SUCCESS
+[memory_leak_0013.pointer_dereference.12] line 359 dereference failure: pointer outside dynamic object bounds in *p: SUCCESS
+[memory_leak_0013.pointer_dereference.8] line 359 dereference failure: pointer NULL in *p: SUCCESS
+[memory_leak_0013.pointer_dereference.11] line 359 dereference failure: dead object in *p: SUCCESS
+[memory_leak_0013.pointer_dereference.10] line 359 dereference failure: deallocated dynamic object in *p: SUCCESS
+[memory_leak_0013.pointer_dereference.9] line 359 dereference failure: pointer invalid in *p: SUCCESS
+[memory_leak_0013.pointer_dereference.14] line 359 dereference failure: invalid integer address in *p: SUCCESS
+[memory_leak_0013.pointer_dereference.29] line 360 dereference failure: pointer NULL in *u: SUCCESS
+[memory_leak_0013.precondition_instance.4] line 360 free called for new[] object: SUCCESS
+[memory_leak_0013.precondition_instance.3] line 360 double free: SUCCESS
+[memory_leak_0013.precondition_instance.2] line 360 free argument has offset zero: SUCCESS
+[memory_leak_0013.precondition_instance.1] line 360 free argument must be dynamic object: SUCCESS
+[memory_leak_0013.pointer_dereference.35] line 360 dereference failure: invalid integer address in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.34] line 360 dereference failure: pointer outside object bounds in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.33] line 360 dereference failure: pointer outside dynamic object bounds in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.32] line 360 dereference failure: dead object in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.31] line 360 dereference failure: deallocated dynamic object in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.30] line 360 dereference failure: pointer invalid in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.28] line 360 dereference failure: invalid integer address in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.27] line 360 dereference failure: pointer outside object bounds in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.26] line 360 dereference failure: pointer outside dynamic object bounds in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.25] line 360 dereference failure: dead object in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.24] line 360 dereference failure: deallocated dynamic object in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.23] line 360 dereference failure: pointer invalid in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.22] line 360 dereference failure: pointer NULL in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.37] line 361 dereference failure: pointer invalid in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.42] line 361 dereference failure: invalid integer address in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.41] line 361 dereference failure: pointer outside object bounds in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.40] line 361 dereference failure: pointer outside dynamic object bounds in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.38] line 361 dereference failure: deallocated dynamic object in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.36] line 361 dereference failure: pointer NULL in *u: SUCCESS
+[memory_leak_0013.pointer_dereference.39] line 361 dereference failure: dead object in *u: SUCCESS
+[memory_leak_0013.precondition_instance.5] line 362 free argument must be dynamic object: SUCCESS
+[memory_leak_0013.precondition_instance.6] line 362 free argument has offset zero: SUCCESS
+[memory_leak_0013.precondition_instance.7] line 362 double free: SUCCESS
+[memory_leak_0013.precondition_instance.8] line 362 free called for new[] object: SUCCESS
+
+memory_leak.c function memory_leak_0014
+[memory_leak_0014.pointer_dereference.1] line 377 dereference failure: dead object in *fp1: SUCCESS
+[memory_leak_0014.pointer_dereference.2] line 377 dereference failure: pointer outside object bounds in *fp1: SUCCESS
+[memory_leak_0014.pointer_dereference.5] line 381 dereference failure: deallocated dynamic object in fptr[(signed long int)3]: SUCCESS
+[memory_leak_0014.pointer_dereference.9] line 381 dereference failure: invalid integer address in fptr[(signed long int)3]: SUCCESS
+[memory_leak_0014.pointer_dereference.8] line 381 dereference failure: pointer outside object bounds in fptr[(signed long int)3]: SUCCESS
+[memory_leak_0014.pointer_dereference.7] line 381 dereference failure: pointer outside dynamic object bounds in fptr[(signed long int)3]: SUCCESS
+[memory_leak_0014.pointer_dereference.6] line 381 dereference failure: dead object in fptr[(signed long int)3]: SUCCESS
+[memory_leak_0014.pointer_dereference.4] line 381 dereference failure: pointer invalid in fptr[(signed long int)3]: SUCCESS
+[memory_leak_0014.pointer_dereference.3] line 381 dereference failure: pointer NULL in fptr[(signed long int)3]: SUCCESS
+[memory_leak_0014.pointer_dereference.10] line 382 dereference failure: dead object in *fp1: SUCCESS
+[memory_leak_0014.pointer_dereference.11] line 382 dereference failure: pointer outside object bounds in *fp1: SUCCESS
+[memory_leak_0014.pointer_dereference.12] line 386 dereference failure: dead object in *fp2: SUCCESS
+[memory_leak_0014.pointer_dereference.13] line 386 dereference failure: pointer outside object bounds in *fp2: SUCCESS
+[memory_leak_0014.precondition_instance.4] line 387 free called for new[] object: SUCCESS
+[memory_leak_0014.precondition_instance.3] line 387 double free: SUCCESS
+[memory_leak_0014.precondition_instance.1] line 387 free argument must be dynamic object: SUCCESS
+[memory_leak_0014.precondition_instance.2] line 387 free argument has offset zero: SUCCESS
+
+memory_leak.c function memory_leak_0015
+[memory_leak_0015.precondition_instance.1] line 408 free argument must be dynamic object: SUCCESS
+[memory_leak_0015.precondition_instance.2] line 408 free argument has offset zero: SUCCESS
+[memory_leak_0015.precondition_instance.3] line 408 double free: SUCCESS
+[memory_leak_0015.precondition_instance.4] line 408 free called for new[] object: SUCCESS
+
+memory_leak.c function memory_leak_0016
+[memory_leak_0016.precondition_instance.1] line 431 free argument must be dynamic object: SUCCESS
+[memory_leak_0016.precondition_instance.2] line 431 free argument has offset zero: SUCCESS
+[memory_leak_0016.precondition_instance.3] line 431 double free: SUCCESS
+[memory_leak_0016.precondition_instance.4] line 431 free called for new[] object: SUCCESS
+
+memory_leak.c function memory_leak_0017_func_002
+[memory_leak_0017_func_002.pointer_dereference.3] line 456 dereference failure: deallocated dynamic object in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017_func_002.pointer_dereference.7] line 456 dereference failure: invalid integer address in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017_func_002.pointer_dereference.6] line 456 dereference failure: pointer outside object bounds in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017_func_002.pointer_dereference.5] line 456 dereference failure: pointer outside dynamic object bounds in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017_func_002.pointer_dereference.4] line 456 dereference failure: dead object in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017_func_002.pointer_dereference.2] line 456 dereference failure: pointer invalid in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017_func_002.pointer_dereference.1] line 456 dereference failure: pointer NULL in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017_func_002.pointer_dereference.21] line 462 dereference failure: invalid integer address in memory_leak_0017_gbl_doubleptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_leak_0017_func_002.pointer_dereference.20] line 462 dereference failure: pointer outside object bounds in memory_leak_0017_gbl_doubleptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_leak_0017_func_002.pointer_dereference.19] line 462 dereference failure: pointer outside dynamic object bounds in memory_leak_0017_gbl_doubleptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_leak_0017_func_002.pointer_dereference.18] line 462 dereference failure: dead object in memory_leak_0017_gbl_doubleptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_leak_0017_func_002.pointer_dereference.17] line 462 dereference failure: deallocated dynamic object in memory_leak_0017_gbl_doubleptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_leak_0017_func_002.pointer_dereference.13] line 462 dereference failure: pointer outside object bounds in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017_func_002.pointer_dereference.16] line 462 dereference failure: pointer invalid in memory_leak_0017_gbl_doubleptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_leak_0017_func_002.pointer_dereference.14] line 462 dereference failure: invalid integer address in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017_func_002.pointer_dereference.12] line 462 dereference failure: pointer outside dynamic object bounds in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017_func_002.pointer_dereference.11] line 462 dereference failure: dead object in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017_func_002.pointer_dereference.10] line 462 dereference failure: deallocated dynamic object in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017_func_002.pointer_dereference.9] line 462 dereference failure: pointer invalid in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017_func_002.pointer_dereference.8] line 462 dereference failure: pointer NULL in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017_func_002.pointer_dereference.15] line 462 dereference failure: pointer NULL in memory_leak_0017_gbl_doubleptr[(signed long int)i][(signed long int)j]: SUCCESS
+
+memory_leak.c function memory_leak_0017
+[memory_leak_0017.pointer_dereference.9] line 480 dereference failure: pointer invalid in memory_leak_0017_gbl_doubleptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_leak_0017.pointer_dereference.14] line 480 dereference failure: invalid integer address in memory_leak_0017_gbl_doubleptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_leak_0017.pointer_dereference.13] line 480 dereference failure: pointer outside object bounds in memory_leak_0017_gbl_doubleptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_leak_0017.pointer_dereference.12] line 480 dereference failure: pointer outside dynamic object bounds in memory_leak_0017_gbl_doubleptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_leak_0017.pointer_dereference.11] line 480 dereference failure: dead object in memory_leak_0017_gbl_doubleptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_leak_0017.pointer_dereference.10] line 480 dereference failure: deallocated dynamic object in memory_leak_0017_gbl_doubleptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_leak_0017.pointer_dereference.8] line 480 dereference failure: pointer NULL in memory_leak_0017_gbl_doubleptr[(signed long int)i][(signed long int)j]: SUCCESS
+[memory_leak_0017.pointer_dereference.7] line 480 dereference failure: invalid integer address in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.6] line 480 dereference failure: pointer outside object bounds in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.5] line 480 dereference failure: pointer outside dynamic object bounds in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.4] line 480 dereference failure: dead object in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.3] line 480 dereference failure: deallocated dynamic object in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.2] line 480 dereference failure: pointer invalid in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.1] line 480 dereference failure: pointer NULL in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.18] line 482 dereference failure: dead object in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.precondition_instance.4] line 482 free called for new[] object: SUCCESS
+[memory_leak_0017.precondition_instance.3] line 482 double free: SUCCESS
+[memory_leak_0017.precondition_instance.2] line 482 free argument has offset zero: SUCCESS
+[memory_leak_0017.precondition_instance.1] line 482 free argument must be dynamic object: SUCCESS
+[memory_leak_0017.pointer_dereference.28] line 482 dereference failure: invalid integer address in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.27] line 482 dereference failure: pointer outside object bounds in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.26] line 482 dereference failure: pointer outside dynamic object bounds in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.25] line 482 dereference failure: dead object in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.23] line 482 dereference failure: pointer invalid in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.22] line 482 dereference failure: pointer NULL in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.21] line 482 dereference failure: invalid integer address in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.20] line 482 dereference failure: pointer outside object bounds in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.19] line 482 dereference failure: pointer outside dynamic object bounds in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.15] line 482 dereference failure: pointer NULL in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.17] line 482 dereference failure: deallocated dynamic object in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.16] line 482 dereference failure: pointer invalid in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.24] line 482 dereference failure: deallocated dynamic object in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.29] line 483 dereference failure: pointer NULL in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.35] line 483 dereference failure: invalid integer address in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.34] line 483 dereference failure: pointer outside object bounds in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.33] line 483 dereference failure: pointer outside dynamic object bounds in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.32] line 483 dereference failure: dead object in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.31] line 483 dereference failure: deallocated dynamic object in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.pointer_dereference.30] line 483 dereference failure: pointer invalid in memory_leak_0017_gbl_doubleptr[(signed long int)i]: SUCCESS
+[memory_leak_0017.precondition_instance.5] line 485 free argument must be dynamic object: SUCCESS
+[memory_leak_0017.precondition_instance.8] line 485 free called for new[] object: SUCCESS
+[memory_leak_0017.precondition_instance.6] line 485 free argument has offset zero: SUCCESS
+[memory_leak_0017.precondition_instance.7] line 485 double free: SUCCESS
+
+memory_leak.c function memory_leak_0018_func_001
+[memory_leak_0018_func_001.pointer_dereference.1] line 512 dereference failure: pointer NULL in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018_func_001.pointer_dereference.2] line 512 dereference failure: pointer invalid in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018_func_001.pointer_dereference.3] line 512 dereference failure: deallocated dynamic object in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018_func_001.pointer_dereference.4] line 512 dereference failure: dead object in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018_func_001.pointer_dereference.5] line 512 dereference failure: pointer outside dynamic object bounds in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018_func_001.pointer_dereference.6] line 512 dereference failure: pointer outside object bounds in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018_func_001.pointer_dereference.7] line 512 dereference failure: invalid integer address in memory_leak_0018dst[(signed long int)i]: SUCCESS
+
+memory_leak.c function memory_leak_0018
+[memory_leak_0018.pointer_dereference.4] line 525 dereference failure: dead object in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.7] line 525 dereference failure: invalid integer address in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.6] line 525 dereference failure: pointer outside object bounds in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.5] line 525 dereference failure: pointer outside dynamic object bounds in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.3] line 525 dereference failure: deallocated dynamic object in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.2] line 525 dereference failure: pointer invalid in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.1] line 525 dereference failure: pointer NULL in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.14] line 531 dereference failure: invalid integer address in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.precondition_instance.4] line 531 free called for new[] object: SUCCESS
+[memory_leak_0018.precondition_instance.3] line 531 double free: SUCCESS
+[memory_leak_0018.precondition_instance.2] line 531 free argument has offset zero: SUCCESS
+[memory_leak_0018.precondition_instance.1] line 531 free argument must be dynamic object: SUCCESS
+[memory_leak_0018.pointer_dereference.21] line 531 dereference failure: invalid integer address in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.20] line 531 dereference failure: pointer outside object bounds in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.19] line 531 dereference failure: pointer outside dynamic object bounds in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.18] line 531 dereference failure: dead object in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.16] line 531 dereference failure: pointer invalid in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.15] line 531 dereference failure: pointer NULL in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.13] line 531 dereference failure: pointer outside object bounds in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.12] line 531 dereference failure: pointer outside dynamic object bounds in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.11] line 531 dereference failure: dead object in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.10] line 531 dereference failure: deallocated dynamic object in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.9] line 531 dereference failure: pointer invalid in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.8] line 531 dereference failure: pointer NULL in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.17] line 531 dereference failure: deallocated dynamic object in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.23] line 532 dereference failure: pointer invalid in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.28] line 532 dereference failure: invalid integer address in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.27] line 532 dereference failure: pointer outside object bounds in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.26] line 532 dereference failure: pointer outside dynamic object bounds in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.25] line 532 dereference failure: dead object in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.24] line 532 dereference failure: deallocated dynamic object in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.pointer_dereference.22] line 532 dereference failure: pointer NULL in memory_leak_0018dst[(signed long int)i]: SUCCESS
+[memory_leak_0018.precondition_instance.5] line 534 free argument must be dynamic object: SUCCESS
+[memory_leak_0018.precondition_instance.6] line 534 free argument has offset zero: SUCCESS
+[memory_leak_0018.precondition_instance.7] line 534 double free: SUCCESS
+[memory_leak_0018.precondition_instance.8] line 534 free called for new[] object: SUCCESS
+
+** 0 of 378 failed (1 iteration)
+VERIFICATION SUCCESSFUL

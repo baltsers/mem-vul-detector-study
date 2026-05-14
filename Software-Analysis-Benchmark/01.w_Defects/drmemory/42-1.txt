@@ -1,0 +1,2 @@
+~~Dr.M~~ Dr. Memory version 2.1.0
+Segmentation fault (core dumped)

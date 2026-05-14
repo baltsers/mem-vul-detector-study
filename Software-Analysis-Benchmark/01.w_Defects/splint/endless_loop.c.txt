@@ -1,0 +1,78 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+endless_loop.c: (in function endless_loop_001)
+endless_loop.c:26:2: Unreachable code: ret = a
+  This code will never be reached on any possible execution. (Use -unreachable
+  to inhibit warning)
+endless_loop.c: (in function endless_loop_003)
+endless_loop.c:55:9: Test expression for while not boolean, type int: 1
+  Test expression type is not boolean or int. (Use -predboolint to inhibit
+  warning)
+endless_loop.c:59:2: Unreachable code: ret = a
+endless_loop.c: (in function endless_loop_004)
+endless_loop.c:72:9: Test expression for while not boolean, type int: flag
+endless_loop.c:72:9: Suspected infinite loop.  No value used in loop test
+                        (flag) is modified by test or loop body.
+  This appears to be an infinite loop. Nothing in the body of the loop or the
+  loop test modifies the value of the loop test. Perhaps the specification of a
+  function called in the loop body is missing a modification. (Use -infloops to
+  inhibit warning)
+endless_loop.c: (in function endless_loop_005)
+endless_loop.c:93:9: Test expression for while not boolean, type int:
+                        endless_loop_005_func_001()
+endless_loop.c: (in function endless_loop_006_func_001)
+endless_loop.c:109:9: Test expression for while not boolean, type int: flag
+endless_loop.c:109:9: Suspected infinite loop.  No value used in loop test
+                         (flag) is modified by test or loop body.
+endless_loop.c: (in function endless_loop_007)
+endless_loop.c:131:9: Suspected infinite loop.  No value used in loop test
+                         (flag) is modified by test or loop body.
+endless_loop.c: (in function endless_loop_008)
+endless_loop.c:148:9: Suspected infinite loop.  No value used in loop test
+                         (flag) is modified by test or loop body.
+endless_loop.c: (in function endless_loop_009)
+endless_loop.c:168:9: Test expression for while not boolean, type int: 1
+endless_loop.c:17:6: Function exported but not used outside endless_loop:
+                        endless_loop_001
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   endless_loop.c:28:1: Definition of endless_loop_001
+endless_loop.c:34:6: Function exported but not used outside endless_loop:
+                        endless_loop_002
+   endless_loop.c:45:1: Definition of endless_loop_002
+endless_loop.c:51:6: Function exported but not used outside endless_loop:
+                        endless_loop_003
+   endless_loop.c:61:1: Definition of endless_loop_003
+endless_loop.c:67:6: Function exported but not used outside endless_loop:
+                        endless_loop_004
+   endless_loop.c:78:1: Definition of endless_loop_004
+endless_loop.c:84:5: Function exported but not used outside endless_loop:
+                        endless_loop_005_func_001
+   endless_loop.c:87:1: Definition of endless_loop_005_func_001
+endless_loop.c:89:6: Function exported but not used outside endless_loop:
+                        endless_loop_005
+   endless_loop.c:99:1: Definition of endless_loop_005
+endless_loop.c:105:6: Function exported but not used outside endless_loop:
+                         endless_loop_006_func_001
+   endless_loop.c:115:1: Definition of endless_loop_006_func_001
+endless_loop.c:117:6: Function exported but not used outside endless_loop:
+                         endless_loop_006
+   endless_loop.c:120:1: Definition of endless_loop_006
+endless_loop.c:126:6: Function exported but not used outside endless_loop:
+                         endless_loop_007
+   endless_loop.c:137:1: Definition of endless_loop_007
+endless_loop.c:143:6: Function exported but not used outside endless_loop:
+                         endless_loop_008
+   endless_loop.c:154:1: Definition of endless_loop_008
+endless_loop.c:160:6: Function exported but not used outside endless_loop:
+                         endless_loop_009
+   endless_loop.c:171:1: Definition of endless_loop_009
+

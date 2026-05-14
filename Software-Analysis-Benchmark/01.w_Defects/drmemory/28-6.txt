@@ -1,0 +1,22 @@
+~~Dr.M~~ Dr. Memory version 2.1.0
+~~Dr.M~~ 
+~~Dr.M~~ Error #1: WARNING: heap allocation failed
+~~Dr.M~~ # 0 replace_malloc                                       [/drmemory_package/common/alloc_replace.c:2577]
+~~Dr.M~~ # 1 memory_allocation_failure_006_func_002               [memory_allocation_failure.c:181]
+~~Dr.M~~ # 2 memory_allocation_failure_006                        [memory_allocation_failure.c:193]
+~~Dr.M~~ # 3 _start                                               [/usr/include/bits/stdio2.h:104]
+~~Dr.M~~ 
+~~Dr.M~~ Error #2: UNADDRESSABLE ACCESS: writing 4 byte(s)
+~~Dr.M~~ # 0 memory_allocation_failure_006_func_002               [memory_allocation_failure.c:182]
+~~Dr.M~~ # 1 memory_allocation_failure_006                        [memory_allocation_failure.c:193]
+~~Dr.M~~ # 2 _start                                               [/usr/include/bits/stdio2.h:104]
+~~Dr.M~~ 
+~~Dr.M~~ ERRORS FOUND:
+~~Dr.M~~       1 unique,     1 total unaddressable access(es)
+~~Dr.M~~       0 unique,     0 total uninitialized access(es)
+~~Dr.M~~       0 unique,     0 total invalid heap argument(s)
+~~Dr.M~~       1 unique,     1 total warning(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of leak(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of possible leak(s)
+~~Dr.M~~ Details: /home/ynong/Download/DrMemory-Linux-2.1.0-1/drmemory/logs/DrMemory-01_w_Defects.43672.000/results.txt
+Segmentation fault (core dumped)

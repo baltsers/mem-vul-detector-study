@@ -1,0 +1,21 @@
+==18303== Memcheck, a memory error detector
+==18303== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==18303== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==18303== Command: ./01_w_Defects 29016
+==18303== 
+==18303== 
+==18303== HEAP SUMMARY:
+==18303==     in use at exit: 17 bytes in 1 blocks
+==18303==   total heap usage: 2 allocs, 1 frees, 1,041 bytes allocated
+==18303== 
+==18303== LEAK SUMMARY:
+==18303==    definitely lost: 0 bytes in 0 blocks
+==18303==    indirectly lost: 0 bytes in 0 blocks
+==18303==      possibly lost: 0 bytes in 0 blocks
+==18303==    still reachable: 17 bytes in 1 blocks
+==18303==         suppressed: 0 bytes in 0 blocks
+==18303== Reachable blocks (those to which a pointer was found) are not shown.
+==18303== To see them, rerun with: --leak-check=full --show-leak-kinds=all
+==18303== 
+==18303== For counts of detected and suppressed errors, rerun with: -v
+==18303== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

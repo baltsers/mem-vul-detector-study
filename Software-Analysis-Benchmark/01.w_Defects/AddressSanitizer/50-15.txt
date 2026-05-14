@@ -1,0 +1,17 @@
+AddressSanitizer:DEADLYSIGNAL
+=================================================================
+==71412==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000000 (pc 0x7fedde71d646 bp 0x7ffe66b92d30 sp 0x7ffe66b924b8 T0)
+==71412==The signal is caused by a READ memory access.
+==71412==Hint: address points to the zero page.
+    #0 0x7fedde71d645  (/lib/x86_64-linux-gnu/libc.so.6+0xb1645)
+    #1 0x4b059f in __interceptor_strcpy /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_interceptors.cc:430:22
+    #2 0x53b0d1 in wrong_arguments_func_pointer_015_func_002 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/wrong_arguments_func_pointer.c:438:5
+    #3 0x53b0d1 in wrong_arguments_func_pointer_015 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/wrong_arguments_func_pointer.c:456
+    #4 0x53c126 in wrong_arguments_func_pointer_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/wrong_arguments_func_pointer.c:681:3
+    #5 0x4f76f8 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:320:3
+    #6 0x7fedde68db96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #7 0x41ac89 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ac89)
+
+AddressSanitizer can not provide additional info.
+SUMMARY: AddressSanitizer: SEGV (/lib/x86_64-linux-gnu/libc.so.6+0xb1645) 
+==71412==ABORTING

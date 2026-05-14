@@ -1,0 +1,13 @@
+AddressSanitizer:DEADLYSIGNAL
+=================================================================
+==71534==ERROR: AddressSanitizer: FPE on unknown address 0x00000053d09f (pc 0x00000053d09f bp 0x7fffb4a5edb0 sp 0x7fffb4a5eda0 T0)
+    #0 0x53d09e in zero_division_004_func_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/zero_division.c:58:33
+    #1 0x53d09e in zero_division_004 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/zero_division.c:64
+    #2 0x53d09e in zero_division_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/zero_division.c:278
+    #3 0x4f7745 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:326:3
+    #4 0x7fb103176b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #5 0x41ac89 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ac89)
+
+AddressSanitizer can not provide additional info.
+SUMMARY: AddressSanitizer: FPE /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/zero_division.c:58:33 in zero_division_004_func_001
+==71534==ABORTING

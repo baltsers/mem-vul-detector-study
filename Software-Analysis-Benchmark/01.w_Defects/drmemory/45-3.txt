@@ -1,0 +1,18 @@
+~~Dr.M~~ Dr. Memory version 2.1.0
+~~Dr.M~~ 
+~~Dr.M~~ Error #1: UNADDRESSABLE ACCESS: reading 4 byte(s)
+~~Dr.M~~ # 0 libc.so.6!?                            +0x0      (0xf6e2e1d1 <libc.so.6+0x991d1>)
+~~Dr.M~~ # 1 libc.so.6!__strcpy_chk                 +0x19     (0xf6e9c43a <libc.so.6+0x10743a>)
+~~Dr.M~~ # 2 uninit_memory_access_003                [/usr/include/bits/string_fortified.h:90]
+~~Dr.M~~ # 3 uninit_memory_access_main               [uninit_memory_access.c:473]
+~~Dr.M~~ # 4 main                                    [main.c:290]
+~~Dr.M~~ 
+~~Dr.M~~ ERRORS FOUND:
+~~Dr.M~~       1 unique,     1 total unaddressable access(es)
+~~Dr.M~~       0 unique,     0 total uninitialized access(es)
+~~Dr.M~~       0 unique,     0 total invalid heap argument(s)
+~~Dr.M~~       0 unique,     0 total warning(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of leak(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of possible leak(s)
+~~Dr.M~~ Details: /home/ynong/Download/DrMemory-Linux-2.1.0-1/drmemory/logs/DrMemory-01_w_Defects.52211.000/results.txt
+Segmentation fault (core dumped)

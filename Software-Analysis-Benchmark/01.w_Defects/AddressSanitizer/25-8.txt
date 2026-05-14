@@ -1,0 +1,15 @@
+AddressSanitizer:DEADLYSIGNAL
+=================================================================
+==65866==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000008 (pc 0x000000539847 bp 0x7ffc0e1b4f20 sp 0x7ffc0e1b4e60 T0)
+==65866==The signal is caused by a WRITE memory access.
+==65866==Hint: address points to the zero page.
+    #0 0x539846 in littlemem_st_008_func_002 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/littlemem_st.c:228:38
+    #1 0x539846 in littlemem_st_008 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/littlemem_st.c:237
+    #2 0x539846 in littlemem_st_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/littlemem_st.c:397
+    #3 0x4f6f73 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:170:3
+    #4 0x7f35308a3b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #5 0x41ac89 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ac89)
+
+AddressSanitizer can not provide additional info.
+SUMMARY: AddressSanitizer: SEGV /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/littlemem_st.c:228:38 in littlemem_st_008_func_002
+==65866==ABORTING

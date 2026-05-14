@@ -1,0 +1,18 @@
+MemorySanitizer:DEADLYSIGNAL
+==45536==ERROR: MemorySanitizer: SEGV on unknown address 0x0000ffffffc0 (pc 0x7f164eb116b4 bp 0x7ffd815fd680 sp 0x7ffd815fd108 T45536)
+==45536==The signal is caused by a READ memory access.
+    #0 0x7f164eb116b3  (/lib/x86_64-linux-gnu/libc.so.6+0xb16b3)
+    #1 0x7f164eabd4d2 in _IO_vfprintf (/lib/x86_64-linux-gnu/libc.so.6+0x5d4d2)
+    #2 0x7f164eae890f in vsnprintf (/lib/x86_64-linux-gnu/libc.so.6+0x8890f)
+    #3 0x430462 in vsnprintf /tmp/final/llvm.src/projects/compiler-rt/lib/msan/../sanitizer_common/sanitizer_common_interceptors.inc:1620:1
+    #4 0x43166f in snprintf /tmp/final/llvm.src/projects/compiler-rt/lib/msan/../sanitizer_common/sanitizer_common_interceptors.inc:1691:1
+    #5 0x4c5e11 in uninit_memory_access_011_func_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/uninit_memory_access.c:312:3
+    #6 0x4c5e11 in uninit_memory_access_011 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/uninit_memory_access.c:318
+    #7 0x4c5e11 in uninit_memory_access_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/uninit_memory_access.c:513
+    #8 0x4957bf in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:290:3
+    #9 0x7f164ea81b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #10 0x41b549 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41b549)
+
+MemorySanitizer can not provide additional info.
+SUMMARY: MemorySanitizer: SEGV (/lib/x86_64-linux-gnu/libc.so.6+0xb16b3) 
+==45536==ABORTING

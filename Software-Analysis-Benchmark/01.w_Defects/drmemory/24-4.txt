@@ -1,0 +1,172 @@
+~~Dr.M~~ Dr. Memory version 2.1.0
+~~Dr.M~~ 
+~~Dr.M~~ Error #1: UNADDRESSABLE ACCESS of freed memory: reading 1 byte(s)
+~~Dr.M~~ # 0 replace_strlen                           [/drmemory_package/drmemory/replace.c:412]
+~~Dr.M~~ # 1 libc.so.6!_IO_vfprintf_internal          [/build/glibc-OTsEL5/glibc-2.27/stdio-common/vfprintf.c:1643]
+~~Dr.M~~ # 2 libc.so.6!__printf                       [/build/glibc-OTsEL5/glibc-2.27/stdio-common/printf.c:33]
+~~Dr.M~~ # 3 invalid_memory_access_004                [invalid_memory_access.c:128]
+~~Dr.M~~ # 4 invalid_memory_access_004                [invalid_memory_access.c:133]
+~~Dr.M~~ # 5 invalid_memory_access_main               [invalid_memory_access.c:680]
+~~Dr.M~~ # 6 main                                     [main.c:164]
+~~Dr.M~~ Note: refers to memory that was freed here:
+~~Dr.M~~ Note: # 0 replace_free                             [/drmemory_package/common/alloc_replace.c:2707]
+~~Dr.M~~ Note: # 1 invalid_memory_access_004                [invalid_memory_access.c:128]
+~~Dr.M~~ Note: # 2 invalid_memory_access_main               [invalid_memory_access.c:680]
+~~Dr.M~~ Note: # 3 main                                     [main.c:164]
+~~Dr.M~~ 
+~~Dr.M~~ Error #2: UNADDRESSABLE ACCESS of freed memory: reading 1 byte(s)
+~~Dr.M~~ # 0 libc.so.6!_IO_new_file_xsputn            [/build/glibc-OTsEL5/glibc-2.27/libio/fileops.c:1241]
+~~Dr.M~~ # 1 libc.so.6!_IO_vfprintf_internal          [/build/glibc-OTsEL5/glibc-2.27/stdio-common/vfprintf.c:1643]
+~~Dr.M~~ # 2 libc.so.6!__printf                       [/build/glibc-OTsEL5/glibc-2.27/stdio-common/printf.c:33]
+~~Dr.M~~ # 3 invalid_memory_access_004                [invalid_memory_access.c:128]
+~~Dr.M~~ # 4 invalid_memory_access_004                [invalid_memory_access.c:133]
+~~Dr.M~~ # 5 invalid_memory_access_main               [invalid_memory_access.c:680]
+~~Dr.M~~ # 6 main                                     [main.c:164]
+~~Dr.M~~ Note: refers to 98 byte(s) into memory that was freed here:
+~~Dr.M~~ Note: # 0 replace_free                             [/drmemory_package/common/alloc_replace.c:2707]
+~~Dr.M~~ Note: # 1 invalid_memory_access_004                [invalid_memory_access.c:128]
+~~Dr.M~~ Note: # 2 invalid_memory_access_main               [invalid_memory_access.c:680]
+~~Dr.M~~ Note: # 3 main                                     [main.c:164]
+~~Dr.M~~ 
+~~Dr.M~~ Error #3: UNADDRESSABLE ACCESS of freed memory: reading 1 byte(s)
+~~Dr.M~~ # 0 libc.so.6!_IO_new_file_xsputn            [/build/glibc-OTsEL5/glibc-2.27/libio/fileops.c:1241]
+~~Dr.M~~ # 1 libc.so.6!_IO_vfprintf_internal          [/build/glibc-OTsEL5/glibc-2.27/stdio-common/vfprintf.c:1643]
+~~Dr.M~~ # 2 libc.so.6!__printf                       [/build/glibc-OTsEL5/glibc-2.27/stdio-common/printf.c:33]
+~~Dr.M~~ # 3 invalid_memory_access_004                [invalid_memory_access.c:128]
+~~Dr.M~~ # 4 invalid_memory_access_004                [invalid_memory_access.c:133]
+~~Dr.M~~ # 5 invalid_memory_access_main               [invalid_memory_access.c:680]
+~~Dr.M~~ # 6 main                                     [main.c:164]
+~~Dr.M~~ Note: refers to 97 byte(s) into memory that was freed here:
+~~Dr.M~~ Note: # 0 replace_free                             [/drmemory_package/common/alloc_replace.c:2707]
+~~Dr.M~~ Note: # 1 invalid_memory_access_004                [invalid_memory_access.c:128]
+~~Dr.M~~ Note: # 2 invalid_memory_access_main               [invalid_memory_access.c:680]
+~~Dr.M~~ Note: # 3 main                                     [main.c:164]
+~~Dr.M~~ 
+~~Dr.M~~ Error #4: UNADDRESSABLE ACCESS of freed memory: reading 16 byte(s)
+~~Dr.M~~ # 0 libc.so.6!__memcpy_sse2_unaligned_erms     [../sysdeps/x86_64/multiarch/memmove-vec-unaligned-erms.S:332]
+~~Dr.M~~ # 1 libc.so.6!_IO_new_file_xsputn              [/build/glibc-OTsEL5/glibc-2.27/libio/fileops.c:1258]
+~~Dr.M~~ # 2 libc.so.6!_IO_vfprintf_internal            [/build/glibc-OTsEL5/glibc-2.27/stdio-common/vfprintf.c:1643]
+~~Dr.M~~ # 3 libc.so.6!__printf                         [/build/glibc-OTsEL5/glibc-2.27/stdio-common/printf.c:33]
+~~Dr.M~~ # 4 invalid_memory_access_004                  [invalid_memory_access.c:128]
+~~Dr.M~~ # 5 invalid_memory_access_004                  [invalid_memory_access.c:133]
+~~Dr.M~~ # 6 invalid_memory_access_main                 [invalid_memory_access.c:680]
+~~Dr.M~~ # 7 main                                       [main.c:164]
+~~Dr.M~~ Note: refers to memory that was freed here:
+~~Dr.M~~ Note: # 0 replace_free                             [/drmemory_package/common/alloc_replace.c:2707]
+~~Dr.M~~ Note: # 1 invalid_memory_access_004                [invalid_memory_access.c:128]
+~~Dr.M~~ Note: # 2 invalid_memory_access_main               [invalid_memory_access.c:680]
+~~Dr.M~~ Note: # 3 main                                     [main.c:164]
+~~Dr.M~~ 
+~~Dr.M~~ Error #5: UNADDRESSABLE ACCESS of freed memory: reading 16 byte(s)
+~~Dr.M~~ # 0 libc.so.6!__memcpy_sse2_unaligned_erms     [../sysdeps/x86_64/multiarch/memmove-vec-unaligned-erms.S:333]
+~~Dr.M~~ # 1 libc.so.6!_IO_new_file_xsputn              [/build/glibc-OTsEL5/glibc-2.27/libio/fileops.c:1258]
+~~Dr.M~~ # 2 libc.so.6!_IO_vfprintf_internal            [/build/glibc-OTsEL5/glibc-2.27/stdio-common/vfprintf.c:1643]
+~~Dr.M~~ # 3 libc.so.6!__printf                         [/build/glibc-OTsEL5/glibc-2.27/stdio-common/printf.c:33]
+~~Dr.M~~ # 4 invalid_memory_access_004                  [invalid_memory_access.c:128]
+~~Dr.M~~ # 5 invalid_memory_access_004                  [invalid_memory_access.c:133]
+~~Dr.M~~ # 6 invalid_memory_access_main                 [invalid_memory_access.c:680]
+~~Dr.M~~ # 7 main                                       [main.c:164]
+~~Dr.M~~ Note: refers to 16 byte(s) into memory that was freed here:
+~~Dr.M~~ Note: # 0 replace_free                             [/drmemory_package/common/alloc_replace.c:2707]
+~~Dr.M~~ Note: # 1 invalid_memory_access_004                [invalid_memory_access.c:128]
+~~Dr.M~~ Note: # 2 invalid_memory_access_main               [invalid_memory_access.c:680]
+~~Dr.M~~ Note: # 3 main                                     [main.c:164]
+~~Dr.M~~ 
+~~Dr.M~~ Error #6: UNADDRESSABLE ACCESS of freed memory: reading 16 byte(s)
+~~Dr.M~~ # 0 libc.so.6!__memcpy_sse2_unaligned_erms     [../sysdeps/x86_64/multiarch/memmove-vec-unaligned-erms.S:334]
+~~Dr.M~~ # 1 libc.so.6!_IO_new_file_xsputn              [/build/glibc-OTsEL5/glibc-2.27/libio/fileops.c:1258]
+~~Dr.M~~ # 2 libc.so.6!_IO_vfprintf_internal            [/build/glibc-OTsEL5/glibc-2.27/stdio-common/vfprintf.c:1643]
+~~Dr.M~~ # 3 libc.so.6!__printf                         [/build/glibc-OTsEL5/glibc-2.27/stdio-common/printf.c:33]
+~~Dr.M~~ # 4 invalid_memory_access_004                  [invalid_memory_access.c:128]
+~~Dr.M~~ # 5 invalid_memory_access_004                  [invalid_memory_access.c:133]
+~~Dr.M~~ # 6 invalid_memory_access_main                 [invalid_memory_access.c:680]
+~~Dr.M~~ # 7 main                                       [main.c:164]
+~~Dr.M~~ Note: refers to 32 byte(s) into memory that was freed here:
+~~Dr.M~~ Note: # 0 replace_free                             [/drmemory_package/common/alloc_replace.c:2707]
+~~Dr.M~~ Note: # 1 invalid_memory_access_004                [invalid_memory_access.c:128]
+~~Dr.M~~ Note: # 2 invalid_memory_access_main               [invalid_memory_access.c:680]
+~~Dr.M~~ Note: # 3 main                                     [main.c:164]
+~~Dr.M~~ 
+~~Dr.M~~ Error #7: UNADDRESSABLE ACCESS of freed memory: reading 16 byte(s)
+~~Dr.M~~ # 0 libc.so.6!__memcpy_sse2_unaligned_erms     [../sysdeps/x86_64/multiarch/memmove-vec-unaligned-erms.S:335]
+~~Dr.M~~ # 1 libc.so.6!_IO_new_file_xsputn              [/build/glibc-OTsEL5/glibc-2.27/libio/fileops.c:1258]
+~~Dr.M~~ # 2 libc.so.6!_IO_vfprintf_internal            [/build/glibc-OTsEL5/glibc-2.27/stdio-common/vfprintf.c:1643]
+~~Dr.M~~ # 3 libc.so.6!__printf                         [/build/glibc-OTsEL5/glibc-2.27/stdio-common/printf.c:33]
+~~Dr.M~~ # 4 invalid_memory_access_004                  [invalid_memory_access.c:128]
+~~Dr.M~~ # 5 invalid_memory_access_004                  [invalid_memory_access.c:133]
+~~Dr.M~~ # 6 invalid_memory_access_main                 [invalid_memory_access.c:680]
+~~Dr.M~~ # 7 main                                       [main.c:164]
+~~Dr.M~~ Note: refers to 48 byte(s) into memory that was freed here:
+~~Dr.M~~ Note: # 0 replace_free                             [/drmemory_package/common/alloc_replace.c:2707]
+~~Dr.M~~ Note: # 1 invalid_memory_access_004                [invalid_memory_access.c:128]
+~~Dr.M~~ Note: # 2 invalid_memory_access_main               [invalid_memory_access.c:680]
+~~Dr.M~~ Note: # 3 main                                     [main.c:164]
+~~Dr.M~~ 
+~~Dr.M~~ Error #8: UNADDRESSABLE ACCESS of freed memory: reading 16 byte(s)
+~~Dr.M~~ # 0 libc.so.6!__memcpy_sse2_unaligned_erms     [../sysdeps/x86_64/multiarch/memmove-vec-unaligned-erms.S:336]
+~~Dr.M~~ # 1 libc.so.6!_IO_new_file_xsputn              [/build/glibc-OTsEL5/glibc-2.27/libio/fileops.c:1258]
+~~Dr.M~~ # 2 libc.so.6!_IO_vfprintf_internal            [/build/glibc-OTsEL5/glibc-2.27/stdio-common/vfprintf.c:1643]
+~~Dr.M~~ # 3 libc.so.6!__printf                         [/build/glibc-OTsEL5/glibc-2.27/stdio-common/printf.c:33]
+~~Dr.M~~ # 4 invalid_memory_access_004                  [invalid_memory_access.c:128]
+~~Dr.M~~ # 5 invalid_memory_access_004                  [invalid_memory_access.c:133]
+~~Dr.M~~ # 6 invalid_memory_access_main                 [invalid_memory_access.c:680]
+~~Dr.M~~ # 7 main                                       [main.c:164]
+~~Dr.M~~ Note: refers to 83 byte(s) into memory that was freed here:
+~~Dr.M~~ Note: # 0 replace_free                             [/drmemory_package/common/alloc_replace.c:2707]
+~~Dr.M~~ Note: # 1 invalid_memory_access_004                [invalid_memory_access.c:128]
+~~Dr.M~~ Note: # 2 invalid_memory_access_main               [invalid_memory_access.c:680]
+~~Dr.M~~ Note: # 3 main                                     [main.c:164]
+~~Dr.M~~ 
+~~Dr.M~~ Error #9: UNADDRESSABLE ACCESS of freed memory: reading 16 byte(s)
+~~Dr.M~~ # 0 libc.so.6!__memcpy_sse2_unaligned_erms     [../sysdeps/x86_64/multiarch/memmove-vec-unaligned-erms.S:337]
+~~Dr.M~~ # 1 libc.so.6!_IO_new_file_xsputn              [/build/glibc-OTsEL5/glibc-2.27/libio/fileops.c:1258]
+~~Dr.M~~ # 2 libc.so.6!_IO_vfprintf_internal            [/build/glibc-OTsEL5/glibc-2.27/stdio-common/vfprintf.c:1643]
+~~Dr.M~~ # 3 libc.so.6!__printf                         [/build/glibc-OTsEL5/glibc-2.27/stdio-common/printf.c:33]
+~~Dr.M~~ # 4 invalid_memory_access_004                  [invalid_memory_access.c:128]
+~~Dr.M~~ # 5 invalid_memory_access_004                  [invalid_memory_access.c:133]
+~~Dr.M~~ # 6 invalid_memory_access_main                 [invalid_memory_access.c:680]
+~~Dr.M~~ # 7 main                                       [main.c:164]
+~~Dr.M~~ Note: refers to 67 byte(s) into memory that was freed here:
+~~Dr.M~~ Note: # 0 replace_free                             [/drmemory_package/common/alloc_replace.c:2707]
+~~Dr.M~~ Note: # 1 invalid_memory_access_004                [invalid_memory_access.c:128]
+~~Dr.M~~ Note: # 2 invalid_memory_access_main               [invalid_memory_access.c:680]
+~~Dr.M~~ Note: # 3 main                                     [main.c:164]
+~~Dr.M~~ 
+~~Dr.M~~ Error #10: UNADDRESSABLE ACCESS of freed memory: reading 16 byte(s)
+~~Dr.M~~ # 0 libc.so.6!__memcpy_sse2_unaligned_erms     [../sysdeps/x86_64/multiarch/memmove-vec-unaligned-erms.S:338]
+~~Dr.M~~ # 1 libc.so.6!_IO_new_file_xsputn              [/build/glibc-OTsEL5/glibc-2.27/libio/fileops.c:1258]
+~~Dr.M~~ # 2 libc.so.6!_IO_vfprintf_internal            [/build/glibc-OTsEL5/glibc-2.27/stdio-common/vfprintf.c:1643]
+~~Dr.M~~ # 3 libc.so.6!__printf                         [/build/glibc-OTsEL5/glibc-2.27/stdio-common/printf.c:33]
+~~Dr.M~~ # 4 invalid_memory_access_004                  [invalid_memory_access.c:128]
+~~Dr.M~~ # 5 invalid_memory_access_004                  [invalid_memory_access.c:133]
+~~Dr.M~~ # 6 invalid_memory_access_main                 [invalid_memory_access.c:680]
+~~Dr.M~~ # 7 main                                       [main.c:164]
+~~Dr.M~~ Note: refers to 51 byte(s) into memory that was freed here:
+~~Dr.M~~ Note: # 0 replace_free                             [/drmemory_package/common/alloc_replace.c:2707]
+~~Dr.M~~ Note: # 1 invalid_memory_access_004                [invalid_memory_access.c:128]
+~~Dr.M~~ Note: # 2 invalid_memory_access_main               [invalid_memory_access.c:680]
+~~Dr.M~~ Note: # 3 main                                     [main.c:164]
+~~Dr.M~~ 
+~~Dr.M~~ Error #11: UNADDRESSABLE ACCESS of freed memory: reading 16 byte(s)
+~~Dr.M~~ # 0 libc.so.6!__memcpy_sse2_unaligned_erms     [../sysdeps/x86_64/multiarch/memmove-vec-unaligned-erms.S:339]
+~~Dr.M~~ # 1 libc.so.6!_IO_new_file_xsputn              [/build/glibc-OTsEL5/glibc-2.27/libio/fileops.c:1258]
+~~Dr.M~~ # 2 libc.so.6!_IO_vfprintf_internal            [/build/glibc-OTsEL5/glibc-2.27/stdio-common/vfprintf.c:1643]
+~~Dr.M~~ # 3 libc.so.6!__printf                         [/build/glibc-OTsEL5/glibc-2.27/stdio-common/printf.c:33]
+~~Dr.M~~ # 4 invalid_memory_access_004                  [invalid_memory_access.c:128]
+~~Dr.M~~ # 5 invalid_memory_access_004                  [invalid_memory_access.c:133]
+~~Dr.M~~ # 6 invalid_memory_access_main                 [invalid_memory_access.c:680]
+~~Dr.M~~ # 7 main                                       [main.c:164]
+~~Dr.M~~ Note: refers to 35 byte(s) into memory that was freed here:
+~~Dr.M~~ Note: # 0 replace_free                             [/drmemory_package/common/alloc_replace.c:2707]
+~~Dr.M~~ Note: # 1 invalid_memory_access_004                [invalid_memory_access.c:128]
+~~Dr.M~~ Note: # 2 invalid_memory_access_main               [invalid_memory_access.c:680]
+~~Dr.M~~ Note: # 3 main                                     [main.c:164]
+~~Dr.M~~ 
+~~Dr.M~~ ERRORS FOUND:
+~~Dr.M~~      11 unique,   207 total unaddressable access(es)
+~~Dr.M~~       0 unique,     0 total uninitialized access(es)
+~~Dr.M~~       0 unique,     0 total invalid heap argument(s)
+~~Dr.M~~       0 unique,     0 total warning(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of leak(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of possible leak(s)
+~~Dr.M~~ Details: /home/ynong/Download/DrMemory-Linux-2.1.0-1/drmemory/logs/DrMemory-01_w_Defects.1028.000/results.txt

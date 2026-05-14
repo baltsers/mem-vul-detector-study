@@ -1,0 +1,34 @@
+==38125== Memcheck, a memory error detector
+==38125== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==38125== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==38125== Command: ./01_w_Defects 28013
+==38125== 
+==38125== Warning: set address range perms: large range [0x5bea040, 0x1f5839d5) (undefined)
+==38125== Warning: set address range perms: large range [0x1f584040, 0x38f1d9d5) (undefined)
+==38125== Warning: set address range perms: large range [0x38f1e040, 0x528b79d5) (undefined)
+==38125== Warning: set address range perms: large range [0x59e43040, 0x737dc9d5) (undefined)
+==38125== Warning: set address range perms: large range [0x737dd040, 0x8d1769d5) (undefined)
+==38125== Warning: set address range perms: large range [0x8d177040, 0xa6b109d5) (undefined)
+==38125== Warning: set address range perms: large range [0xa6b11040, 0xc04aa9d5) (undefined)
+==38125== Warning: set address range perms: large range [0xc04ab040, 0xd9e449d5) (undefined)
+==38125== Warning: set address range perms: large range [0xd9e45040, 0xf37de9d5) (undefined)
+==38125== Warning: set address range perms: large range [0xf37df040, 0x10d1789d5) (undefined)
+==38125== Warning: set address range perms: large range [0x5bea028, 0x1f5839ed) (noaccess)
+==38125== Warning: set address range perms: large range [0x1f584028, 0x38f1d9ed) (noaccess)
+==38125== Warning: set address range perms: large range [0x38f1e028, 0x528b79ed) (noaccess)
+==38125== Warning: set address range perms: large range [0x59e43028, 0x737dc9ed) (noaccess)
+==38125== Warning: set address range perms: large range [0x737dd028, 0x8d1769ed) (noaccess)
+==38125== Warning: set address range perms: large range [0x8d177028, 0xa6b109ed) (noaccess)
+==38125== Warning: set address range perms: large range [0xa6b11028, 0xc04aa9ed) (noaccess)
+==38125== Warning: set address range perms: large range [0xc04ab028, 0xd9e449ed) (noaccess)
+==38125== Warning: set address range perms: large range [0xd9e45028, 0xf37de9ed) (noaccess)
+==38125== Warning: set address range perms: large range [0xf37df028, 0x10d1789ed) (noaccess)
+==38125== 
+==38125== HEAP SUMMARY:
+==38125==     in use at exit: 0 bytes in 0 blocks
+==38125==   total heap usage: 12 allocs, 12 frees, 4,294,968,354 bytes allocated
+==38125== 
+==38125== All heap blocks were freed -- no leaks are possible
+==38125== 
+==38125== For counts of detected and suppressed errors, rerun with: -v
+==38125== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

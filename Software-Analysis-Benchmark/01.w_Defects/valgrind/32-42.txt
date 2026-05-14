@@ -1,0 +1,27 @@
+==65121== Memcheck, a memory error detector
+==65121== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==65121== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==65121== Command: ./01_w_Defects 32042
+==65121== 
+*** stack smashing detected ***: <unknown> terminated
+==65121== 
+==65121== Process terminating with default action of signal 6 (SIGABRT)
+==65121==    at 0x5437E97: raise (raise.c:51)
+==65121==    by 0x5439800: abort (abort.c:79)
+==65121==    by 0x5482896: __libc_message (libc_fatal.c:181)
+==65121==    by 0x552DCD0: __fortify_fail_abort (fortify_fail.c:33)
+==65121==    by 0x552DC91: __stack_chk_fail (stack_chk_fail.c:29)
+==65121==    by 0x408978: overrun_st_042 (overrun_st.c:593)
+==65121==    by 0x100000000: ???
+==65121==    by 0x1FFEFFFE4F: ???
+==65121==    by 0x401BBC: main (main.c:212)
+==65121== 
+==65121== HEAP SUMMARY:
+==65121==     in use at exit: 0 bytes in 0 blocks
+==65121==   total heap usage: 1 allocs, 1 frees, 1,024 bytes allocated
+==65121== 
+==65121== All heap blocks were freed -- no leaks are possible
+==65121== 
+==65121== For counts of detected and suppressed errors, rerun with: -v
+==65121== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+Aborted (core dumped)

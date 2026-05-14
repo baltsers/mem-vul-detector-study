@@ -1,0 +1,14 @@
+AddressSanitizer:DEADLYSIGNAL
+=================================================================
+==66050==ERROR: AddressSanitizer: SEGV on unknown address 0x00003388a1a9 (pc 0x0000004fc6a6 bp 0x7ffd564d3a10 sp 0x7ffd564d39e0 T0)
+==66050==The signal is caused by a READ memory access.
+    #0 0x4fc6a5 in memory_allocation_failure_007_func_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:222:54
+    #1 0x4fc6a5 in memory_allocation_failure_007 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:241
+    #2 0x4fc6a5 in memory_allocation_failure_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:758
+    #3 0x4f705a in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:188:3
+    #4 0x7f65587afb96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #5 0x41ac89 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ac89)
+
+AddressSanitizer can not provide additional info.
+SUMMARY: AddressSanitizer: SEGV /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:222:54 in memory_allocation_failure_007_func_001
+==66050==ABORTING

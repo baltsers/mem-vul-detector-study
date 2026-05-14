@@ -1,0 +1,39 @@
+==67720== Memcheck, a memory error detector
+==67720== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==67720== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==67720== Command: ./01_w_Defects 42002
+==67720== 
+==67720== 
+==67720== Process terminating with default action of signal 11 (SIGSEGV)
+==67720==  Access not within mapped region at address 0x1FFEDFFE08
+==67720==    at 0x410994: st_overflow_002 (st_overflow.c:55)
+==67720==  If you believe this happened as a result of a stack
+==67720==  overflow in your program's main thread (unlikely but
+==67720==  possible), you can try to increase the size of the
+==67720==  main thread stack using the --main-stacksize= flag.
+==67720==  The main thread stack size used in this run was 1048576.
+==67720== 
+==67720== Process terminating with default action of signal 11 (SIGSEGV)
+==67720==  Access not within mapped region at address 0x1FFEDFFE00
+==67720==    at 0x4A2A650: _vgnU_freeres (in /usr/lib/valgrind/vgpreload_core-amd64-linux.so)
+==67720==  If you believe this happened as a result of a stack
+==67720==  overflow in your program's main thread (unlikely but
+==67720==  possible), you can try to increase the size of the
+==67720==  main thread stack using the --main-stacksize= flag.
+==67720==  The main thread stack size used in this run was 1048576.
+==67720== 
+==67720== HEAP SUMMARY:
+==67720==     in use at exit: 1,024 bytes in 1 blocks
+==67720==   total heap usage: 1 allocs, 0 frees, 1,024 bytes allocated
+==67720== 
+==67720== LEAK SUMMARY:
+==67720==    definitely lost: 0 bytes in 0 blocks
+==67720==    indirectly lost: 0 bytes in 0 blocks
+==67720==      possibly lost: 0 bytes in 0 blocks
+==67720==    still reachable: 1,024 bytes in 1 blocks
+==67720==         suppressed: 0 bytes in 0 blocks
+==67720== Rerun with --leak-check=full to see details of leaked memory
+==67720== 
+==67720== For counts of detected and suppressed errors, rerun with: -v
+==67720== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+Segmentation fault (core dumped)

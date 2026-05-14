@@ -1,0 +1,19 @@
+AddressSanitizer:DEADLYSIGNAL
+=================================================================
+==13244==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000000 (pc 0x00000054e171 bp 0x7ffe24a75310 sp 0x7ffe24a752d0 T0)
+==13244==The signal is caused by a READ memory access.
+==13244==Hint: address points to the zero page.
+    #0 0x54e170 in invalid_memory_access_005 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c
+    #1 0x54e22f in invalid_memory_access_005 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:158:22
+    #2 0x54e22f in invalid_memory_access_005 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:158:22
+    #3 0x54e22f in invalid_memory_access_005 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:158:22
+    #4 0x54e22f in invalid_memory_access_005 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:158:22
+    #5 0x54e22f in invalid_memory_access_005 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:158:22
+    #6 0x55172d in invalid_memory_access_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:685:3
+    #7 0x4f8c42 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:164:3
+    #8 0x7f1571e0bb96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #9 0x41ad39 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ad39)
+
+AddressSanitizer can not provide additional info.
+SUMMARY: AddressSanitizer: SEGV /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c in invalid_memory_access_005
+==13244==ABORTING

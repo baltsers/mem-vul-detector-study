@@ -1,0 +1,14 @@
+MemorySanitizer:DEADLYSIGNAL
+==46167==ERROR: MemorySanitizer: SEGV on unknown address 0x00000000000d (pc 0x0000004d03c0 bp 0x7fff08d23f40 sp 0x7fff08d23f20 T46167)
+==46167==The signal is caused by a WRITE memory access.
+==46167==Hint: address points to the zero page.
+    #0 0x4d03bf in wrong_arguments_func_pointer_013_func_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/wrong_arguments_func_pointer.c:371:13
+    #1 0x4d1a68 in wrong_arguments_func_pointer_013 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/wrong_arguments_func_pointer.c:380:2
+    #2 0x4d1a68 in wrong_arguments_func_pointer_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/wrong_arguments_func_pointer.c:671
+    #3 0x4959c7 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:320:3
+    #4 0x7fef4dcd5b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #5 0x41b549 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41b549)
+
+MemorySanitizer can not provide additional info.
+SUMMARY: MemorySanitizer: SEGV /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/wrong_arguments_func_pointer.c:371:13 in wrong_arguments_func_pointer_013_func_001
+==46167==ABORTING

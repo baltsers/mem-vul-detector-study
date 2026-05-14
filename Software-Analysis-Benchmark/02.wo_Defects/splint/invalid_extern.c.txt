@@ -1,0 +1,45 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+invalid_extern.c: (in function invalid_extern_006)
+invalid_extern.c:61:32: Arrow access from possibly null pointer
+    invalid_extern_001_glb_006_str: invalid_extern_001_glb_006_str->csr
+  A possibly null pointer is dereferenced.  Value is either the result of a
+  function which may return null (in which case, code should check it is not
+  null), or a global, parameter or structure field declared with the null
+  qualifier. (Use -nullderef to inhibit warning)
+   invalid_extern.c:60:35: Storage invalid_extern_001_glb_006_str may become
+   null
+invalid_extern.c:62:2: Global storage *invalid_extern_001_glb_006_str contains
+                          1 undefined field when call returns: data
+  Storage derivable from a parameter, return value or global is not defined.
+  Use /*@out@*/ to denote passed or returned storage which need not be defined.
+  (Use -compdef to inhibit warning)
+invalid_extern.c:33:6: Function exported but not used outside invalid_extern:
+                          invalid_extern_001
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   invalid_extern.c:36:1: Definition of invalid_extern_001
+invalid_extern.c:38:6: Function exported but not used outside invalid_extern:
+                          invalid_extern_002
+   invalid_extern.c:41:1: Definition of invalid_extern_002
+invalid_extern.c:43:6: Function exported but not used outside invalid_extern:
+                          invalid_extern_003
+   invalid_extern.c:46:1: Definition of invalid_extern_003
+invalid_extern.c:48:6: Function exported but not used outside invalid_extern:
+                          invalid_extern_004
+   invalid_extern.c:51:1: Definition of invalid_extern_004
+invalid_extern.c:53:6: Function exported but not used outside invalid_extern:
+                          invalid_extern_005
+   invalid_extern.c:56:1: Definition of invalid_extern_005
+invalid_extern.c:58:6: Function exported but not used outside invalid_extern:
+                          invalid_extern_006
+   invalid_extern.c:62:1: Definition of invalid_extern_006
+

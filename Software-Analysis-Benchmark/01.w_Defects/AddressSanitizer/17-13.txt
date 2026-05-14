@@ -1,0 +1,14 @@
+AddressSanitizer:DEADLYSIGNAL
+=================================================================
+==13605==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000018 (pc 0x00000053715a bp 0x7fff21248f30 sp 0x7fff21248e00 T0)
+==13605==The signal is caused by a WRITE memory access.
+==13605==Hint: address points to the zero page.
+    #0 0x537159 in free_null_pointer_013 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/free_null_pointer.c
+    #1 0x538120 in free_null_pointer_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/free_null_pointer.c:632:3
+    #2 0x4f866b in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:122:3
+    #3 0x7fb6c660fb96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #4 0x41ad39 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ad39)
+
+AddressSanitizer can not provide additional info.
+SUMMARY: AddressSanitizer: SEGV /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/free_null_pointer.c in free_null_pointer_013
+==13605==ABORTING

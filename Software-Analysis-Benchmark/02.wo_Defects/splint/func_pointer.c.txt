@@ -1,0 +1,132 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+func_pointer.c: (in function func_pointer_002_func_001)
+func_pointer.c:55:2: Operand of ++ is non-numeric (char): a
+  Types are incompatible. (Use -type to inhibit warning)
+func_pointer.c:56:9: Return value type char does not match declared type int:
+                        (a)
+  To make char and int types equivalent, use +charint.
+func_pointer.c: (in function func_pointer_003)
+func_pointer.c:82:5: Test expression for if not boolean, type int: 1
+  Test expression type is not boolean or int. (Use -predboolint to inhibit
+  warning)
+func_pointer.c:88:9: Assignment of long int to int: sink = ret
+  To ignore type qualifiers in type comparisons use +ignorequals.
+func_pointer.c:88:16: Variable ret used before definition
+  An rvalue is used that may not be initialized to a value on some execution
+  path. (Use -usedef to inhibit warning)
+func_pointer.c: (in function func_pointer_004_func_001)
+func_pointer.c:103:9: Assignment of size_t to int: i = strlen(str1)
+  To allow arbitrary integral types to match any integral type, use
+  +matchanyintegral.
+func_pointer.c:104:35: Function malloc expects arg 1 to be size_t gets int:
+                          i + 1
+func_pointer.c:113:16: Possibly null storage str_rev returned as non-null:
+                          str_rev
+  Function returns a possibly null pointer, but is not declared using
+  /*@null@*/ annotation of result.  If function may return NULL, add /*@null@*/
+  annotation to the return value declaration. (Use -nullret to inhibit warning)
+   func_pointer.c:104:19: Storage str_rev may become null
+func_pointer.c:117:16: Null storage returned as non-null: NULL
+func_pointer.c: (in function func_pointer_005_func_002)
+func_pointer.c:160:3: Index of possibly null pointer func_pointer_005_doubleptr_
+                         gbl: func_pointer_005_doubleptr_gbl
+  A possibly null pointer is dereferenced.  Value is either the result of a
+  function which may return null (in which case, code should check it is not
+  null), or a global, parameter or structure field declared with the null
+  qualifier. (Use -nullderef to inhibit warning)
+   func_pointer.c:156:33: Storage func_pointer_005_doubleptr_gbl may become
+   null
+func_pointer.c:166:4: Index of possibly null pointer func_pointer_005_doubleptr_
+                         gbl[]: func_pointer_005_doubleptr_gbl[i]
+   func_pointer.c:160:37: Storage func_pointer_005_doubleptr_gbl[] may become
+   null
+func_pointer.c:169:9: Storage func_pointer_005_doubleptr_gbl[] reachable from
+                         return value is fresh (should be unqualified)
+  Storage derivable from a parameter does not match the alias kind expected for
+  the formal parameter. (Use -compmempass to inhibit warning)
+   func_pointer.c:160:3: Fresh storage func_pointer_005_doubleptr_gbl[] created
+func_pointer.c:169:40: Function returns with global func_pointer_005_doubleptr_g
+                          bl referencing released storage
+  A global variable does not satisfy its annotations when control is
+  transferred. (Use -globstate to inhibit warning)
+   func_pointer.c:169:9: Storage func_pointer_005_doubleptr_gbl released
+func_pointer.c:202:41: Global func_pointer_006_doubleptr_gbl initialized to
+                          null value: func_pointer_006_doubleptr_gbl = NULL
+  A reference with no null annotation is assigned or initialized to NULL.  Use
+  /*@null@*/ to declare the reference as a possibly null pointer. (Use
+  -nullassign to inhibit warning)
+func_pointer.c:202:41: Global func_pointer_006_doubleptr_gbl initialized to
+    null value: float ** func_pointer_006_doubleptr_gbl = NULL = NULL
+func_pointer.c: (in function func_pointer_006_func_002)
+func_pointer.c:220:3: Index of possibly null pointer func_pointer_006_doubleptr_
+                         gbl: func_pointer_006_doubleptr_gbl
+   func_pointer.c:216:33: Storage func_pointer_006_doubleptr_gbl may become
+   null
+func_pointer.c:226:4: Index of possibly null pointer func_pointer_006_doubleptr_
+                         gbl[]: func_pointer_006_doubleptr_gbl[i]
+   func_pointer.c:220:37: Storage func_pointer_006_doubleptr_gbl[] may become
+   null
+func_pointer.c:226:4: Assignment of int to float:
+                         func_pointer_006_doubleptr_gbl[i][j] = i
+  To allow all numeric types to match, use +relaxtypes.
+func_pointer.c:229:9: Storage func_pointer_006_doubleptr_gbl[] reachable from
+                         return value is fresh (should be unqualified)
+   func_pointer.c:220:3: Fresh storage func_pointer_006_doubleptr_gbl[] created
+func_pointer.c:229:40: Function returns with global func_pointer_006_doubleptr_g
+                          bl referencing released storage
+   func_pointer.c:229:9: Storage func_pointer_006_doubleptr_gbl released
+func_pointer.c: (in function func_pointer_006_func_003)
+func_pointer.c:239:4: Assignment of int to float:
+                         func_pointer_006_doubleptr_gbl[i][j] = i
+func_pointer.c:242:9: Unqualified storage func_pointer_006_doubleptr_gbl
+    returned as implicitly only: func_pointer_006_doubleptr_gbl
+  Unqualified storage is transferred in an inconsistent way. (Use
+  -unqualifiedtrans to inhibit warning)
+   func_pointer.c:216:2: Storage func_pointer_006_doubleptr_gbl created
+func_pointer.c:242:40: Function returns with global func_pointer_006_doubleptr_g
+                          bl referencing released storage
+   func_pointer.c:242:9: Storage func_pointer_006_doubleptr_gbl released
+func_pointer.c: (in function func_pointer_006_func_004)
+func_pointer.c:250:12: Unqualified storage func_pointer_006_doubleptr_gbl[i]
+    passed as only param: free (func_pointer_006_doubleptr_gbl[i])
+func_pointer.c:253:10: Unqualified storage func_pointer_006_doubleptr_gbl
+    passed as only param: free (func_pointer_006_doubleptr_gbl)
+   func_pointer.c:216:2: Storage func_pointer_006_doubleptr_gbl created
+func_pointer.c:255:9: Null storage func_pointer_006_doubleptr_gbl returned as
+                         non-null: func_pointer_006_doubleptr_gbl
+   func_pointer.c:254:38: Storage func_pointer_006_doubleptr_gbl becomes null
+func_pointer.c:255:9: Unqualified storage func_pointer_006_doubleptr_gbl
+    returned as implicitly only: func_pointer_006_doubleptr_gbl
+   func_pointer.c:216:2: Storage func_pointer_006_doubleptr_gbl created
+func_pointer.c:255:40: Function returns with global func_pointer_006_doubleptr_g
+                          bl referencing released storage
+   func_pointer.c:255:9: Storage func_pointer_006_doubleptr_gbl released
+func_pointer.c: (in function func_pointer_006)
+func_pointer.c:267:6: Fresh storage func_pointer_006_doubleptr_gbl (type float
+    **) not released before assignment: func_pointer_006_doubleptr_gbl = fptr()
+  A memory leak has been detected. Storage allocated locally is not released
+  before the last reference to it is lost. (Use -mustfreefresh to inhibit
+  warning)
+   func_pointer.c:265:6: Fresh storage func_pointer_006_doubleptr_gbl created
+func_pointer.c:276:6: Fresh storage func_pointer_006_doubleptr_gbl (type float
+    **) not released before assignment: func_pointer_006_doubleptr_gbl = fptr()
+   func_pointer.c:267:6: Fresh storage func_pointer_006_doubleptr_gbl created
+func_pointer.c: (in function func_pointer_007_func_001)
+func_pointer.c:287:9: Return value type char does not match declared type int:
+                         (a[i])
+func_pointer.c:306:38: Function parameter a is incomplete type (inner array
+                          must have bounds): float [3] []
+  A formal parameter is declared with an incomplete type. (Use -incompletetype
+  to inhibit warning)
+func_pointer.c: (in function func_pointer_008)
+func_pointer.c:317:30: Unnamed function parameter 1 is incomplete type (inner
+                          array must have bounds): float [3] []

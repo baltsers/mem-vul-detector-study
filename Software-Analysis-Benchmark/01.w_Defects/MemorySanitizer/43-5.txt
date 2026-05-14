@@ -1,0 +1,20 @@
+MemorySanitizer:DEADLYSIGNAL
+==18617==ERROR: MemorySanitizer: SEGV on unknown address 0x7ffe1aa2c07f (pc 0x00000053083b bp 0x7ffdd6a2c0c0 sp 0x7ffdd6a2bf50 T18617)
+==18617==The signal is caused by a READ memory access.
+    #0 0x53083a in st_underrun_005_func_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c
+    #1 0x530ab1 in st_underrun_005_func_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c:155:4
+    #2 0x530ab1 in st_underrun_005_func_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c:155:4
+    #3 0x530ab1 in st_underrun_005_func_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c:155:4
+    #4 0x530ab1 in st_underrun_005_func_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c:155:4
+    #5 0x530ab1 in st_underrun_005_func_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c:155:4
+    #6 0x530ab1 in st_underrun_005_func_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c:155:4
+    #7 0x530ab1 in st_underrun_005_func_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c:155:4
+    #8 0x530cf9 in st_underrun_005 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c:170:2
+    #9 0x531f94 in st_underrun_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c:285:3
+    #10 0x49b6e3 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:278:3
+    #11 0x7f7d23006b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #12 0x41b6a9 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41b6a9)
+
+MemorySanitizer can not provide additional info.
+SUMMARY: MemorySanitizer: SEGV /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/st_underrun.c in st_underrun_005_func_001
+==18617==ABORTING

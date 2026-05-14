@@ -1,0 +1,21 @@
+==68567== Memcheck, a memory error detector
+==68567== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==68567== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==68567== Command: ./01_w_Defects 43002
+==68567== 
+==68567== Conditional jump or move depends on uninitialised value(s)
+==68567==    at 0x412DAA: st_underrun_002_func_001 (st_underrun.c:51)
+==68567==    by 0x412E36: st_underrun_002 (st_underrun.c:62)
+==68567==    by 0x41335C: st_underrun_main (st_underrun.c:270)
+==68567==    by 0x401D32: main (main.c:278)
+==68567== 
+==68567== 
+==68567== HEAP SUMMARY:
+==68567==     in use at exit: 0 bytes in 0 blocks
+==68567==   total heap usage: 1 allocs, 1 frees, 1,024 bytes allocated
+==68567== 
+==68567== All heap blocks were freed -- no leaks are possible
+==68567== 
+==68567== For counts of detected and suppressed errors, rerun with: -v
+==68567== Use --track-origins=yes to see where uninitialised values come from
+==68567== ERROR SUMMARY: 81 errors from 1 contexts (suppressed: 0 from 0)

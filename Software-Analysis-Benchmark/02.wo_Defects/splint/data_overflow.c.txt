@@ -1,0 +1,130 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+HeaderFile.h:18:17: Variable sink shadows static declaration
+  An outer declaration is shadowed by the local declaration. (Use -shadow to
+  inhibit warning)
+   data_overflow.c:11:12: Previous definition of sink: int
+data_overflow.c: (in function data_overflow_001)
+data_overflow.c:22:13: Variable max initialized to type int, expects char: 0x70
+  To make char and int types equivalent, use +charint.
+data_overflow.c:24:8: Incompatible types for + (char, int): max + 2
+data_overflow.c:25:9: Assignment of char to int: sink = ret
+data_overflow.c: (in function data_overflow_002)
+data_overflow.c:36:2: Assignment of int to short int: ret = max + 2
+  To ignore type qualifiers in type comparisons use +ignorequals.
+data_overflow.c: (in function data_overflow_004)
+data_overflow.c:62:9: Assignment of long int to int: sink = ret
+data_overflow.c: (in function data_overflow_005)
+data_overflow.c:71:22: Variable max initialized to type int, expects unsigned
+                          char: 0xfe
+data_overflow.c:73:8: Incompatible types for + (unsigned char, int): max + 1
+data_overflow.c:74:9: Assignment of unsigned char to int: sink = ret
+data_overflow.c: (in function data_overflow_006)
+data_overflow.c:85:2: Assignment of int to unsigned short int: ret = max + 1
+  To ignore signs in type comparisons use +ignoresigns
+data_overflow.c:86:9: Assignment of unsigned short int to int: sink = ret
+data_overflow.c: (in function data_overflow_007)
+data_overflow.c:95:21: Variable max initialized to type int, expects unsigned
+                          int: 0xfffffffe
+data_overflow.c:98:9: Assignment of unsigned int to int: sink = ret
+data_overflow.c: (in function data_overflow_008)
+data_overflow.c:107:22: Variable max initialized to type int, expects unsigned
+                           long int: 0xfffffffe
+data_overflow.c:110:9: Assignment of unsigned long int to int: sink = ret
+data_overflow.c: (in function data_overflow_024)
+data_overflow.c:336:9: Assignment of float to int: sink = ret
+  To allow all numeric types to match, use +relaxtypes.
+data_overflow.c: (in function data_overflow_025)
+data_overflow.c:352:9: Assignment of double to int: sink = ret
+data_overflow.c:20:6: Function exported but not used outside data_overflow:
+                         data_overflow_001
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   data_overflow.c:26:1: Definition of data_overflow_001
+data_overflow.c:32:6: Function exported but not used outside data_overflow:
+                         data_overflow_002
+   data_overflow.c:38:1: Definition of data_overflow_002
+data_overflow.c:44:6: Function exported but not used outside data_overflow:
+                         data_overflow_003
+   data_overflow.c:51:1: Definition of data_overflow_003
+data_overflow.c:57:6: Function exported but not used outside data_overflow:
+                         data_overflow_004
+   data_overflow.c:63:1: Definition of data_overflow_004
+data_overflow.c:69:6: Function exported but not used outside data_overflow:
+                         data_overflow_005
+   data_overflow.c:75:1: Definition of data_overflow_005
+data_overflow.c:81:6: Function exported but not used outside data_overflow:
+                         data_overflow_006
+   data_overflow.c:87:1: Definition of data_overflow_006
+data_overflow.c:93:6: Function exported but not used outside data_overflow:
+                         data_overflow_007
+   data_overflow.c:99:1: Definition of data_overflow_007
+data_overflow.c:105:6: Function exported but not used outside data_overflow:
+                          data_overflow_008
+   data_overflow.c:111:1: Definition of data_overflow_008
+data_overflow.c:122:6: Function exported but not used outside data_overflow:
+                          data_overflow_009
+   data_overflow.c:127:1: Definition of data_overflow_009
+data_overflow.c:138:6: Function exported but not used outside data_overflow:
+                          data_overflow_010
+   data_overflow.c:143:1: Definition of data_overflow_010
+data_overflow.c:149:6: Function exported but not used outside data_overflow:
+                          data_overflow_011
+   data_overflow.c:156:1: Definition of data_overflow_011
+data_overflow.c:162:6: Function exported but not used outside data_overflow:
+                          data_overflow_012
+   data_overflow.c:168:1: Definition of data_overflow_012
+data_overflow.c:174:6: Function exported but not used outside data_overflow:
+                          data_overflow_013
+   data_overflow.c:180:1: Definition of data_overflow_013
+data_overflow.c:186:6: Function exported but not used outside data_overflow:
+                          data_overflow_014
+   data_overflow.c:193:1: Definition of data_overflow_014
+data_overflow.c:199:6: Function exported but not used outside data_overflow:
+                          data_overflow_015
+   data_overflow.c:207:1: Definition of data_overflow_015
+data_overflow.c:213:6: Function exported but not used outside data_overflow:
+                          data_overflow_016
+   data_overflow.c:219:1: Definition of data_overflow_016
+data_overflow.c:225:6: Function exported but not used outside data_overflow:
+                          data_overflow_017
+   data_overflow.c:231:1: Definition of data_overflow_017
+data_overflow.c:237:5: Function exported but not used outside data_overflow:
+                          data_overflow_018_func_001
+   data_overflow.c:240:1: Definition of data_overflow_018_func_001
+data_overflow.c:242:6: Function exported but not used outside data_overflow:
+                          data_overflow_018
+   data_overflow.c:248:1: Definition of data_overflow_018
+data_overflow.c:254:6: Function exported but not used outside data_overflow:
+                          data_overflow_019_func_001
+   data_overflow.c:260:1: Definition of data_overflow_019_func_001
+data_overflow.c:262:6: Function exported but not used outside data_overflow:
+                          data_overflow_019
+   data_overflow.c:265:1: Definition of data_overflow_019
+data_overflow.c:271:6: Function exported but not used outside data_overflow:
+                          data_overflow_020
+   data_overflow.c:278:1: Definition of data_overflow_020
+data_overflow.c:284:6: Function exported but not used outside data_overflow:
+                          data_overflow_021
+   data_overflow.c:293:1: Definition of data_overflow_021
+data_overflow.c:299:6: Function exported but not used outside data_overflow:
+                          data_overflow_022
+   data_overflow.c:310:1: Definition of data_overflow_022
+data_overflow.c:316:6: Function exported but not used outside data_overflow:
+                          data_overflow_023
+   data_overflow.c:321:1: Definition of data_overflow_023
+data_overflow.c:327:6: Function exported but not used outside data_overflow:
+                          data_overflow_024
+   data_overflow.c:337:1: Definition of data_overflow_024
+data_overflow.c:343:6: Function exported but not used outside data_overflow:
+                          data_overflow_025
+   data_overflow.c:353:1: Definition of data_overflow_025
+

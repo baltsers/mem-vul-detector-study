@@ -1,0 +1,138 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+littlemem_st.c: (in function littlemem_st_001)
+littlemem_st.c:32:3: Assignment of int to char: buf[i] = 1
+  To make char and int types equivalent, use +charint.
+littlemem_st.c: (in function littlemem_st_004)
+littlemem_st.c:93:2: Stack-allocated storage littlemem_st_004_s_001_gbl_str
+                        reachable from global littlemem_st_004_s_001_gbl_str
+  A stack reference is pointed to by an external reference when the function
+  returns. The stack-allocated storage is destroyed after the call, leaving a
+  dangling reference. (Use -stackref to inhibit warning)
+   littlemem_st.c:91:2: Storage littlemem_st_004_s_001_gbl_str becomes
+   stack-allocated storage
+littlemem_st.c:93:2: Global storage *littlemem_st_004_s_001_gbl_str contains 2
+                        undefined fields when call returns: a, b
+  Storage derivable from a parameter, return value or global is not defined.
+  Use /*@out@*/ to denote passed or returned storage which need not be defined.
+  (Use -compdef to inhibit warning)
+littlemem_st.c: (in function littlemem_st_010_func_002)
+littlemem_st.c:303:37: Parameter flag not used
+  A function parameter is not used in the body of the function. If the argument
+  is needed for type compatibility or future plans, use /*@unused@*/ in the
+  argument declaration. (Use -paramuse to inhibit warning)
+littlemem_st.c: (in function littlemem_st_011_func_002)
+littlemem_st.c:335:37: Parameter flag not used
+littlemem_st.c:23:6: Function exported but not used outside littlemem_st:
+                        littlemem_st_001
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   littlemem_st.c:38:1: Definition of littlemem_st_001
+littlemem_st.c:50:6: Function exported but not used outside littlemem_st:
+                        littlemem_st_002
+   littlemem_st.c:56:1: Definition of littlemem_st_002
+littlemem_st.c:68:6: Function exported but not used outside littlemem_st:
+                        littlemem_st_003
+   littlemem_st.c:74:1: Definition of littlemem_st_003
+littlemem_st.c:85:25: Variable exported but not used outside littlemem_st:
+                         littlemem_st_004_s_001_gbl_str
+littlemem_st.c:87:6: Function exported but not used outside littlemem_st:
+                        littlemem_st_004
+   littlemem_st.c:93:1: Definition of littlemem_st_004
+littlemem_st.c:105:25: Variable exported but not used outside littlemem_st:
+                          littlemem_st_005_s_001_gbl_str
+littlemem_st.c:107:6: Variable exported but not used outside littlemem_st:
+                         littlemem_st_005_gbl_buf
+littlemem_st.c:109:6: Function exported but not used outside littlemem_st:
+                         littlemem_st_005_func_001
+   littlemem_st.c:112:1: Definition of littlemem_st_005_func_001
+littlemem_st.c:114:6: Function exported but not used outside littlemem_st:
+                         littlemem_st_005
+   littlemem_st.c:118:1: Definition of littlemem_st_005
+littlemem_st.c:130:25: Variable exported but not used outside littlemem_st:
+                          littlemem_st_006_s_001_gbl_str
+littlemem_st.c:133:6: Variable exported but not used outside littlemem_st:
+                         littlemem_st_006_gbl_buf
+littlemem_st.c:135:6: Function exported but not used outside littlemem_st:
+                         littlemem_st_006_func_001
+   littlemem_st.c:138:1: Definition of littlemem_st_006_func_001
+littlemem_st.c:140:6: Function exported but not used outside littlemem_st:
+                         littlemem_st_006_func_002
+   littlemem_st.c:146:1: Definition of littlemem_st_006_func_002
+littlemem_st.c:148:6: Function exported but not used outside littlemem_st:
+                         littlemem_st_006
+   littlemem_st.c:152:1: Definition of littlemem_st_006
+littlemem_st.c:164:25: Variable exported but not used outside littlemem_st:
+                          littlemem_st_007_s_001_gbl_str
+littlemem_st.c:167:6: Variable exported but not used outside littlemem_st:
+                         littlemem_st_007_gbl_buf
+littlemem_st.c:169:6: Function exported but not used outside littlemem_st:
+                         littlemem_st_007_func_001
+   littlemem_st.c:172:1: Definition of littlemem_st_007_func_001
+littlemem_st.c:174:6: Function exported but not used outside littlemem_st:
+                         littlemem_st_007_func_002
+   littlemem_st.c:188:1: Definition of littlemem_st_007_func_002
+littlemem_st.c:190:6: Function exported but not used outside littlemem_st:
+                         littlemem_st_007
+   littlemem_st.c:194:1: Definition of littlemem_st_007
+littlemem_st.c:206:25: Variable exported but not used outside littlemem_st:
+                          littlemem_st_008_s_001_gbl_str
+littlemem_st.c:210:6: Variable exported but not used outside littlemem_st:
+                         littlemem_st_008_gbl_buf
+littlemem_st.c:212:6: Function exported but not used outside littlemem_st:
+                         littlemem_st_008_func_001
+   littlemem_st.c:215:1: Definition of littlemem_st_008_func_001
+littlemem_st.c:217:6: Function exported but not used outside littlemem_st:
+                         littlemem_st_008_func_002
+   littlemem_st.c:232:1: Definition of littlemem_st_008_func_002
+littlemem_st.c:234:6: Function exported but not used outside littlemem_st:
+                         littlemem_st_008
+   littlemem_st.c:238:1: Definition of littlemem_st_008
+littlemem_st.c:250:25: Variable exported but not used outside littlemem_st:
+                          littlemem_st_009_s_001_gbl_str
+littlemem_st.c:254:6: Variable exported but not used outside littlemem_st:
+                         littlemem_st_009_gbl_buf
+littlemem_st.c:256:6: Function exported but not used outside littlemem_st:
+                         littlemem_st_009_func_001
+   littlemem_st.c:259:1: Definition of littlemem_st_009_func_001
+littlemem_st.c:261:6: Function exported but not used outside littlemem_st:
+                         littlemem_st_009_func_002
+   littlemem_st.c:276:1: Definition of littlemem_st_009_func_002
+littlemem_st.c:278:6: Function exported but not used outside littlemem_st:
+                         littlemem_st_009
+   littlemem_st.c:282:1: Definition of littlemem_st_009
+littlemem_st.c:294:25: Variable exported but not used outside littlemem_st:
+                          littlemem_st_010_s_001_gbl_str
+littlemem_st.c:296:6: Variable exported but not used outside littlemem_st:
+                         littlemem_st_010_gbl_buf
+littlemem_st.c:298:6: Function exported but not used outside littlemem_st:
+                         littlemem_st_010_func_001
+   littlemem_st.c:301:1: Definition of littlemem_st_010_func_001
+littlemem_st.c:303:6: Function exported but not used outside littlemem_st:
+                         littlemem_st_010_func_002
+   littlemem_st.c:308:1: Definition of littlemem_st_010_func_002
+littlemem_st.c:310:6: Function exported but not used outside littlemem_st:
+                         littlemem_st_010
+   littlemem_st.c:314:1: Definition of littlemem_st_010
+littlemem_st.c:326:25: Variable exported but not used outside littlemem_st:
+                          littlemem_st_011_s_001_gbl_str
+littlemem_st.c:328:6: Variable exported but not used outside littlemem_st:
+                         littlemem_st_011_gbl_buf
+littlemem_st.c:330:6: Function exported but not used outside littlemem_st:
+                         littlemem_st_011_func_001
+   littlemem_st.c:333:1: Definition of littlemem_st_011_func_001
+littlemem_st.c:335:6: Function exported but not used outside littlemem_st:
+                         littlemem_st_011_func_002
+   littlemem_st.c:346:1: Definition of littlemem_st_011_func_002
+littlemem_st.c:348:6: Function exported but not used outside littlemem_st:
+                         littlemem_st_011
+   littlemem_st.c:352:1: Definition of littlemem_st_011
+

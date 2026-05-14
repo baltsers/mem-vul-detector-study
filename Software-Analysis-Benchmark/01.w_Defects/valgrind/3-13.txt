@@ -1,0 +1,38 @@
+==72179== Memcheck, a memory error detector
+==72179== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==72179== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==72179== Command: ./01_w_Defects 3013
+==72179== 
+==72179== Invalid write of size 4
+==72179==    at 0x4049A0: dynamic_buffer_underrun_013 (buffer_underrun_dynamic.c:252)
+==72179==    by 0x405792: dynamic_buffer_underrun_main (buffer_underrun_dynamic.c:854)
+==72179==    by 0x4017F3: main (main.c:38)
+==72179==  Address 0xfffffffe57518eec is not stack'd, malloc'd or (recently) free'd
+==72179== 
+==72179== 
+==72179== Process terminating with default action of signal 11 (SIGSEGV)
+==72179==  Access not within mapped region at address 0xFFFFFFFE57518EEC
+==72179==    at 0x4049A0: dynamic_buffer_underrun_013 (buffer_underrun_dynamic.c:252)
+==72179==    by 0x405792: dynamic_buffer_underrun_main (buffer_underrun_dynamic.c:854)
+==72179==    by 0x4017F3: main (main.c:38)
+==72179==  If you believe this happened as a result of a stack
+==72179==  overflow in your program's main thread (unlikely but
+==72179==  possible), you can try to increase the size of the
+==72179==  main thread stack using the --main-stacksize= flag.
+==72179==  The main thread stack size used in this run was 8388608.
+==72179== 
+==72179== HEAP SUMMARY:
+==72179==     in use at exit: 20 bytes in 1 blocks
+==72179==   total heap usage: 2 allocs, 1 frees, 1,044 bytes allocated
+==72179== 
+==72179== LEAK SUMMARY:
+==72179==    definitely lost: 0 bytes in 0 blocks
+==72179==    indirectly lost: 0 bytes in 0 blocks
+==72179==      possibly lost: 0 bytes in 0 blocks
+==72179==    still reachable: 20 bytes in 1 blocks
+==72179==         suppressed: 0 bytes in 0 blocks
+==72179== Rerun with --leak-check=full to see details of leaked memory
+==72179== 
+==72179== For counts of detected and suppressed errors, rerun with: -v
+==72179== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)
+Segmentation fault (core dumped)

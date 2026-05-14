@@ -1,0 +1,15 @@
+MemorySanitizer:DEADLYSIGNAL
+==18930==ERROR: MemorySanitizer: SEGV on unknown address 0x000000000000 (pc 0x7f5efb3a6781 bp 0x7fffb4a54060 sp 0x7fffb4a53808 T18930)
+==18930==The signal is caused by a WRITE memory access.
+==18930==Hint: address points to the zero page.
+    #0 0x7f5efb3a6780  (/lib/x86_64-linux-gnu/libc.so.6+0xb6780)
+    #1 0x421c40 in __interceptor_strcpy /tmp/final/llvm.src/projects/compiler-rt/lib/msan/msan_interceptors.cc:291:15
+    #2 0x51ff4f in free_null_pointer_008 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/free_null_pointer.c:241:2
+    #3 0x524c1d in free_null_pointer_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/free_null_pointer.c:607:3
+    #4 0x4995be in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:122:3
+    #5 0x7f5efb311b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #6 0x41b6a9 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41b6a9)
+
+MemorySanitizer can not provide additional info.
+SUMMARY: MemorySanitizer: SEGV (/lib/x86_64-linux-gnu/libc.so.6+0xb6780) 
+==18930==ABORTING

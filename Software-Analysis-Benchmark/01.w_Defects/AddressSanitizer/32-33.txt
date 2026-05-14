@@ -1,0 +1,13 @@
+AddressSanitizer:DEADLYSIGNAL
+=================================================================
+==64447==ERROR: AddressSanitizer: SEGV on unknown address 0x7fff0a3288fc (pc 0x000000513bc6 bp 0x7ffd5c057450 sp 0x7ffd5c057340 T0)
+==64447==The signal is caused by a WRITE memory access.
+    #0 0x513bc5 in overrun_st_033 /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/overrun_st.c
+    #1 0x5191f4 in overrun_st_main /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/overrun_st.c:947:3
+    #2 0x4f931a in main /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/main.c:212:3
+    #3 0x7f7bd7297b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #4 0x41ad39 in _start (/home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ad39)
+
+AddressSanitizer can not provide additional info.
+SUMMARY: AddressSanitizer: SEGV /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/overrun_st.c in overrun_st_033
+==64447==ABORTING

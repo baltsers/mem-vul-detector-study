@@ -1,0 +1,60 @@
+=================================================================
+==13277==ERROR: AddressSanitizer: heap-use-after-free on address 0x607000000020 at pc 0x000000550e0b bp 0x7ffc46d4d570 sp 0x7ffc46d4d568
+READ of size 8 at 0x607000000020 thread T0
+    #0 0x550e0a in invalid_memory_access_016_func_003 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:568:11
+    #1 0x551027 in invalid_memory_access_016 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:590:3
+    #2 0x55206a in invalid_memory_access_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:742:3
+    #3 0x4f8c42 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:164:3
+    #4 0x7f189a48cb96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #5 0x41ad39 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ad39)
+
+0x607000000020 is located 0 bytes inside of 80-byte region [0x607000000020,0x607000000070)
+freed by thread T0 here:
+    #0 0x4c6382 in __interceptor_free /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:124:3
+    #1 0x551011 in invalid_memory_access_016 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:586:6
+    #2 0x55206a in invalid_memory_access_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:742:3
+    #3 0x4f8c42 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:164:3
+    #4 0x7f189a48cb96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+
+previously allocated by thread T0 here:
+    #0 0x4c6703 in malloc /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:146:3
+    #1 0x550bc1 in invalid_memory_access_016_func_002 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:556:52
+    #2 0x550ea4 in invalid_memory_access_016 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:576:3
+    #3 0x55206a in invalid_memory_access_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:742:3
+    #4 0x4f8c42 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:164:3
+    #5 0x7f189a48cb96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+
+SUMMARY: AddressSanitizer: heap-use-after-free /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:568:11 in invalid_memory_access_016_func_003
+Shadow bytes around the buggy address:
+  0x0c0e7fff7fb0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0c0e7fff7fc0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0c0e7fff7fd0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0c0e7fff7fe0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0c0e7fff7ff0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+=>0x0c0e7fff8000: fa fa fa fa[fd]fd fd fd fd fd fd fd fd fd fa fa
+  0x0c0e7fff8010: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x0c0e7fff8020: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x0c0e7fff8030: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x0c0e7fff8040: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x0c0e7fff8050: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+  Shadow gap:              cc
+==13277==ABORTING

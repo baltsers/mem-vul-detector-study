@@ -1,0 +1,51 @@
+=================================================================
+==64489==ERROR: AddressSanitizer: stack-buffer-overflow on address 0x7ffe72c7ef54 at pc 0x0000005165c3 bp 0x7ffe72c7eee0 sp 0x7ffe72c7eed8
+WRITE of size 4 at 0x7ffe72c7ef54 thread T0
+    #0 0x5165c2 in overrun_st_047_func_001 /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/overrun_st.c:675:7
+    #1 0x5166c0 in overrun_st_047 /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/overrun_st.c:681:2
+    #2 0x519d2a in overrun_st_main /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/overrun_st.c:1017:3
+    #3 0x4f931a in main /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/main.c:212:3
+    #4 0x7f0f2fc1ab96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #5 0x41ad39 in _start (/home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ad39)
+
+Address 0x7ffe72c7ef54 is located in stack of thread T0 at offset 52 in frame
+    #0 0x5165ef in overrun_st_047 /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/overrun_st.c:679
+
+  This frame has 1 object(s):
+    [32, 52) 'buf' (line 680) <== Memory access at offset 52 overflows this variable
+HINT: this may be a false positive if your program uses some custom stack unwind mechanism, swapcontext or vfork
+      (longjmp and C++ exceptions *are* supported)
+SUMMARY: AddressSanitizer: stack-buffer-overflow /home/ynong/Download/SV2/Software-Analysis-Benchmark/01.w_Defects/overrun_st.c:675:7 in overrun_st_047_func_001
+Shadow bytes around the buggy address:
+  0x10004e587d90: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x10004e587da0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x10004e587db0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x10004e587dc0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x10004e587dd0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+=>0x10004e587de0: 00 00 00 00 f1 f1 f1 f1 00 00[04]f3 f3 f3 f3 f3
+  0x10004e587df0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x10004e587e00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x10004e587e10: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x10004e587e20: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x10004e587e30: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+  Shadow gap:              cc
+==64489==ABORTING

@@ -1,0 +1,18 @@
+~~Dr.M~~ Dr. Memory version 2.1.0
+~~Dr.M~~ 
+~~Dr.M~~ Error #1: UNADDRESSABLE ACCESS: reading 1 byte(s)
+~~Dr.M~~ # 0 replace_strlen                                          [/drmemory_package/drmemory/replace.c:412]
+~~Dr.M~~ # 1 wrong_arguments_func_pointer_009_func_001               [wrong_arguments_func_pointer.c:211]
+~~Dr.M~~ # 2 wrong_arguments_func_pointer_009                        [wrong_arguments_func_pointer.c:224]
+~~Dr.M~~ # 3 wrong_arguments_func_pointer_main                       [wrong_arguments_func_pointer.c:651]
+~~Dr.M~~ # 4 _start                                                  [/usr/include/bits/stdio2.h:104]
+~~Dr.M~~ 
+~~Dr.M~~ ERRORS FOUND:
+~~Dr.M~~       1 unique,     1 total unaddressable access(es)
+~~Dr.M~~       0 unique,     0 total uninitialized access(es)
+~~Dr.M~~       0 unique,     0 total invalid heap argument(s)
+~~Dr.M~~       0 unique,     0 total warning(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of leak(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of possible leak(s)
+~~Dr.M~~ Details: /home/ynong/Download/DrMemory-Linux-2.1.0-1/drmemory/logs/DrMemory-01_w_Defects.53246.000/results.txt
+Segmentation fault (core dumped)

@@ -1,0 +1,13 @@
+MemorySanitizer:DEADLYSIGNAL
+==46134==ERROR: MemorySanitizer: SEGV on unknown address 0x6fff79adf510 (pc 0x0000004cfb52 bp 0x7fff79adf4f0 sp 0x7fff79adf4f0 T46134)
+==46134==The signal is caused by a READ memory access.
+    #0 0x4cfb51 in wrong_arguments_func_pointer_004_func_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/wrong_arguments_func_pointer.c:104:2
+    #1 0x4d1760 in wrong_arguments_func_pointer_004 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/wrong_arguments_func_pointer.c:113:8
+    #2 0x4d1760 in wrong_arguments_func_pointer_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/wrong_arguments_func_pointer.c:626
+    #3 0x4959c7 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:320:3
+    #4 0x7f25477bfb96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #5 0x41b549 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41b549)
+
+MemorySanitizer can not provide additional info.
+SUMMARY: MemorySanitizer: SEGV /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/wrong_arguments_func_pointer.c:104:2 in wrong_arguments_func_pointer_004_func_001
+==46134==ABORTING

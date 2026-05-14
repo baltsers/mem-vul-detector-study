@@ -1,0 +1,21 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+function_return_value_unchecked.c: (in function function_return_value_unchecked_002)
+function_return_value_unchecked.c:69:2: Return value (type float) ignored:
+                                           function_return_...
+  Result returned by function call is not used. If this is intended, can cast
+  result to (void) to eliminate message. (Use -retvalother to inhibit warning)
+function_return_value_unchecked.c:70:9:
+    Dangerous comparison involving float types: a > 0
+  Two real (float, double, or long double) values are compared directly using a
+  C primitive. This may produce unexpected results since floating point
+  representations are inexact. Instead, compare the difference to FLT_EPSILON
+  or DBL_EPSILON. (Use -realcompare to inhibit warning)

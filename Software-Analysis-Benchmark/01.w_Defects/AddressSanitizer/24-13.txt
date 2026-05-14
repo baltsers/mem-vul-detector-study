@@ -1,0 +1,61 @@
+=================================================================
+==13268==ERROR: AddressSanitizer: heap-use-after-free on address 0x602000000010 at pc 0x0000005500ef bp 0x7ffdc97a4500 sp 0x7ffdc97a44f8
+READ of size 4 at 0x602000000010 thread T0
+    #0 0x5500ee in invalid_memory_access_013_func_002 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:432:48
+    #1 0x55050b in invalid_memory_access_013 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:454:8
+    #2 0x551d98 in invalid_memory_access_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:725:3
+    #3 0x4f8c42 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:164:3
+    #4 0x7f52cf085b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #5 0x41ad39 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41ad39)
+
+0x602000000010 is located 0 bytes inside of 12-byte region [0x602000000010,0x60200000001c)
+freed by thread T0 here:
+    #0 0x4c6382 in __interceptor_free /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:124:3
+    #1 0x54fe6c in invalid_memory_access_013_func_002 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:411:5
+    #2 0x55050b in invalid_memory_access_013 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:454:8
+    #3 0x551d98 in invalid_memory_access_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:725:3
+    #4 0x4f8c42 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:164:3
+    #5 0x7f52cf085b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+
+previously allocated by thread T0 here:
+    #0 0x4c68fa in calloc /tmp/final/llvm.src/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:155:3
+    #1 0x54fc03 in invalid_memory_access_013_func_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:395:77
+    #2 0x550501 in invalid_memory_access_013 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:453:2
+    #3 0x551d98 in invalid_memory_access_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:725:3
+    #4 0x4f8c42 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:164:3
+    #5 0x7f52cf085b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+
+SUMMARY: AddressSanitizer: heap-use-after-free /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/invalid_memory_access.c:432:48 in invalid_memory_access_013_func_002
+Shadow bytes around the buggy address:
+  0x0c047fff7fb0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0c047fff7fc0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0c047fff7fd0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0c047fff7fe0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0c047fff7ff0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+=>0x0c047fff8000: fa fa[fd]fd fa fa fa fa fa fa fa fa fa fa fa fa
+  0x0c047fff8010: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x0c047fff8020: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x0c047fff8030: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x0c047fff8040: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x0c047fff8050: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+  Shadow gap:              cc
+==13268==ABORTING

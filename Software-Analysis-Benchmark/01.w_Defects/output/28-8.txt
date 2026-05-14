@@ -1,0 +1,27 @@
+==17564== Memcheck, a memory error detector
+==17564== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==17564== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==17564== Command: ./01_w_Defects 28008
+==17564== 
+==17564== Warning: set address range perms: large range [0x5bea040, 0x38f1d36a) (undefined)
+==17564== 
+==17564== HEAP SUMMARY:
+==17564==     in use at exit: 858,993,450 bytes in 1 blocks
+==17564==   total heap usage: 2 allocs, 1 frees, 858,994,474 bytes allocated
+==17564== 
+==17564== 858,993,450 bytes in 1 blocks are possibly lost in loss record 1 of 1
+==17564==    at 0x4C2FB0F: malloc (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)
+==17564==    by 0x10B262: memory_allocation_failure_008_func_001 (memory_allocation_failure.c:257)
+==17564==    by 0x10BACB: memory_allocation_failure_008 (memory_allocation_failure.c:267)
+==17564==    by 0x10BACB: memory_allocation_failure_main (memory_allocation_failure.c:763)
+==17564==    by 0x109C00: main (main.c:188)
+==17564== 
+==17564== LEAK SUMMARY:
+==17564==    definitely lost: 0 bytes in 0 blocks
+==17564==    indirectly lost: 0 bytes in 0 blocks
+==17564==      possibly lost: 858,993,450 bytes in 1 blocks
+==17564==    still reachable: 0 bytes in 0 blocks
+==17564==         suppressed: 0 bytes in 0 blocks
+==17564== 
+==17564== For counts of detected and suppressed errors, rerun with: -v
+==17564== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)

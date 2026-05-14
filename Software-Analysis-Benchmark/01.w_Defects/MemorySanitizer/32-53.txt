@@ -1,0 +1,5 @@
+MemorySanitizer:DEADLYSIGNAL
+==18262==ERROR: MemorySanitizer: SEGV on unknown address 0x7ffbfffffb05 (pc 0x0000004e1615 bp 0x7ffc00000001 sp 0x7ffc1bf1eef0 T18262)
+==18262==The signal is caused by a WRITE memory access.
+MemorySanitizer:DEADLYSIGNAL
+MemorySanitizer: nested bug in the same thread, aborting.

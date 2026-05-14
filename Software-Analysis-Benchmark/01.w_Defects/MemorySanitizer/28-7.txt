@@ -1,0 +1,13 @@
+MemorySanitizer:DEADLYSIGNAL
+==43536==ERROR: MemorySanitizer: SEGV on unknown address 0x00003381c6e9 (pc 0x000000499679 bp 0x7ffc10e28cb0 sp 0x7ffc10e28c80 T43536)
+==43536==The signal is caused by a READ memory access.
+    #0 0x499678 in memory_allocation_failure_007_func_001 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:222:52
+    #1 0x499678 in memory_allocation_failure_007 /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:241
+    #2 0x499678 in memory_allocation_failure_main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:758
+    #3 0x4950d7 in main /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/main.c:188:3
+    #4 0x7f384a103b96 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x21b96)
+    #5 0x41b549 in _start (/home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/01_w_Defects+0x41b549)
+
+MemorySanitizer can not provide additional info.
+SUMMARY: MemorySanitizer: SEGV /home/ynong/Download/Software-Analysis-Benchmark/01.w_Defects/memory_allocation_failure.c:222:52 in memory_allocation_failure_007_func_001
+==43536==ABORTING

@@ -1,0 +1,20 @@
+==74318== Memcheck, a memory error detector
+==74318== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==74318== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==74318== Command: ./02_wo_Defects 17013
+==74318== 
+==74318== 
+==74318== HEAP SUMMARY:
+==74318==     in use at exit: 80 bytes in 1 blocks
+==74318==   total heap usage: 3 allocs, 2 frees, 1,184 bytes allocated
+==74318== 
+==74318== LEAK SUMMARY:
+==74318==    definitely lost: 80 bytes in 1 blocks
+==74318==    indirectly lost: 0 bytes in 0 blocks
+==74318==      possibly lost: 0 bytes in 0 blocks
+==74318==    still reachable: 0 bytes in 0 blocks
+==74318==         suppressed: 0 bytes in 0 blocks
+==74318== Rerun with --leak-check=full to see details of leaked memory
+==74318== 
+==74318== For counts of detected and suppressed errors, rerun with: -v
+==74318== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

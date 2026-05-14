@@ -1,0 +1,111 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+st_overflow.c: (in function st_overflow_001)
+st_overflow.c:24:9: Assignment of double to int: sink = buf[idx]
+  To allow all numeric types to match, use +relaxtypes.
+st_overflow.c: (in function st_overflow_002_func_001)
+st_overflow.c:50:2: Assignment of int to char: s.buf[0] = 1
+  To make char and int types equivalent, use +charint.
+st_overflow.c: (in function st_overflow_002)
+st_overflow.c:56:27: Passed storage s contains 1 undefined field: buf
+  Storage derivable from a parameter, return value or global is not defined.
+  Use /*@out@*/ to denote passed or returned storage which need not be defined.
+  (Use -compdef to inhibit warning)
+st_overflow.c: (in function st_overflow_003_func_001)
+st_overflow.c:78:2: Assignment of int to char: s.buf[0] = 1
+st_overflow.c:79:2: Assignment of int to char: buf[0] = 1
+st_overflow.c:80:9: Assignment of char to int: sink = buf[idx]
+st_overflow.c: (in function st_overflow_003)
+st_overflow.c:86:27: Passed storage s contains 1 undefined field: buf
+st_overflow.c: (in function st_overflow_004_func_002)
+st_overflow.c:109:2: Assignment of int to char: s.buf[0] = 1
+st_overflow.c:110:2: Assignment of int to char: buf[0] = 1
+st_overflow.c:111:9: Assignment of char to int: sink = buf[idx]
+st_overflow.c: (in function st_overflow_004_func_001)
+st_overflow.c:117:2: Assignment of int to char: buf[0] = 1
+st_overflow.c:119:9: Assignment of char to int: sink = buf[idx]
+st_overflow.c: (in function st_overflow_004)
+st_overflow.c:125:27: Passed storage s contains 3 undefined fields:
+                         buf, buf1, buf2
+st_overflow.c: (in function st_overflow_005_func_001)
+st_overflow.c:148:3: Assignment of int to char: s.buf[0] = 1
+st_overflow.c: (in function st_overflow_005)
+st_overflow.c:156:27: Passed storage s contains 1 undefined field: buf
+st_overflow.c:157:2: Assignment of int to char: buf[0] = 1
+st_overflow.c:158:9: Assignment of char to int: sink = buf[idx]
+st_overflow.c: (in function st_overflow_006_func_001)
+st_overflow.c:180:2: Assignment of int to char: buf[1] = 10
+st_overflow.c:181:2: Assignment of int to char: s.buf[0] = 1
+st_overflow.c:182:9: Assignment of char to int: sink = buf[idx]
+st_overflow.c: (in function st_overflow_006)
+st_overflow.c:190:7: Passed storage s contains 1 undefined field: buf
+st_overflow.c: (in function st_overflow_007_func_001)
+st_overflow.c:213:2: Assignment of int to char: s.buf[0] = 1
+st_overflow.c:214:2: Assignment of int to char: buf[0] = 1
+st_overflow.c:216:9: Assignment of char to int: sink = buf[idx]
+st_overflow.c: (in function st_overflow_007_func_002)
+st_overflow.c:222:2: Assignment of int to char: buf[0] = 1
+st_overflow.c:223:2: Assignment of int to char: s.buf[0] = 1
+st_overflow.c:224:9: Assignment of char to int: sink = buf[idx]
+st_overflow.c: (in function st_overflow_007)
+st_overflow.c:231:6: Test expression for if not boolean, type int: flag
+  Test expression type is not boolean or int. (Use -predboolint to inhibit
+  warning)
+st_overflow.c:233:28: Passed storage s contains 1 undefined field: buf
+st_overflow.c:237:28: Passed storage s contains 1 undefined field: buf
+st_overflow.c:20:6: Function exported but not used outside st_overflow:
+                       st_overflow_001
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   st_overflow.c:25:1: Definition of st_overflow_001
+st_overflow.c:48:6: Function exported but not used outside st_overflow:
+                       st_overflow_002_func_001
+   st_overflow.c:51:1: Definition of st_overflow_002_func_001
+st_overflow.c:53:6: Function exported but not used outside st_overflow:
+                       st_overflow_002
+   st_overflow.c:57:1: Definition of st_overflow_002
+st_overflow.c:75:6: Function exported but not used outside st_overflow:
+                       st_overflow_003_func_001
+   st_overflow.c:81:1: Definition of st_overflow_003_func_001
+st_overflow.c:83:6: Function exported but not used outside st_overflow:
+                       st_overflow_003
+   st_overflow.c:87:1: Definition of st_overflow_003
+st_overflow.c:106:6: Function exported but not used outside st_overflow:
+                        st_overflow_004_func_002
+   st_overflow.c:112:1: Definition of st_overflow_004_func_002
+st_overflow.c:114:6: Function exported but not used outside st_overflow:
+                        st_overflow_004_func_001
+   st_overflow.c:120:1: Definition of st_overflow_004_func_001
+st_overflow.c:122:6: Function exported but not used outside st_overflow:
+                        st_overflow_004
+   st_overflow.c:126:1: Definition of st_overflow_004
+st_overflow.c:140:6: Function exported but not used outside st_overflow:
+                        st_overflow_005_func_001
+   st_overflow.c:150:1: Definition of st_overflow_005_func_001
+st_overflow.c:152:6: Function exported but not used outside st_overflow:
+                        st_overflow_005
+   st_overflow.c:159:1: Definition of st_overflow_005
+st_overflow.c:177:6: Function exported but not used outside st_overflow:
+                        st_overflow_006_func_001
+   st_overflow.c:183:1: Definition of st_overflow_006_func_001
+st_overflow.c:185:6: Function exported but not used outside st_overflow:
+                        st_overflow_006
+   st_overflow.c:191:1: Definition of st_overflow_006
+st_overflow.c:209:6: Function exported but not used outside st_overflow:
+                        st_overflow_007_func_002
+   st_overflow.c:225:1: Definition of st_overflow_007_func_002
+st_overflow.c:210:6: Function exported but not used outside st_overflow:
+                        st_overflow_007_func_001
+   st_overflow.c:217:1: Definition of st_overflow_007_func_001
+st_overflow.c:227:6: Function exported but not used outside st_overflow:
+                        st_overflow_007
+   st_overflow.c:239:1: Definition of st_overflow_007
+

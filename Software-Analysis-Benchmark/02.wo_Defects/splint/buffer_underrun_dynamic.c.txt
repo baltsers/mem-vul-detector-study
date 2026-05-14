@@ -1,0 +1,206 @@
+HeaderFile.h:14: Include file <unistd.h> matches the name of a POSIX library,
+    but the POSIX library is not being used.  Consider using +posixlib or
+    +posixstrictlib to select the POSIX library, or -warnposix to suppress this
+    message.
+  Header name matches a POSIX header, but the POSIX library is not selected.
+  (Use -warnposixheaders to inhibit warning)
+< Location unknown >: Field name reused: 
+  Code cannot be parsed.  For help on parse errors, see splint -help
+  parseerrors. (Use -syntax to inhibit warning)
+< Location unknown >: Previous use of 
+buffer_underrun_dynamic.c: (in function dynamic_buffer_underrun_001)
+buffer_underrun_dynamic.c:26:4: Assignment of int to char: buf[i] = 1
+  To make char and int types equivalent, use +charint.
+buffer_underrun_dynamic.c: (in function dynamic_buffer_underrun_008)
+buffer_underrun_dynamic.c:145:3: Index of possibly null pointer buf: buf
+  A possibly null pointer is dereferenced.  Value is either the result of a
+  function which may return null (in which case, code should check it is not
+  null), or a global, parameter or structure field declared with the null
+  qualifier. (Use -nullderef to inhibit warning)
+   buffer_underrun_dynamic.c:141:14: Storage buf may become null
+buffer_underrun_dynamic.c: (in function dynamic_buffer_underrun_009)
+buffer_underrun_dynamic.c:169:19: Storage buf1 reachable from initial value is
+                                     fresh (should be unqualified)
+  Storage derivable from a parameter does not match the alias kind expected for
+  the formal parameter. (Use -compmempass to inhibit warning)
+   buffer_underrun_dynamic.c:164:40: Fresh storage buf1 created
+buffer_underrun_dynamic.c:169:26: Storage buf2 reachable from initial value is
+                                     fresh (should be unqualified)
+   buffer_underrun_dynamic.c:165:40: Fresh storage buf2 created
+buffer_underrun_dynamic.c:169:33: Storage buf3 reachable from initial value is
+                                     fresh (should be unqualified)
+   buffer_underrun_dynamic.c:166:40: Fresh storage buf3 created
+buffer_underrun_dynamic.c:169:40: Storage buf4 reachable from initial value is
+                                     fresh (should be unqualified)
+   buffer_underrun_dynamic.c:167:40: Fresh storage buf4 created
+buffer_underrun_dynamic.c:169:47: Storage buf5 reachable from initial value is
+                                     fresh (should be unqualified)
+   buffer_underrun_dynamic.c:168:40: Fresh storage buf5 created
+buffer_underrun_dynamic.c: (in function dynamic_buffer_underrun_023)
+buffer_underrun_dynamic.c:422:7: Assignment of char to int: p[i] = '1'
+  A character constant is used as an int. Use +charintliteral to allow
+  character constants to be used as ints.  (This is safe since the actual type
+  of a char constant is int.)
+buffer_underrun_dynamic.c: (in function dynamic_buffer_underrun_029)
+buffer_underrun_dynamic.c:523:9: Test expression for while not boolean, type
+                                    int: 1
+  Test expression type is not boolean or int. (Use -predboolint to inhibit
+  warning)
+buffer_underrun_dynamic.c: (in function dynamic_buffer_underrun_030)
+buffer_underrun_dynamic.c:547:3: Index of possibly null pointer doubleptr:
+                                    doubleptr
+   buffer_underrun_dynamic.c:543:20: Storage doubleptr may become null
+buffer_underrun_dynamic.c:555:5: Index of possibly null pointer doubleptr[]:
+                                    doubleptr[i]
+   buffer_underrun_dynamic.c:547:16: Storage doubleptr[] may become null
+buffer_underrun_dynamic.c: (in function dynamic_buffer_underrun_033)
+buffer_underrun_dynamic.c:621:6: Assignment of char to int: c = message[len]
+buffer_underrun_dynamic.c: (in function dynamic_buffer_underrun_034)
+buffer_underrun_dynamic.c:646:14: Operands of < have incompatible types (int,
+                                     size_t): i < strlen(srcbuf)
+  To allow arbitrary integral types to match any integral type, use
+  +matchanyintegral.
+buffer_underrun_dynamic.c: (in function dynamic_buffer_underrun_035)
+buffer_underrun_dynamic.c:669:2: Index of possibly null pointer doubleptr:
+                                    doubleptr
+   buffer_underrun_dynamic.c:666:19: Storage doubleptr may become null
+buffer_underrun_dynamic.c:674:2: Index of possibly null pointer doubleptr[]:
+                                    doubleptr[loc1]
+   buffer_underrun_dynamic.c:669:15: Storage doubleptr[] may become null
+buffer_underrun_dynamic.c: (in function dynamic_buffer_underrun_037)
+buffer_underrun_dynamic.c:722:11: Array element doubleptr[0] used before
+                                     definition
+  An rvalue is used that may not be initialized to a value on some execution
+  path. (Use -usedef to inhibit warning)
+buffer_underrun_dynamic.c:18:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_001
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   buffer_underrun_dynamic.c:30:1: Definition of dynamic_buffer_underrun_001
+buffer_underrun_dynamic.c:36:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_002
+   buffer_underrun_dynamic.c:44:1: Definition of dynamic_buffer_underrun_002
+buffer_underrun_dynamic.c:50:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_003
+   buffer_underrun_dynamic.c:65:1: Definition of dynamic_buffer_underrun_003
+buffer_underrun_dynamic.c:71:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_004
+   buffer_underrun_dynamic.c:79:1: Definition of dynamic_buffer_underrun_004
+buffer_underrun_dynamic.c:85:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_005
+   buffer_underrun_dynamic.c:97:1: Definition of dynamic_buffer_underrun_005
+buffer_underrun_dynamic.c:103:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_006
+   buffer_underrun_dynamic.c:115:1: Definition of dynamic_buffer_underrun_006
+buffer_underrun_dynamic.c:121:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_007
+   buffer_underrun_dynamic.c:133:1: Definition of dynamic_buffer_underrun_007
+buffer_underrun_dynamic.c:139:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_008
+   buffer_underrun_dynamic.c:156:1: Definition of dynamic_buffer_underrun_008
+buffer_underrun_dynamic.c:162:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_009
+   buffer_underrun_dynamic.c:180:1: Definition of dynamic_buffer_underrun_009
+buffer_underrun_dynamic.c:192:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_010
+   buffer_underrun_dynamic.c:200:1: Definition of dynamic_buffer_underrun_010
+buffer_underrun_dynamic.c:212:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_011
+   buffer_underrun_dynamic.c:220:1: Definition of dynamic_buffer_underrun_011
+buffer_underrun_dynamic.c:226:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_012
+   buffer_underrun_dynamic.c:235:1: Definition of dynamic_buffer_underrun_012
+buffer_underrun_dynamic.c:241:7: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_013
+   buffer_underrun_dynamic.c:251:1: Definition of dynamic_buffer_underrun_013
+buffer_underrun_dynamic.c:257:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_014
+   buffer_underrun_dynamic.c:266:1: Definition of dynamic_buffer_underrun_014
+buffer_underrun_dynamic.c:272:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_015
+   buffer_underrun_dynamic.c:281:1: Definition of dynamic_buffer_underrun_015
+buffer_underrun_dynamic.c:288:5: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_016_func_001
+   buffer_underrun_dynamic.c:291:1: Definition of dynamic_buffer_underrun_016_fu
+   nc_001
+buffer_underrun_dynamic.c:293:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_016
+   buffer_underrun_dynamic.c:301:1: Definition of dynamic_buffer_underrun_016
+buffer_underrun_dynamic.c:307:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_017_func_001
+   buffer_underrun_dynamic.c:315:1: Definition of dynamic_buffer_underrun_017_fu
+   nc_001
+buffer_underrun_dynamic.c:317:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_017
+   buffer_underrun_dynamic.c:320:1: Definition of dynamic_buffer_underrun_017
+buffer_underrun_dynamic.c:326:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_018
+   buffer_underrun_dynamic.c:336:1: Definition of dynamic_buffer_underrun_018
+buffer_underrun_dynamic.c:342:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_019
+   buffer_underrun_dynamic.c:353:1: Definition of dynamic_buffer_underrun_019
+buffer_underrun_dynamic.c:359:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_020
+   buffer_underrun_dynamic.c:372:1: Definition of dynamic_buffer_underrun_020
+buffer_underrun_dynamic.c:378:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_021
+   buffer_underrun_dynamic.c:390:1: Definition of dynamic_buffer_underrun_021
+buffer_underrun_dynamic.c:396:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_022
+   buffer_underrun_dynamic.c:406:1: Definition of dynamic_buffer_underrun_022
+buffer_underrun_dynamic.c:412:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_023
+   buffer_underrun_dynamic.c:426:1: Definition of dynamic_buffer_underrun_023
+buffer_underrun_dynamic.c:432:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_024_func_001
+   buffer_underrun_dynamic.c:435:1: Definition of dynamic_buffer_underrun_024_fu
+   nc_001
+buffer_underrun_dynamic.c:437:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_024
+   buffer_underrun_dynamic.c:445:1: Definition of dynamic_buffer_underrun_024
+buffer_underrun_dynamic.c:452:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_025
+   buffer_underrun_dynamic.c:465:1: Definition of dynamic_buffer_underrun_025
+buffer_underrun_dynamic.c:472:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_026
+   buffer_underrun_dynamic.c:482:1: Definition of dynamic_buffer_underrun_026
+buffer_underrun_dynamic.c:488:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_027
+   buffer_underrun_dynamic.c:498:1: Definition of dynamic_buffer_underrun_027
+buffer_underrun_dynamic.c:504:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_028
+   buffer_underrun_dynamic.c:517:1: Definition of dynamic_buffer_underrun_028
+buffer_underrun_dynamic.c:519:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_029
+   buffer_underrun_dynamic.c:533:1: Definition of dynamic_buffer_underrun_029
+buffer_underrun_dynamic.c:540:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_030
+   buffer_underrun_dynamic.c:560:1: Definition of dynamic_buffer_underrun_030
+buffer_underrun_dynamic.c:566:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_031
+   buffer_underrun_dynamic.c:581:1: Definition of dynamic_buffer_underrun_031
+buffer_underrun_dynamic.c:594:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_032
+   buffer_underrun_dynamic.c:605:1: Definition of dynamic_buffer_underrun_032
+buffer_underrun_dynamic.c:611:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_033
+   buffer_underrun_dynamic.c:631:1: Definition of dynamic_buffer_underrun_033
+buffer_underrun_dynamic.c:638:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_034
+   buffer_underrun_dynamic.c:656:1: Definition of dynamic_buffer_underrun_034
+buffer_underrun_dynamic.c:663:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_035
+   buffer_underrun_dynamic.c:685:1: Definition of dynamic_buffer_underrun_035
+buffer_underrun_dynamic.c:693:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_036
+   buffer_underrun_dynamic.c:702:2: Definition of dynamic_buffer_underrun_036
+buffer_underrun_dynamic.c:710:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_037
+   buffer_underrun_dynamic.c:728:1: Definition of dynamic_buffer_underrun_037
+buffer_underrun_dynamic.c:741:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_038
+   buffer_underrun_dynamic.c:753:1: Definition of dynamic_buffer_underrun_038
+buffer_underrun_dynamic.c:765:6: Function exported but not used outside
+    buffer_underrun_dynamic: dynamic_buffer_underrun_039
+   buffer_underrun_dynamic.c:781:1: Definition of dynamic_buffer_underrun_039
+
